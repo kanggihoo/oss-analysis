@@ -1297,3 +1297,8 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 - 결과: `exports/portfolio_demo_20261119_170127.pptx` 7장(`[POSTFLIGHT] status=passed`). `python-pptx`로 열어 슬라이드 7개, notes 7개, 네이티브 텍스트 shape 확인. 렌더링 육안 확인과 PowerPoint 실제 열기는 하지 않았다.
 - 정정과 발견: Stage 1·2 확인 서버(`--daemon`)가 세 번 사라졌다(원인 미확인, 기본 idle 900초 포함). `--wait-only`가 같은 포트로 복구하고, 마지막은 PowerShell `Start-Process`로 분리해 정상 확정했다. `--timeout 0` 사용. agent가 서버에 HTTP를 보내지 않고 `recommendations.stage2.json`을 쓰면 서버가 요청 때 읽는 구조임을 로그로 확인했다(`04b`).
 - 이 run에서 하지 않은 것: Step 5(이미지 출처 `none`), 템플릿 모드(`free_design`), `--native-charts-and-tables`(표는 shape로 변환됨), `preset-shape-vocabulary.md` 읽기(필수 core였는데 누락), 페이지별 `modules:` 한 줄(P01, P06만), 5장 뒤 lock 재읽기. 자세한 목록은 `06-07-executor-and-export.md` 2절·4절.
+
+## [2026-11-22] update | roast-room 복구
+- `5f86fb9`(불필요 opensource 제거)에서 지웠던 `reports/roast-room/`(overview, questions/q1-seat-communication.md)과 `artifacts/roast-room/repo-metadata.txt`를 `5f86fb9^`에서 복구했다. 내용 변경 없음.
+- `repos/roast-room`를 다시 clone(--depth 50)하고 분석 기준 `e40f406`으로 checkout했다(detached, clean). `index.md` 행 복원. 사유: herdr-discuss 다인 확장 설계의 참고(동시 round, 비발언 의장).
+- `scripts/check.py roast-room`: ERROR 0, NOTE 1(메타 sha 비교 불가: 옛 metadata 파일 이름이 `repo-metadata.txt`라 check가 읽지 못함, 추론).
