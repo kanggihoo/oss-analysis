@@ -1304,7 +1304,67 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 - `scripts/render-explainer.py`: 원본 clone(`repos/<repo>`)을 `--repo-root`로 넘겨 기준 SHA의 원본 줄을 인용하고, `page:` 링크 대상을 확인한다. book-to-skill 값으로 채운 견본 개요·상세가 통과했다.
 - `AGENTS.md` 상황별 표에 explainer 행 추가.
 
+## [2026-11-19] update | video/hyperframes cli-entry-init, trace 코드 추적
+- `video/reports/hyperframes/capabilities/cli-entry-init.md`: U-01 닫음(인자 없는 실행 `No command specified.`, 종료 코드 2, R-08 실행 확인), R-45에 `--skill`·폴더 부재 보강, R-57(`usage` 명령)·R-58(템플릿 GSAP CDN과 render 인라인) 추가, `usage`를 행 18에서 이 스펙으로 옮김(표·R-50 개수 49). `overview.md` 행 18, `next.md` 2절 동기화.
+- `video/artifacts/hyperframes/trace/00-02-entry-init-story.md`에 "코드 추적 결과" 절, `00-noargs.out` 추가.
+
+## [2026-11-19] update | video/hyperframes lint-check R-20 정정·R-26~R-30, trace Step 3~6 코드 추적
+- 사용자 요청으로 `video/artifacts/hyperframes/trace/03-06-build-check-review.md`의 check·snapshot·media-use 관찰을 `5979991` 코드로 추적했다. `check --json`을 3회 복사본에 돌리고 lint 2회·check 3회 probe를 실행했다(`/tmp` 복사본, `_scratch` 원본과 `repos/hyperframes`는 변경 없음).
+- `capabilities/lint-check.md`: R-20에 `hdr`·`snapshots`·`saved`·`_meta`와 strict 제외 대상(`outside_safe_zone` 하나, info는 항상 제외) 보정. R-26(섹션별 실행 주체), R-27(`line_unread` 측정 방식), R-28(리터럴 selector `fromTo`는 `gsap_repeated_fromto_without_baseline` 발동), R-29(helper 인자 selector·위치는 침묵, 원인 줄은 추론), R-30(`gsap_timeline_set_initial_hide` 매칭 범위) 추가. 2.1 근거와 부록 A 한 줄, 확인 한계 문구 갱신, `sources`에 3개 추가.
+- `trace/03-06-build-check-review.md`: 말미에 "코드 추적 결과"(Q1~Q4) 추가. 정정: ① `line_unread`는 장면별로 재지 않고 전 timeline에서 텍스트 일치·상자 겹침 90%로 이으며, 앞 장면 제목이 span 구조라 텍스트가 달라 끊긴 것이다(span 구조로 바꾸면 2건 모두 사라짐). `#fixes-t0`가 두 번째 warning이다. ② "1 similar cached asset"은 자동 재사용(`resolve.md` 3번)이 아니라 받기 직전 단어 겹침 힌트다. ③ `.media/` 경로는 lint가 존재만 확인한다. 새 probe 출력 `07-lint-probe-{helper-fn,literal}.json`, `07-check-probe-{control,span-markup}.json`.
+- `next.md` 3절: check 브라우저 섹션·`snapshot --review`, `media-use resolve`를 스펙 후보로 추가(증거 포함).
+- 알림: `trace/snapshots/project/REVIEW.md`의 "checker measures only the time inside the new scene" 문장은 같은 오류이나 원본 `_scratch` 사본이라 고치지 않았다.
+
+
+## [2026-11-19] ingest | video/hyperframes 실제 render(--quality delivery --debug) trace Step 7 코드 추적
+- 사용자 요청으로 portfolio-film(28.5 s, 1920x1080, 30 fps)을 `render --quality delivery --debug`로 한 번 돌려(21.6 s, 855프레임, h264 yuv420p + aac 48 kHz) 로그·`perf-summary.json`·`ffprobe`·`audio --json`·`.debug` compiled HTML을 `5979991` 코드로 추적했다. `repos/hyperframes`와 `_scratch`는 변경 없음.
+- 새 문서 `video/artifacts/hyperframes/trace/07-render.md`(증거: `07-render.out`, `07-ffprobe.out`, `07-audio.json`, `render/`). 주요 발견: ① calibration trace 줄의 `captureMode: drawelement`는 browser probe 세션의 라벨이고 calibration은 `calibrationCaptureConfig`로 drawElement를 끈 screenshot 세션이다. 워커 5가 정해지면 `shouldClampDefaultDrawElement`가 `PRODUCER_EXPERIMENTAL_FAST_CAPTURE` 없이 drawElement를 끈다(`clampReason: parallel`). ② 워커 5는 Apple GPU disk 변형(힙 128 MB/워커, 상한 8)에서 `memory` 기준(floor(16384×0.5/1536))으로 정해졌다. ③ `delivery`→`high`→`libx264 fast crf 15 -bf 0`(x264 SEI로 확인). ④ chime의 0.4초는 `sfx_003.mp3` 앞 무음 0.403 s가 보존된 것이다. ⑤ 폰트는 `embedLocalFontFaces`(5 MiB 상한)로 data URI가 되고 중복 `@font-face`는 한 번만 남는다. ⑥ `--debug` 폴더는 producer 설치 위치 기준이라 npx 실행에서는 `~/.npm/_npx/<해시>/node_modules/.debug/<jobId>`다. ⑦ SPEC QA frame 300/360/420은 카운터 tween(컷 +0.1 s부터 0.4 s) 중간이라 SPEC 타이밍 오류이고 렌더 결함이 아니다.
+- 스펙 갱신: `cli-entry-init.md` R-17·R-24·R-34·R-58 실행 확인 추가(R-58의 "렌더 결과 미확인" 해소, 번들 vs 내려받기는 `추론`). `render-orchestration.md` R-04·R-05·R-06·R-15·R-16·R-18·R-19·R-28·R-31·R-40에 실행 확인, R-04에 `.debug` 위치식 보강, R-19에 calibration 설정 보강, 새 R-47(로컬 폰트 data URI 인라인)·R-48(관측 라벨과 실제 모드). `capture-encode-engine.md` R-21·R-24·R-42·R-43·R-56 실행 확인, R-24에 producer clamp 참조. `audio-mix-fx.md` R-10·R-12·R-15·R-18·R-19 실행 확인, 새 R-36(소스 앞 무음 보존). 미결정 U-03은 이 run이 증명하지 못해 닫지 않았다.
+- `lint-check.md` R-29 근거 칸: 앞서 추가한 `video/artifacts/.../fixes.html:97-114` 인용은 경로가 맞고(파일 123줄) `scripts/check.py`가 repo clone 안의 경로만 풀어서 NOTE가 났다. artifacts 사본이라 markdown 링크로 바꿔 NOTE를 없앴다. 남은 NOTE 5건(capture-encode-engine, cli-entry-init, composition-contract, render-orchestration, runtime-seek)은 이전부터 있던 생략·축약 표기 인용이다.
+- `next.md` 3절에 렌더 trace 후속 실행 후보 한 줄 추가.
+
+## [2026-11-19] question | hyperframes Q1 (실행 trace 후속 질문)
+- 사용자 질문 5개(AI 몫과 스크립트 몫, GSAP 직접 작성과의 차이, runtime adapter·Remotion·음성, 소리 싱크, 작성 지침)를 `video/reports/hyperframes/questions/q1-run-roles-sync-guidance.md`에 묶었다. 근거는 trace 원 출력, adapter 파일 목록, `skills/` 문서 목록·줄 수, `media-use` 문서. 새 실행 없음.
+- 발견: chime이 파일 앞 무음(0.403초) 때문에 화면보다 약 0.45초 늦다. `check`는 잡지 않았다. `REVIEW.md`(작업 폴더와 사본)에 P1로, trace `00-overview.md` 4절에 기록. 다시 렌더하지 않았다.
+- 발견: clone(`5979991`) `skills/`에는 `hyperframes-core`·`-animation`·`-creative`·`-keyframes`가 없는데 이 PC `~/.claude/skills/`에는 남아 있다(Q1 6절).
+- `overview.md` 4절에 Q1 링크. 트리거는 next.md 3절 후보로 이미 있어 묻지 않았다.
+- 같은 날 후속: skills-analize `video/` 12개 스킬을 hyperframes 축으로 비교한 문서를 skills-analize `skill-explainers/video/hyperframes-axis-comparison.md`에 썼다(Sonnet 2개가 원본 읽기, 실행 없음). Q1 8절에 경로를 적었다.
+
+## [2026-11-19] question | hyperframes Q2 (브라우저 편집기에서 편집 가능한 것)
+- 사용자 질문 "`npx hyperframes preview`의 브라우저 편집기에서 사람이 정확히 무엇을 편집할 수 있나(코드로 확인)"를 `video/reports/hyperframes/questions/q2-studio-editing.md`에 답했다. `5979991` 코드만 읽었고 Studio·preview 실행, 설치, 빌드는 하지 않았다. `repos/hyperframes`는 변경 없음.
+- 스택 확인: React 19·Vite 6·Tailwind 4·dockview 8.3.1·CodeMirror 6·Hono 4 맞음. 정정 3건: `.tsx` 574개는 테스트 포함(테스트 제외 292), Zustand는 devDependency+peer, 기본 `npx preview`는 Vite가 아니라 cli의 Hono가 미리 빌드된 SPA를 서빙(Vite는 local/dev 모드).
+- 발견: ① 편집 저장 경로가 둘(브라우저 SDK 세션 기본 ON → PUT `/files` + `/history/claim`, REST `file-mutations`·`gsap-mutations`). GSAP script는 magic-string으로 편집 구간만 splice, 요소 patch·SDK 직렬화는 문서 전체를 linkedom으로 다시 쓰고 `data-hf-id`를 심는다. ② project history는 `hyperframes history --since mine`과 같은 저장소(`~/.cache/hyperframes/history`), Studio는 `who=You`. ③ helper 펼침은 Program 최상위만 대상이라 IIFE 안 helper·`steps.forEach`(구조분해)·`onUpdate` proxy tween은 `source-uneditable`/`unroll-required`로 거부될 것으로 보인다(우리 `fixes.html`·`causes.html`, 추론). ④ Auto-record는 docs보다 좁다(이미 position tween이 있는 요소만 keyframe, 정적 요소는 `tl.set`/CSS). ⑤ "Describe a change to the agent"는 클립보드 복사뿐이고 ⌘K handler는 찾지 못했다. `catch-up`은 desktop app 기록용.
+- `overview.md` 4절에 Q2 링크, 5절 미확인 문구 갱신. `next.md` 3절 행 9~12에 Q2를 Studio·편집 엔진 스펙 후보의 근거로 기록(스펙은 쓰지 않음).
+
+## [2026-11-20] ingest | paperclip feature map (feature map만)
+- `paperclipai/paperclip`을 `repos/paperclip`에 clone(`46dde54`, clean)하고 `scripts/analyze-repo.sh`로 `artifacts/paperclip/`(metadata·tokei·gh repo view)를 만들었다. LICENSE는 MIT, 하위 LICENSE 6개도 MIT.
+- 사용자가 목적 대신 "feature map만"을 골랐다. subagent 4개(실행 엔진 / 작업 도메인 / 통합·권한 / 배포 단위)가 진입점을 열었고, 메인 세션이 대표 심볼 40개를 grep으로 재확인했다. 실행·설치·빌드 없음.
+- `reports/paperclip/overview.md`(feature map 30행: 핵심 27 / 부속 3, 공유 계약 7, 문서-코드 차이 9건), `next.md`, `diagrams/structure.{json,html}`(archify 자동 검사 4개 통과, 시각 검토 안 함). `index.md`에 행 추가.
+
+## [2026-11-20] update | paperclip 목적·스펙 범위 지정
+- 사용자가 목적(사람과 에이전트의 상호작용, 여러 에이전트 관리)과 범위(행 2·3·4·5·7·10·11·12·13·15·16·17(에이전트 신원)·18)를 정했다. `overview.md` 1절 목적·스펙 범위, `index.md` 행을 고쳤다. 스펙은 아직 쓰지 않았다.
+
+## [2026-11-20] spec | paperclip 기능 스펙 18개 (draft)
+- 사용자가 21행을 범위에 넣고 Sonnet subagent로 작성하라고 했다. 공유 계약 C2·C4·C5·C6을 먼저 쓰고, 이어서 14행(2·3·4·5·7·10·11·12·13·15·16·17(에이전트 신원·권한)·18·21)을 병렬로 썼다.
+- 메인 점검: 스펙마다 고위험 R-ID 1~3개를 원본과 대조해 2.4에 남겼다. 고친 것은 C4 승인 reject wake 대상과 앞단 게이트 순서, C5 `onCancellationReady` 호출 adapter 목록과 세션 우선순위, C6 runtime-tools token scope, budgets-costs 조기 반환이다. 순환하던 `approvals` → `agents` depends를 뺐다.
+- 18개 모두 미결정이 남아 `draft`다. 독립 검토와 재구현 검증은 하지 않았다. `overview.md` 2절에 링크, feature map 정정(5·10·12·13·16·18·21행), "스펙 통합 검토"(대표 흐름, 새 행 후보 9개)를 반영했다. 3절 미확인 1건(서버가 쓰는 완료 댓글)을 닫았다.
+
+## [2026-11-20] ingest | tinyauth 초기화
+- `tinyauthapp/tinyauth`를 `repos/tinyauth`에 clone(`6dfdcf0`, clean)하고 `scripts/analyze-repo.sh`로 `artifacts/tinyauth/`(metadata·tokei)를 만들었다. LICENSE는 AGPL-3.0, 하위 LICENSE 없음. `git ls-files`·README·AGENTS.md만 훑었고 코드 본문·실행·설치 없음.
+- `reports/tinyauth/overview.md` 1절·2절 개요, `next.md`를 채웠다. 목적·스펙 범위는 미정이라 feature map은 쓰지 않았다. `index.md` 행, `handoff.md` 대기 행 추가.
+
+## [2026-11-20] ingest | tinyauth feature map (백엔드만)
+- 사용자 요청으로 프론트엔드를 뺀 백엔드 feature map을 `reports/tinyauth/overview.md` 2절에 썼다(14행: 핵심 12 / 부속 2, 공유 계약 4). 라우트·함수 시그니처 전체와 `proxyHandler`·`loginHandler`·context middleware·`getACLs`·`CreateSession` 본문을 읽었고 oidc·ldap·docker·kubernetes·tailscale 서비스 본문은 시그니처만 봤다. 실행 없음.
+
+## [2026-11-20] capability | tinyauth 백엔드 스펙 초안
+- 승인된 1~12행을 draft로 작성(4행 Docker만, Kubernetes·13·14 제외). GPT-6.1 Terra medium 작업자와 교차 검토로 실패·동시성 경계를 보완했다. 외부 paerser 고정 버전 소스도 확인했다.
+- 12개 모두 draft. 통합 검토·선행 관계 확정과 미결정 해소가 남았으며 재구현·실행 검증은 하지 않았다. overview·next·index·handoff 갱신.
+
 ## [2026-11-22] update | roast-room 복구
 - `5f86fb9`(불필요 opensource 제거)에서 지웠던 `reports/roast-room/`(overview, questions/q1-seat-communication.md)과 `artifacts/roast-room/repo-metadata.txt`를 `5f86fb9^`에서 복구했다. 내용 변경 없음.
 - `repos/roast-room`를 다시 clone(--depth 50)하고 분석 기준 `e40f406`으로 checkout했다(detached, clean). `index.md` 행 복원. 사유: herdr-discuss 다인 확장 설계의 참고(동시 round, 비발언 의장).
 - `scripts/check.py roast-room`: ERROR 0, NOTE 1(메타 sha 비교 불가: 옛 metadata 파일 이름이 `repo-metadata.txt`라 check가 읽지 못함, 추론).
+
+## [2026-11-22] ingest | claude-trading-skills (trading/, overview만)
+- `tradermonty/claude-trading-skills`를 `trading/repos/`에 clone(`917a9a6`, main, clean)하고 `trading/repos.lock.tsv`에 행을 추가했다. LICENSE는 MIT. README·`skills-index.yaml` 집계·workflow 2개·exposure-coach/breadth/crypto/vcp scorer 상수와 일부 헤더만 읽었고 실행·설치 없음.
+- `trading/reports/claude-trading-skills/overview.md`만 썼다(feature map 12행, 핵심 발견 7개, 적용 의견). 01~05·구조도·스펙·next.md는 요청 범위 밖이라 쓰지 않았다. `index.md` 행 추가. trading/은 `scripts/check.py` 대상이 아니라 돌리지 않았다.
