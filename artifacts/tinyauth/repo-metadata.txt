@@ -1,0 +1,6 @@
+repo_dir=/Users/kkh/Desktop/oss-analysis/repos/tinyauth
+name=tinyauth
+date=2026-11-20T07:21:04Z
+commit=6dfdcf048a82491e556b8635eaafb7cb557a902a
+origin=https://github.com/tinyauthapp/tinyauth
+worktree=clean
