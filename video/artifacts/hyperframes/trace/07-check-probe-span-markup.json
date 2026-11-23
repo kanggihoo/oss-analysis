@@ -1,0 +1,514 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "audio_src_not_found",
+        "severity": "error",
+        "message": "<audio> element references file(s) not found in the project: .media/audio/sfx/sfx_002.mp3, .media/audio/sfx/sfx_003.mp3. The rendered video will be silent.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/private/tmp/hfq/c/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add the missing files to the project directory, or update the src attributes to point to existing files."
+      }
+    ],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": false,
+    "errorCount": 16,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading assets/fonts/PretendardVariable.woff2",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:52142/assets/fonts/PretendardVariable.woff2"
+      },
+      {
+        "code": "request_failed",
+        "severity": "error",
+        "message": "Failed to load assets/fonts/PretendardVariable.woff2: net::ERR_ABORTED",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:52142/assets/fonts/PretendardVariable.woff2"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_002.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_002.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_002.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_002.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_003.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_003.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_002.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_002.mp3"
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "4 media element(s) failed to load (sfx-cut-1, sfx-cut-2, sfx-cut-3, sfx-chime), so their slot vs. source fit was not checked. A longer --timeout will not help: check that the source exists and plays in Chrome.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_002.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 14.25,
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_002.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_003.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 17.417,
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_003.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_002.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 9.875,
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_002.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_002.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 11.875,
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_002.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_002.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 13.875,
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_002.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_003.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 16.25,
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_003.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_002.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 8.916,
+        "timeRange": [
+          8.916,
+          10.031
+        ],
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_002.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_002.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 11.464,
+        "timeRange": [
+          11.464,
+          12.578
+        ],
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_002.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_002.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 12.737,
+        "timeRange": [
+          12.737,
+          13.852
+        ],
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_002.mp3"
+      },
+      {
+        "code": "http_error",
+        "severity": "error",
+        "message": "404 loading .media/audio/sfx/sfx_003.mp3",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "28.5",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 15.285,
+        "timeRange": [
+          15.285,
+          16.399
+        ],
+        "url": "http://127.0.0.1:52142/.media/audio/sfx/sfx_003.mp3"
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 28.5,
+    "samples": [
+      1.583,
+      4.75,
+      7.917,
+      11.083,
+      14.25,
+      17.417,
+      20.583,
+      23.75,
+      26.917
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.583,
+      7.917,
+      14.25,
+      20.583,
+      26.917
+    ],
+    "checked": 36,
+    "passed": 36
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 228
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "78b4a7ce-0f71-4162-aee2-8c56f8a628b6",
+    "revision": "cbff3cfd-6640-4cb8-842b-2438ffe131a4",
+    "report": "/private/tmp/hfq/c/.hyperframes/artifacts/checks/78b4a7ce-0f71-4162-aee2-8c56f8a628b6.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.59",
+    "updateAvailable": false
+  }
+}

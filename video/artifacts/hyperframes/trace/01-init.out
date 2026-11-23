@@ -1,0 +1,30 @@
+Created portfolio-film/
+  AGENTS.md
+  CLAUDE.md
+  hyperframes.json
+  index.html
+  meta.json
+  package.json
+
+Get started:
+
+  1. For the user: use your HyperFrames plugin, or install standalone skills with:
+     npx hyperframes skills update
+
+  2. Open this project with your AI coding agent:
+     cd portfolio-film then start Claude Code, Cursor, or your preferred agent
+
+  3. Try a starter prompt:
+     "Using /hyperframes, create a 15-second intro about [your topic]"
+     More patterns: https://hyperframes.heygen.com/prompting/overview?utm_source=cli
+
+  4. Preview in the browser:
+     cd portfolio-film && npm run dev
+
+  5. Check the composition:
+     cd portfolio-film && npm run check
+
+  6. Render to MP4 when ready:
+     cd portfolio-film && npm run render
+
+  Full docs: https://hyperframes.heygen.com/?utm_source=cli

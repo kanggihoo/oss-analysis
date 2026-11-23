@@ -1,7 +1,7 @@
 ---
 sha: "5979991d5f0af542fbb02ba906bdba4de52b2b64"
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-11-19
 ---
 
 # Next Session Plan: hyperframes
@@ -38,7 +38,7 @@ updated: 2026-11-17
 | runtime-adapters | U-01 waapi 역방향 seek에서 추적에서 뺀 `Animation` 복원, U-02 `waitFor` reject 재대기 반복 | 브라우저 실행 필요 |
 | capture-encode-engine | U-03 `protocolTimeout`의 실제 끊김(U-01·U-02·U-04·U-05 닫음, R-55~R-58 추가) | Puppeteer 소스·실행 필요 |
 | lint-check | U-01 `LINT_RULE_COUNT` 실행값(코드 주석 86, 손으로 센 배열 항목 106) (U-02 닫음, 부록 A 규칙 카탈로그 136행) | 실행 필요 |
-| cli-entry-init | U-01 인자 없이 실행했을 때 citty 출력(추론), U-02 소유 행이 없는 명령 14개 | 실행 필요 / 범위 결정 |
+| cli-entry-init | U-02 소유 행이 없는 명령 14개 (U-01 닫음: 2026-11-19 실행, R-08 실행 확인. R-57 `usage`, R-58 GSAP CDN 추가) | 범위 결정 |
 
 2026-11-17 후속 작업으로 "더 읽기만 하면 닫히는" 미결정 9개를 닫았다. 남은 6개는 실행·외부 소스가 필요하거나 범위 결정이다.
 
@@ -53,11 +53,14 @@ feature map에 행은 있지만 승인 범위(행 1~8) 밖이라 스펙을 쓰�
 
 | 기능 | 근거 | 상태 |
 |---|---|---|
-| 행 9 Studio·preview, 행 10 편집 엔진·인스펙터, 행 11 Player·slideshow·present, 행 12 색보정·VFX·셰이더 | feature map 행, 진입점은 overview 2절 | 범위 밖. 학습 목적이 확장되면 승인 |
+| 행 9 Studio·preview, 행 10 편집 엔진·인스펙터, 행 11 Player·slideshow·present, 행 12 색보정·VFX·셰이더 | feature map 행, 진입점은 overview 2절. 행 9·10의 진입점·실패 처리는 [Q2](questions/q2-studio-editing.md)가 코드로 확인(편집 라우트·SDK/REST 두 경로, history 연동, 편집 거부 사유): Studio·편집 엔진 스펙 후보의 근거 | 범위 밖. 학습 목적이 확장되면 승인. 스펙은 쓰지 않음 |
 | 행 14~16 스킬·미디어 도구·외부 가져오기 | 같음 | 범위 밖 |
 | 행 17 분산 렌더, 행 18 HeyGen 호스팅 | 같음(부속) | 기본 제외 |
 | 소유 행이 없는 명령군(검증·시각 점검 `snapshot`·`compare`·`diff`·`inspect`·`keyframes`, 데스크톱 앱 연동 `open`·`catch-up`, 설치 유지보수 7개) | cli-entry-init R-50, overview 2절 메모 | 새 행 후보. 행 7·10 사이 경계로 보임 |
+| `check`의 브라우저 섹션(runtime, layout, motion, contrast, craft, audio, hdr)과 `snapshot --review` | 2026-11-19 trace 코드 추적. 섹션별 담당 코드와 `ok` 판정은 [03-06-build-check-review.md](../../artifacts/hyperframes/trace/03-06-build-check-review.md) Q1, lint-check R-26·R-27에 개요만 있다. 측정 알고리즘(`layout-audit.browser.js` 3,000줄 이상, `contrast-audit.browser.js`, `craftAudit.ts`, `motionAudit.ts`, `checkAudio.ts`)과 `snapshot --review` 계획(`snapshotReview.ts`, Q3)은 소유 스펙이 없다 | 새 행 후보. 행 7·10 사이 경계. `craft`의 `line_unread` 오탐(텍스트 노드 구조 차이로 track이 끊김)과 `snapshot --review`의 beat·seam 규칙은 실행 확인된 동작이라 스펙 후보로 가치가 있다 |
+| `media-use resolve`(미디어 조달 자체: `.media/` 저장 위치, 프로젝트 manifest·전역 `~/.media` 캐시, 자동 재사용 바닥과 후보 힌트, 승격) | 2026-11-19 trace Q4. `packages/cli/src/media-use/resolve.mjs`(1405줄), `lib/manifest.mjs`, `lib/cache.mjs`, `lib/candidates.mjs`. 행 15(미디어 생성·분석 도구, 범위 밖)에 속하고 lint-check는 `missing_local_asset`·`audio_src_not_found`만 다룸 | 행 15 승인 시. 관찰: SKILL.md는 `assets/`, 코드와 `resolve.md`는 `.media/<type>/`(문서 불일치) |
 | 캡처 경로 선택·복구(`forceScreenshot` 트리거, plan 전이, 재시도 사다리) | render-orchestration 작성자 분리 제안 | 보류 |
+| 렌더 trace 후속 실행(`PRODUCER_EXPERIMENTAL_FAST_CAPTURE=true` 병렬 drawElement, 네트워크 차단 렌더로 번들 GSAP 확인, 5 MiB 초과 폰트) | [07-render.md](../../artifacts/hyperframes/trace/07-render.md) 11절 | 보류. 실행 허용이 필요하다 |
 | frame source 등록·`render` 콜백 작성 | runtime-adapters 작성자 제안, `docs/guides/frame-sources.md` | 보류 |
 
 ---

@@ -1,0 +1,123 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Pretendard";
+      src: url("assets/fonts/PretendardVariable.woff2") format("woff2");
+      font-weight: 100 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f7f7f5;
+      font-family: "Pretendard", sans-serif;
+      color: #111111;
+    }
+    .fixes-title {
+      position: absolute;
+      left: 160px;
+      top: 120px;
+      font-size: 64px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    #fixes-t0 span {
+      display: inline-block;
+      margin-right: 0.25em;
+    }
+    #fixes-counter {
+      position: absolute;
+      left: 160px;
+      top: 230px;
+      font-size: 200px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+    .fixes-seg {
+      position: absolute;
+      top: 600px;
+      height: 96px;
+    }
+    .fixes-seg .bar {
+      position: absolute;
+      inset: 0;
+      background: #111111;
+      transform-origin: center center;
+    }
+    .fixes-seg .lead {
+      position: absolute;
+      left: 50%;
+      top: 104px;
+      width: 2px;
+      height: 40px;
+      background: #111111;
+    }
+    .fixes-seg .lab {
+      position: absolute;
+      left: -200px;
+      right: -200px;
+      top: 152px;
+      text-align: center;
+      font-size: 32px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    #fixes-note {
+      position: absolute;
+      left: 160px;
+      top: 940px;
+      font-size: 28px;
+      font-weight: 500;
+      color: #6b6b66;
+    }
+  </style>
+  <div id="root" data-composition-id="fixes" data-width="1920" data-height="1080">
+    <h1 class="fixes-title" id="fixes-t0" data-layout-allow-overlap><span>측정해</span><span>보니,</span><span>원인은</span><span>셋</span></h1>
+    <h1 class="fixes-title" id="fixes-t1" data-layout-allow-overlap style="opacity: 0">selectinload로 쿼리 수 감소</h1>
+    <h1 class="fixes-title" id="fixes-t2" data-layout-allow-overlap style="opacity: 0">복합 인덱스 추가</h1>
+    <h1 class="fixes-title" id="fixes-t3" data-layout-allow-overlap style="opacity: 0">Redis 상품 cache 도입</h1>
+    <div id="fixes-counter">1.8초</div>
+    <div class="fixes-seg" id="fixes-base" style="left: 160px; width: 356px"><div class="bar"></div></div>
+    <div class="fixes-seg" id="fixes-n1" style="left: 522px; width: 622px">
+      <div class="bar" style="background: #9e9e97"></div><div class="lead"></div><div class="lab" data-layout-allow-overflow>N+1 쿼리</div>
+    </div>
+    <div class="fixes-seg" id="fixes-idx" style="left: 1150px; width: 356px">
+      <div class="bar" style="background: #b9b9b3"></div><div class="lead"></div><div class="lab" data-layout-allow-overflow>인덱스 누락</div>
+    </div>
+    <div class="fixes-seg" id="fixes-rep" style="left: 1512px; width: 266px">
+      <div class="bar" style="background: #d3d3cd"></div><div class="lead"></div><div class="lab" data-layout-allow-overflow>같은 상품 반복 조회</div>
+    </div>
+    <div id="fixes-note">구간 비율은 설명용 예시</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const counter = document.querySelector("#fixes-counter");
+      const clock = { v: 1.8 };
+      const show = () => {
+        counter.textContent = clock.v.toFixed(1) + "초";
+      };
+      const titleSwap = (from, to, at) => {
+        tl.fromTo(from, { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(8px)", duration: 0.15, ease: "power2.in", immediateRender: false }, at);
+        tl.fromTo(to, { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "expo.out", immediateRender: false }, at + 0.15);
+      };
+      const cut = (seg, at, from, to) => {
+        tl.fromTo(seg + " .lead, " + seg + " .lab", { opacity: 1 }, { opacity: 0, duration: 0.15, ease: "power2.in" }, at);
+        tl.fromTo(seg + " .bar", { scaleX: 1 }, { scaleX: 0, duration: 0.35, ease: "power3.in" }, at);
+        tl.fromTo(clock, { v: from }, { v: to, duration: 0.4, ease: "power2.out", onUpdate: show, immediateRender: false }, at + 0.1);
+      };
+      titleSwap("#fixes-t0", "#fixes-t1", 0.5);
+      cut("#fixes-n1", 0.8, 1.8, 1.1);
+      tl.fromTo("#fixes-idx", { x: 0 }, { x: -628, duration: 0.4, ease: "power2.inOut" }, 1.15);
+      tl.fromTo("#fixes-rep", { x: 0 }, { x: -628, duration: 0.4, ease: "power2.inOut" }, 1.15);
+      titleSwap("#fixes-t1", "#fixes-t2", 2.5);
+      cut("#fixes-idx", 2.8, 1.1, 0.7);
+      tl.to("#fixes-rep", { x: -990, duration: 0.4, ease: "power2.inOut" }, 3.15);
+      titleSwap("#fixes-t2", "#fixes-t3", 4.5);
+      cut("#fixes-rep", 4.8, 0.7, 0.4);
+      tl.fromTo("#fixes-note", { opacity: 1 }, { opacity: 0, duration: 0.3, ease: "power2.in" }, 5.4);
+      window.__timelines["fixes"] = tl;
+    })();
+  </script>
+</template>

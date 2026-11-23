@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "outputDir": "/tmp/hf-snap-fix",
+  "frames": [
+    {
+      "path": "/tmp/hf-snap-fix/frame-00-at-9.3s.png",
+      "time": 9.3
+    },
+    {
+      "path": "/tmp/hf-snap-fix/frame-01-at-10s.png",
+      "time": 10
+    },
+    {
+      "path": "/tmp/hf-snap-fix/frame-02-at-12s.png",
+      "time": 12
+    },
+    {
+      "path": "/tmp/hf-snap-fix/frame-03-at-14.5s.png",
+      "time": 14.5
+    },
+    {
+      "path": "/tmp/hf-snap-fix/frame-04-at-15.5s.png",
+      "time": 15.5
+    },
+    {
+      "path": "/tmp/hf-snap-fix/frame-05-at-24.8s.png",
+      "time": 24.8
+    },
+    {
+      "path": "/tmp/hf-snap-fix/frame-06-at-28.4s.png",
+      "time": 28.4
+    }
+  ],
+  "contactSheets": [
+    "/tmp/hf-snap-fix/contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.59",
+    "updateAvailable": false
+  }
+}

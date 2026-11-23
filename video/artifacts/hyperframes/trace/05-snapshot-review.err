@@ -1,0 +1,92 @@
+◆  Capturing review frames (beats, seams, phone) from portfolio-film
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Apple)" renderer="ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)")
+
+   Fonts: 1 loaded
+   Review: 12 beat(s) and 5 seam(s) within 0–28.5s
+[hyperframes] snapshot: frame 1/37 at 0.3s
+[hyperframes] snapshot: frame 2/37 at 2s
+[hyperframes] snapshot: frame 3/37 at 4.3s
+[hyperframes] snapshot: frame 4/37 at 6.5s
+[hyperframes] snapshot: frame 5/37 at 9.3s
+[hyperframes] snapshot: frame 6/37 at 12.5s
+[hyperframes] snapshot: frame 7/37 at 16.3s
+[hyperframes] snapshot: frame 8/37 at 18s
+[hyperframes] snapshot: frame 9/37 at 20.3s
+[hyperframes] snapshot: frame 10/37 at 22.25s
+[hyperframes] snapshot: frame 11/37 at 24.8s
+[hyperframes] snapshot: frame 12/37 at 26.5s
+[hyperframes] snapshot: frame 13/37 at 3.8s
+[hyperframes] snapshot: frame 14/37 at 3.9s
+[hyperframes] snapshot: frame 15/37 at 4s
+[hyperframes] snapshot: frame 16/37 at 4.1s
+[hyperframes] snapshot: frame 17/37 at 4.2s
+[hyperframes] snapshot: frame 18/37 at 8.8s
+[hyperframes] snapshot: frame 19/37 at 8.9s
+[hyperframes] snapshot: frame 20/37 at 9s
+[hyperframes] snapshot: frame 21/37 at 9.1s
+[hyperframes] snapshot: frame 22/37 at 9.2s
+[hyperframes] snapshot: frame 23/37 at 15.8s
+[hyperframes] snapshot: frame 24/37 at 15.9s
+[hyperframes] snapshot: frame 25/37 at 16s
+[hyperframes] snapshot: frame 26/37 at 16.1s
+[hyperframes] snapshot: frame 27/37 at 16.2s
+[hyperframes] snapshot: frame 28/37 at 19.8s
+[hyperframes] snapshot: frame 29/37 at 19.9s
+[hyperframes] snapshot: frame 30/37 at 20s
+[hyperframes] snapshot: frame 31/37 at 20.1s
+[hyperframes] snapshot: frame 32/37 at 20.2s
+[hyperframes] snapshot: frame 33/37 at 24.3s
+[hyperframes] snapshot: frame 34/37 at 24.4s
+[hyperframes] snapshot: frame 35/37 at 24.5s
+[hyperframes] snapshot: frame 36/37 at 24.6s
+[hyperframes] snapshot: frame 37/37 at 24.7s
+   Revision: 81957c57-f3e0-4e31-bfed-458ed050df81 (recorded-revision)
+   State: /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/video-state.json
+
+◇  37 snapshots saved to /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/beat-01-at-0.3s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/beat-02-at-2s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/beat-03-at-4.3s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/beat-04-at-6.5s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/beat-05-at-9.3s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/beat-06-at-12.5s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/beat-07-at-16.3s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/beat-08-at-18s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/beat-09-at-20.3s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/beat-10-at-22.25s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/beat-11-at-24.8s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/beat-12-at-26.5s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-01-1-at-3.8s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-01-2-at-3.9s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-01-3-at-4s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-01-4-at-4.1s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-01-5-at-4.2s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-02-1-at-8.8s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-02-2-at-8.9s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-02-3-at-9s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-02-4-at-9.1s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-02-5-at-9.2s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-03-1-at-15.8s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-03-2-at-15.9s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-03-3-at-16s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-03-4-at-16.1s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-03-5-at-16.2s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-04-1-at-19.8s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-04-2-at-19.9s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-04-3-at-20s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-04-4-at-20.1s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-04-5-at-20.2s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-05-1-at-24.3s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-05-2-at-24.4s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-05-3-at-24.5s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-05-4-at-24.6s.png
+   /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/seam-05-5-at-24.7s.png
+   Beat sheet (settled frame per scene): /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/review-beats.jpg
+     0.3s hook · 2s hook mid · 4.3s causes · 6.5s causes mid · 9.3s fixes · 12.5s fixes mid · 16.3s payoff · 18s payoff mid · 20.3s deploy · 22.25s deploy mid · 24.8s claim · 26.5s claim mid
+   Seam 1 at 4s (hook -> causes): /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/review-seam-01.jpg
+   Seam 2 at 9s (causes -> fixes): /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/review-seam-02.jpg
+   Seam 3 at 16s (fixes -> payoff): /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/review-seam-03.jpg
+   Seam 4 at 20s (payoff -> deploy): /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/review-seam-04.jpg
+   Seam 5 at 24.5s (deploy -> claim): /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/review-seam-05.jpg
+   Phone sheet (beats at 360 px wide): /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/0694f65f-0e92-4eb7-9b96-5ae49ba381ae/review-phone.jpg
+../bin/hf snapshot --review --json  4.94s user 1.29s system 72% cpu 8.644 total

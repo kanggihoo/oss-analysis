@@ -1,0 +1,597 @@
+{
+  "renderId": "241eaffb-f2c9-40bc-9023-22123801c772",
+  "totalElapsedMs": 21517,
+  "fps": 30,
+  "quality": "high",
+  "workers": 5,
+  "workerSizing": {
+    "workers": 5,
+    "boundBy": "memory",
+    "effectiveMaxWorkers": 8,
+    "cpuBasedWorkers": 8,
+    "memoryBasedWorkers": 5,
+    "frameBasedWorkers": 28,
+    "heapBasedWorkers": 24,
+    "heapLimitMb": 4192,
+    "totalMemoryMb": 16384,
+    "cpuCount": 10,
+    "captureCostMultiplier": 1,
+    "exceedsHeapAdvisory": false
+  },
+  "chunkedEncode": false,
+  "chunkSizeFrames": null,
+  "compositionDurationSeconds": 28.5,
+  "totalFrames": 855,
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "videoCount": 0,
+  "audioCount": 4,
+  "stages": {
+    "compileOnlyMs": 454,
+    "browserProbeMs": 168,
+    "compileMs": 634,
+    "videoExtractMs": 0,
+    "audioProcessMs": 1405,
+    "captureMs": 15416,
+    "captureFrameMs": 11568,
+    "captureSetupMs": 3848,
+    "encodeMs": 4880,
+    "assembleMs": 522
+  },
+  "tmpPeakBytes": 68847520,
+  "captureCalibration": {
+    "sampledFrames": [
+      0,
+      213,
+      427,
+      641,
+      854
+    ],
+    "p95Ms": 50,
+    "multiplier": 1,
+    "reasons": []
+  },
+  "captureAttempts": [
+    {
+      "attempt": 0,
+      "workers": 5,
+      "frameCount": 855,
+      "reason": "initial"
+    }
+  ],
+  "observability": {
+    "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772",
+    "compositionHash": "a707237d02916864",
+    "events": [
+      {
+        "phase": "pipeline",
+        "status": "checkpoint",
+        "elapsedMs": 5,
+        "message": "started",
+        "data": {
+          "format": "mp4",
+          "quality": "high",
+          "browserGpuMode": "auto",
+          "forceScreenshot": false,
+          "protocolTimeoutMs": 300000,
+          "pageNavigationTimeoutMs": 60000,
+          "playerReadyTimeoutMs": 45000,
+          "requestedWorkers": "auto"
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "compile",
+        "status": "start",
+        "elapsedMs": 7,
+        "data": {
+          "needsAlpha": false
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "compile",
+        "status": "end",
+        "elapsedMs": 466,
+        "durationMs": 459,
+        "data": {
+          "needsAlpha": false
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "compile",
+        "status": "checkpoint",
+        "elapsedMs": 469,
+        "message": "composition metadata resolved",
+        "data": {
+          "width": 1920,
+          "height": 1080,
+          "videoCount": 0,
+          "audioCount": 4,
+          "imageCount": 0,
+          "deviceScaleFactor": 1,
+          "forceScreenshot": false,
+          "compositionHash": "a707237d02916864"
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "browser_probe",
+        "status": "start",
+        "elapsedMs": 469,
+        "data": {
+          "forceScreenshot": false,
+          "stagePhase": "calibrating"
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "browser_probe",
+        "status": "end",
+        "elapsedMs": 638,
+        "durationMs": 169,
+        "data": {
+          "forceScreenshot": false,
+          "stagePhase": "calibrating"
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "browser_probe",
+        "status": "checkpoint",
+        "elapsedMs": 641,
+        "message": "duration resolved",
+        "data": {
+          "durationSeconds": 28.5,
+          "totalFrames": 855,
+          "compositionHash": "a707237d02916864",
+          "beginFrameStalled": false
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "video_extract",
+        "status": "start",
+        "elapsedMs": 641,
+        "data": {
+          "videoCount": 0
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "video_extract",
+        "status": "end",
+        "elapsedMs": 642,
+        "durationMs": 1,
+        "data": {
+          "videoCount": 0
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "video_extract",
+        "status": "checkpoint",
+        "elapsedMs": 652,
+        "message": "frames resolved",
+        "data": {
+          "videoCount": 0,
+          "extractedVideoCount": 0,
+          "totalFramesExtracted": 0,
+          "maxFramesPerVideo": 0,
+          "avgFramesPerExtractedVideo": null,
+          "vfrPreflightCount": null,
+          "vfrPreflightMs": null,
+          "cacheHits": null,
+          "cacheMisses": null,
+          "transientRetries": null,
+          "minVideoFrameCoverageRatio": null,
+          "authoredTimedClipCount": 11
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "hdr_detection",
+        "status": "checkpoint",
+        "elapsedMs": 652,
+        "message": "resolved",
+        "data": {
+          "requestedHdrMode": "auto",
+          "effectiveHdr": "sdr",
+          "nativeHdrVideoCount": 0,
+          "nativeHdrImageCount": 0
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "audio_process",
+        "status": "start",
+        "elapsedMs": 652,
+        "data": {
+          "audioCount": 4
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "file_server",
+        "status": "start",
+        "elapsedMs": 654,
+        "data": {
+          "reused": false
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "file_server",
+        "status": "end",
+        "elapsedMs": 662,
+        "durationMs": 8,
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "capture_calibration",
+        "status": "start",
+        "elapsedMs": 971,
+        "data": {
+          "stagePhase": "calibrating",
+          "forceScreenshot": false,
+          "totalFrames": 855,
+          "framesCompleted": 0,
+          "captureMode": "drawelement",
+          "captureOperation": "drawElement"
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "audio_process",
+        "status": "end",
+        "elapsedMs": 2057,
+        "durationMs": 1405,
+        "data": {
+          "audioCount": 4
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "capture_calibration",
+        "status": "end",
+        "elapsedMs": 4498,
+        "durationMs": 3527,
+        "data": {
+          "stagePhase": "calibrating",
+          "forceScreenshot": false,
+          "totalFrames": 855,
+          "framesCompleted": 0,
+          "captureMode": "drawelement",
+          "captureOperation": "drawElement"
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "capture_calibration",
+        "status": "checkpoint",
+        "elapsedMs": 4499,
+        "message": "resolved",
+        "data": {
+          "forceScreenshot": false,
+          "multiplier": 1,
+          "p95Ms": 50,
+          "medianMs": 48
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "worker_resolution",
+        "status": "checkpoint",
+        "elapsedMs": 4500,
+        "message": "resolved",
+        "data": {
+          "workerCount": 5
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "capture_strategy",
+        "status": "checkpoint",
+        "elapsedMs": 4500,
+        "message": "resolved",
+        "data": {
+          "workerCount": 5,
+          "forceScreenshot": false,
+          "captureBeyondViewport": null,
+          "useStreamingEncode": false,
+          "useLayeredComposite": false,
+          "usePageSideCompositing": false,
+          "hasHdrContent": false,
+          "hasShaderTransitions": false,
+          "isPngSequence": false
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "capture_disk",
+        "status": "start",
+        "elapsedMs": 4503,
+        "data": {
+          "stagePhase": "capturing",
+          "needsAlpha": false,
+          "workerCount": 5,
+          "forceScreenshot": false,
+          "totalFrames": 855,
+          "framesCompleted": 0,
+          "captureMode": "screenshot",
+          "captureOperation": "captureScreenshot"
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "capture_disk",
+        "status": "end",
+        "elapsedMs": 16069,
+        "durationMs": 11566,
+        "data": {
+          "stagePhase": "capturing",
+          "needsAlpha": false,
+          "workerCount": 5,
+          "forceScreenshot": false,
+          "totalFrames": 855,
+          "framesCompleted": 855,
+          "captureMode": "screenshot",
+          "captureOperation": "encode"
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "encode",
+        "status": "start",
+        "elapsedMs": 16070,
+        "data": {
+          "stagePhase": "capturing",
+          "hasAudio": true,
+          "isPngSequence": false,
+          "isGif": false,
+          "chunkedEncode": false,
+          "workerCount": 5,
+          "forceScreenshot": false,
+          "totalFrames": 855,
+          "framesCompleted": 855,
+          "captureMode": "screenshot",
+          "captureOperation": "encode"
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "encode",
+        "status": "end",
+        "elapsedMs": 20951,
+        "durationMs": 4880,
+        "data": {
+          "stagePhase": "capturing",
+          "hasAudio": true,
+          "isPngSequence": false,
+          "isGif": false,
+          "chunkedEncode": false,
+          "workerCount": 5,
+          "forceScreenshot": false,
+          "totalFrames": 855,
+          "framesCompleted": 855,
+          "captureMode": "screenshot",
+          "captureOperation": "encode"
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "assemble",
+        "status": "start",
+        "elapsedMs": 20952,
+        "data": {
+          "stagePhase": "capturing",
+          "hasAudio": true,
+          "workerCount": 5,
+          "forceScreenshot": false,
+          "totalFrames": 855,
+          "framesCompleted": 855,
+          "captureMode": "screenshot",
+          "captureOperation": "encode"
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "assemble",
+        "status": "end",
+        "elapsedMs": 21475,
+        "durationMs": 522,
+        "data": {
+          "stagePhase": "capturing",
+          "hasAudio": true,
+          "workerCount": 5,
+          "forceScreenshot": false,
+          "totalFrames": 855,
+          "framesCompleted": 855,
+          "captureMode": "screenshot",
+          "captureOperation": "encode"
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      },
+      {
+        "phase": "pipeline",
+        "status": "checkpoint",
+        "elapsedMs": 21522,
+        "message": "artifact validated",
+        "data": {
+          "totalElapsedMs": 21517
+        },
+        "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+      }
+    ],
+    "eventCount": 27,
+    "lastEvent": {
+      "phase": "pipeline",
+      "status": "checkpoint",
+      "elapsedMs": 21522,
+      "message": "artifact validated",
+      "data": {
+        "totalElapsedMs": 21517
+      },
+      "renderJobId": "241eaffb-f2c9-40bc-9023-22123801c772"
+    },
+    "browserDiagnostics": {
+      "total": 0,
+      "errors": 0,
+      "pageErrors": 0,
+      "requestFailed": 0,
+      "httpErrors": 0,
+      "navigationStarts": 0,
+      "navigationFailures": 0,
+      "consoleErrors": 0,
+      "consoleWarnings": 0
+    },
+    "capture": {
+      "forceScreenshot": false,
+      "captureMode": "screenshot",
+      "browserGpuMode": "hardware",
+      "protocolTimeoutMs": 300000,
+      "pageNavigationTimeoutMs": 60000,
+      "playerReadyTimeoutMs": 45000,
+      "chromeBrowserRssPeakMb": 90,
+      "chromeRendererRssPeakMb": 146,
+      "chromeRssLastMb": 386,
+      "chromeGpuProcessSeenLastSample": true,
+      "chromeMemorySamples": 4,
+      "workerCount": 5,
+      "compositionElementCount": 119,
+      "compositionElementCountSource": "static",
+      "compositionElementTags": {
+        "div": 62,
+        "span": 36,
+        "h1": 10,
+        "audio": 4,
+        "meta": 2,
+        "em": 2,
+        "head": 1,
+        "body": 1,
+        "html": 1
+      },
+      "arollVideoCount": 0,
+      "heygenVideoCount": 0,
+      "adaptersUsed": [
+        "gsap"
+      ],
+      "audioCount": 4,
+      "imageCount": 0,
+      "subCompositionCount": 0,
+      "audioGroupCount": 0,
+      "colorGradingCount": 0,
+      "hasLut": false,
+      "rootBodyMismatch": false,
+      "rootBodyDeltaPxBucket": "0",
+      "captureParallelStream": "eligible_off",
+      "capturePath": "disk",
+      "useStreamingEncode": false,
+      "useLayeredComposite": false,
+      "usePageSideCompositing": false,
+      "hasHdrContent": false,
+      "videoFrameWindow": "off",
+      "captureBeyondViewport": false
+    },
+    "extraction": {
+      "videoCount": 0,
+      "extractedVideoCount": 0,
+      "totalFramesExtracted": 0,
+      "maxFramesPerVideo": 0,
+      "authoredTimedClipCount": 11
+    },
+    "init": {
+      "initDurationMs": 1869,
+      "tweenCount": 54,
+      "elementCount": 134
+    }
+  },
+  "captureAvgMs": 14,
+  "subTimelineWait": "ready",
+  "captureP50Ms": 60,
+  "captureSeekAvgMs": 10,
+  "captureBeforeCaptureAvgMs": 5,
+  "captureScreenshotAvgMs": 51,
+  "peakRssMb": 367,
+  "peakHeapUsedMb": 154,
+  "staticDedup": {
+    "enabled": true,
+    "armed": true,
+    "predictedFrames": 1945,
+    "reusedFrames": 323,
+    "verifiedFrames": 1930,
+    "verificationOutcomes": [
+      "verified"
+    ],
+    "plannedRuns": 20,
+    "completedRuns": 20,
+    "screenshots": 50,
+    "seeks": 55,
+    "comparisons": 30,
+    "verificationElapsedMs": 2708
+  },
+  "chromeMemory": {
+    "browserRssPeakMb": 104,
+    "rendererRssPeakMb": 143,
+    "rssLastMb": 1910,
+    "gpuProcessSeenLastSample": true,
+    "samples": 15
+  },
+  "drawElement": {
+    "mode": "screenshot",
+    "clampReason": "parallel",
+    "workerInversion": "none",
+    "compositionElementCount": 119,
+    "compositionElementCountSource": "static",
+    "compositionElementTags": {
+      "div": 62,
+      "span": 36,
+      "h1": 10,
+      "audio": 4,
+      "meta": 2,
+      "em": 2,
+      "head": 1,
+      "body": 1,
+      "html": 1
+    },
+    "arollVideoCount": 0,
+    "heygenVideoCount": 0,
+    "adaptersUsed": [
+      "gsap"
+    ],
+    "audioCount": 4,
+    "imageCount": 0,
+    "subCompositionCount": 0,
+    "audioGroupCount": 0,
+    "colorGradingCount": 0,
+    "hasLut": false,
+    "rootBodyMismatch": false,
+    "rootBodyDeltaPxBucket": "0",
+    "vfxHostCount": 0,
+    "vfxTypes": "",
+    "parallelRouter": "none",
+    "workerEncode": false,
+    "verifyArmed": 0,
+    "verifyChecked": 0,
+    "verifyInitMs": 0,
+    "selfVerifyFallback": false,
+    "blankSuspects": 0,
+    "blankDeterministicAccepts": 0,
+    "blankRecaptures": 0,
+    "boundaryFrames": 0,
+    "riskFrames": 0,
+    "ncprFallbacks": 0,
+    "frameTimeouts": 0
+  },
+  "host": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpuCount": 10,
+    "totalMemMb": 16384,
+    "nodeVersion": "v26.10.0",
+    "gpuDisabled": false
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "outputDir": "/Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/6c3977bc-00a4-491f-afbe-5320cb105a31",
+  "frames": [
+    {
+      "path": "/Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/6c3977bc-00a4-491f-afbe-5320cb105a31/frame-00-at-9.3s.png",
+      "time": 9.3
+    },
+    {
+      "path": "/Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/6c3977bc-00a4-491f-afbe-5320cb105a31/frame-01-at-10s.png",
+      "time": 10
+    },
+    {
+      "path": "/Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/6c3977bc-00a4-491f-afbe-5320cb105a31/frame-02-at-10.5s.png",
+      "time": 10.5
+    },
+    {
+      "path": "/Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/6c3977bc-00a4-491f-afbe-5320cb105a31/frame-03-at-12s.png",
+      "time": 12
+    },
+    {
+      "path": "/Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/6c3977bc-00a4-491f-afbe-5320cb105a31/frame-04-at-13s.png",
+      "time": 13
+    },
+    {
+      "path": "/Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/6c3977bc-00a4-491f-afbe-5320cb105a31/frame-05-at-14.5s.png",
+      "time": 14.5
+    },
+    {
+      "path": "/Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/6c3977bc-00a4-491f-afbe-5320cb105a31/frame-06-at-15.5s.png",
+      "time": 15.5
+    },
+    {
+      "path": "/Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/6c3977bc-00a4-491f-afbe-5320cb105a31/frame-07-at-24.8s.png",
+      "time": 24.8
+    },
+    {
+      "path": "/Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/6c3977bc-00a4-491f-afbe-5320cb105a31/frame-08-at-28.4s.png",
+      "time": 28.4
+    }
+  ],
+  "contactSheets": [
+    "/Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/snapshots/6c3977bc-00a4-491f-afbe-5320cb105a31/contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.59",
+    "updateAvailable": false
+  }
+}

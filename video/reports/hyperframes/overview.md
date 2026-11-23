@@ -47,7 +47,7 @@ HTML·CSS·미디어·"seek 가능한 애니메이션"을 **결정적(determinis
 | 15 | 미디어 생성·분석 도구 (패밀리) | `media-use`(음악·이미지·보이스·아바타 생성), `tts`, `transcribe`(whisper·parakeet·sherpa), `remove-background`, `beats`, `measure`(curve·cuts·face·look 등 11종), `media-treatment`, `normalize-audio`. 외부 모델·HeyGen API 의존이 큼 | `packages/cli/src/commands/{media-use,tts,transcribe,remove-background,beats,measure}.ts`, `src/{tts,whisper,background-removal,media-use,measure}/` | 8 | 핵심 | `capabilities/media-tools.md` · 미작성 | 코드 확인(등록부), 개별 구현 미탐색 |
 | 16 | 외부 소스 가져오기 (패밀리) | `figma`(asset·component·tokens·download), `reverse`(영상→프로젝트), `capture video`, Remotion 이식 스킬 | `packages/core/src/figma/`, `commands/{figma,reverse,capture}.ts`, `commands/figma/*.ts`, `skills/{figma,reverse-any-video,remotion-to-hyperframes}/` | 1, 14 | 핵심 | `capabilities/import-sources.md` · 미작성 | 코드 확인(파일 존재), 추론 |
 | 17 | 분산 렌더 (Lambda·Cloud Run·k8s) | 렌더를 plan → chunk 렌더 → 조립으로 쪼개 AWS Lambda, GCP Cloud Run + Workflows에서 실행. 배포용 CDK·Terraform·예제 포함 | `packages/producer/src/distributed.ts`(`assembleV2`·`renderChunkV2`), `services/distributed/*.ts`, `packages/aws-lambda/src/handler.ts`, `packages/gcp-cloud-run/src/server.ts`, `commands/{lambda,cloudrun}.ts`, `examples/` | 5 | 부속 | `capabilities/distributed-render.md` · 미작성 | 코드 확인(파일·export), 흐름 미확인 |
-| 18 | HeyGen 호스팅 연동 | `auth` 로그인, `cloud render/get/list/delete`, `publish`·`share`(리뷰 버전 업로드·공유 상태)·`billing`·`usage` | `packages/cli/src/commands/{auth,cloud,publish,share,billing,usage}.ts`, `commands/cloud/*.ts`, `packages/share/src/index.mjs`, `reviewClient.mjs` | 5 | 부속 | `capabilities/heygen-hosting.md` · 미작성 | 코드 확인(파일 존재), 서버 측 범위 밖 |
+| 18 | HeyGen 호스팅 연동 | `auth` 로그인, `cloud render/get/list/delete`, `publish`·`share`(리뷰 버전 업로드·공유 상태)·`billing` (`usage`는 harness 구독 사용량 조회라 행 8 `cli-entry-init` R-57) | `packages/cli/src/commands/{auth,cloud,publish,share,billing}.ts`, `commands/cloud/*.ts`, `packages/share/src/index.mjs`, `reviewClient.mjs` | 5 | 부속 | `capabilities/heygen-hosting.md` · 미작성 | 코드 확인(파일 존재), 서버 측 범위 밖 |
 
 **공유 계약** (여러 기능이 같이 쓰는 데이터·프로토콜. 코드로 확인한 것만)
 
@@ -97,10 +97,11 @@ HTML·CSS·미디어·"seek 가능한 애니메이션"을 **결정적(determinis
 
 ## 4. 질문과 조사 기록 (Questions)
 
-없음.
+- [Q1](questions/q1-run-roles-sync-guidance.md): 실제 실행([trace](../../artifacts/hyperframes/trace/00-overview.md))으로 본 AI 몫(storyline·SPEC·장면 HTML·REVIEW)과 CLI 몫(init·조달·check·snapshot·preview·render), GSAP 직접 작성과의 차이, runtime adapter와 Remotion, 음성 경로, 소리 싱크(같은 초 좌표, chime 0.45초 어긋남), 작성 지침의 범위.
+- [Q2](questions/q2-studio-editing.md): `npx hyperframes preview` 브라우저 편집기에서 사람이 편집할 수 있는 것(캔버스·타임라인·정적 tween·오디오 `data-*`·변수·코드·파일·렌더)을 코드로 확인. 편집은 HTML inline style·`data-*`·GSAP 문장 byte splice로 파일에 직접 쓰이고(history는 `history --since mine`과 같은 저장소), helper·loop·`onUpdate`·selector 미해결 tween은 거부된다. 우리 프로젝트는 `fixes.html`의 `titleSwap`·`cut`(IIFE 안)과 `causes.html`의 `steps.forEach`가 편집 불가로 보인다(추론). 실행하지 않음.
 
 ## 5. 다음 작업 및 연계 링크
 
 - **기능 스펙**: 없음(feature map 18행 중 승인 범위 1~8 작성 중)
-- 미확인: 실제 렌더 실행(`npx hyperframes init/render`), `renderOrchestrator` 단계별 흐름, 런타임의 seek 구현(`packages/core/src/runtime`), Studio 구조.
+- 미확인: 실제 렌더 실행(`npx hyperframes init/render`), `renderOrchestrator` 단계별 흐름, 런타임의 seek 구현(`packages/core/src/runtime`). Studio 편집 경로는 [Q2](questions/q2-studio-editing.md)에서 코드로 읽었고 실행은 하지 않았다.
 - 의존성 설치·빌드는 하지 않음(모노레포가 커서 실행 실험 시 9장 절차로 진행).

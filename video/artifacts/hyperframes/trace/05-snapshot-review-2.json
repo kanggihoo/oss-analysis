@@ -1,0 +1,459 @@
+{
+  "ok": true,
+  "outputDir": "/tmp/hf-review",
+  "frames": [
+    {
+      "path": "/tmp/hf-review/beat-01-at-0.3s.png",
+      "time": 0.3,
+      "role": "beat",
+      "label": "hook"
+    },
+    {
+      "path": "/tmp/hf-review/beat-02-at-2s.png",
+      "time": 2,
+      "role": "beat",
+      "label": "hook mid"
+    },
+    {
+      "path": "/tmp/hf-review/beat-03-at-4.3s.png",
+      "time": 4.3,
+      "role": "beat",
+      "label": "causes"
+    },
+    {
+      "path": "/tmp/hf-review/beat-04-at-6.5s.png",
+      "time": 6.5,
+      "role": "beat",
+      "label": "causes mid"
+    },
+    {
+      "path": "/tmp/hf-review/beat-05-at-9.3s.png",
+      "time": 9.3,
+      "role": "beat",
+      "label": "fixes"
+    },
+    {
+      "path": "/tmp/hf-review/beat-06-at-12.5s.png",
+      "time": 12.5,
+      "role": "beat",
+      "label": "fixes mid"
+    },
+    {
+      "path": "/tmp/hf-review/beat-07-at-16.3s.png",
+      "time": 16.3,
+      "role": "beat",
+      "label": "payoff"
+    },
+    {
+      "path": "/tmp/hf-review/beat-08-at-18s.png",
+      "time": 18,
+      "role": "beat",
+      "label": "payoff mid"
+    },
+    {
+      "path": "/tmp/hf-review/beat-09-at-20.3s.png",
+      "time": 20.3,
+      "role": "beat",
+      "label": "deploy"
+    },
+    {
+      "path": "/tmp/hf-review/beat-10-at-22.25s.png",
+      "time": 22.25,
+      "role": "beat",
+      "label": "deploy mid"
+    },
+    {
+      "path": "/tmp/hf-review/beat-11-at-24.8s.png",
+      "time": 24.8,
+      "role": "beat",
+      "label": "claim"
+    },
+    {
+      "path": "/tmp/hf-review/beat-12-at-26.5s.png",
+      "time": 26.5,
+      "role": "beat",
+      "label": "claim mid"
+    },
+    {
+      "path": "/tmp/hf-review/seam-01-1-at-3.8s.png",
+      "time": 3.8,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/tmp/hf-review/seam-01-2-at-3.9s.png",
+      "time": 3.9,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/tmp/hf-review/seam-01-3-at-4s.png",
+      "time": 4,
+      "role": "seam",
+      "label": "cut hook -> causes"
+    },
+    {
+      "path": "/tmp/hf-review/seam-01-4-at-4.1s.png",
+      "time": 4.1,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/tmp/hf-review/seam-01-5-at-4.2s.png",
+      "time": 4.2,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/tmp/hf-review/seam-02-1-at-8.8s.png",
+      "time": 8.8,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/tmp/hf-review/seam-02-2-at-8.9s.png",
+      "time": 8.9,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/tmp/hf-review/seam-02-3-at-9s.png",
+      "time": 9,
+      "role": "seam",
+      "label": "cut causes -> fixes"
+    },
+    {
+      "path": "/tmp/hf-review/seam-02-4-at-9.1s.png",
+      "time": 9.1,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/tmp/hf-review/seam-02-5-at-9.2s.png",
+      "time": 9.2,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/tmp/hf-review/seam-03-1-at-15.8s.png",
+      "time": 15.8,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/tmp/hf-review/seam-03-2-at-15.9s.png",
+      "time": 15.9,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/tmp/hf-review/seam-03-3-at-16s.png",
+      "time": 16,
+      "role": "seam",
+      "label": "cut fixes -> payoff"
+    },
+    {
+      "path": "/tmp/hf-review/seam-03-4-at-16.1s.png",
+      "time": 16.1,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/tmp/hf-review/seam-03-5-at-16.2s.png",
+      "time": 16.2,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/tmp/hf-review/seam-04-1-at-19.8s.png",
+      "time": 19.8,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/tmp/hf-review/seam-04-2-at-19.9s.png",
+      "time": 19.9,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/tmp/hf-review/seam-04-3-at-20s.png",
+      "time": 20,
+      "role": "seam",
+      "label": "cut payoff -> deploy"
+    },
+    {
+      "path": "/tmp/hf-review/seam-04-4-at-20.1s.png",
+      "time": 20.1,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/tmp/hf-review/seam-04-5-at-20.2s.png",
+      "time": 20.2,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "/tmp/hf-review/seam-05-1-at-24.3s.png",
+      "time": 24.3,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "/tmp/hf-review/seam-05-2-at-24.4s.png",
+      "time": 24.4,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "/tmp/hf-review/seam-05-3-at-24.5s.png",
+      "time": 24.5,
+      "role": "seam",
+      "label": "cut deploy -> claim"
+    },
+    {
+      "path": "/tmp/hf-review/seam-05-4-at-24.6s.png",
+      "time": 24.6,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "/tmp/hf-review/seam-05-5-at-24.7s.png",
+      "time": 24.7,
+      "role": "seam",
+      "label": "+0.2"
+    }
+  ],
+  "contactSheets": [
+    "/tmp/hf-review/review-beats.jpg",
+    "/tmp/hf-review/review-seam-01.jpg",
+    "/tmp/hf-review/review-seam-02.jpg",
+    "/tmp/hf-review/review-seam-03.jpg",
+    "/tmp/hf-review/review-seam-04.jpg",
+    "/tmp/hf-review/review-seam-05.jpg",
+    "/tmp/hf-review/review-phone.jpg"
+  ],
+  "review": {
+    "window": [
+      0,
+      28.5
+    ],
+    "scenes": [
+      {
+        "id": "hook",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "id": "causes",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "id": "fixes",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "id": "payoff",
+        "start": 16,
+        "end": 20
+      },
+      {
+        "id": "deploy",
+        "start": 20,
+        "end": 24.5
+      },
+      {
+        "id": "claim",
+        "start": 24.5,
+        "end": 28.5
+      }
+    ],
+    "beats": [
+      {
+        "time": 0.3,
+        "label": "hook",
+        "path": "/tmp/hf-review/beat-01-at-0.3s.png"
+      },
+      {
+        "time": 2,
+        "label": "hook mid",
+        "path": "/tmp/hf-review/beat-02-at-2s.png"
+      },
+      {
+        "time": 4.3,
+        "label": "causes",
+        "path": "/tmp/hf-review/beat-03-at-4.3s.png"
+      },
+      {
+        "time": 6.5,
+        "label": "causes mid",
+        "path": "/tmp/hf-review/beat-04-at-6.5s.png"
+      },
+      {
+        "time": 9.3,
+        "label": "fixes",
+        "path": "/tmp/hf-review/beat-05-at-9.3s.png"
+      },
+      {
+        "time": 12.5,
+        "label": "fixes mid",
+        "path": "/tmp/hf-review/beat-06-at-12.5s.png"
+      },
+      {
+        "time": 16.3,
+        "label": "payoff",
+        "path": "/tmp/hf-review/beat-07-at-16.3s.png"
+      },
+      {
+        "time": 18,
+        "label": "payoff mid",
+        "path": "/tmp/hf-review/beat-08-at-18s.png"
+      },
+      {
+        "time": 20.3,
+        "label": "deploy",
+        "path": "/tmp/hf-review/beat-09-at-20.3s.png"
+      },
+      {
+        "time": 22.25,
+        "label": "deploy mid",
+        "path": "/tmp/hf-review/beat-10-at-22.25s.png"
+      },
+      {
+        "time": 24.8,
+        "label": "claim",
+        "path": "/tmp/hf-review/beat-11-at-24.8s.png"
+      },
+      {
+        "time": 26.5,
+        "label": "claim mid",
+        "path": "/tmp/hf-review/beat-12-at-26.5s.png"
+      }
+    ],
+    "seams": [
+      {
+        "time": 4,
+        "from": "hook",
+        "to": "causes",
+        "times": [
+          3.8,
+          3.9,
+          4,
+          4.1,
+          4.2
+        ],
+        "paths": [
+          "/tmp/hf-review/seam-01-1-at-3.8s.png",
+          "/tmp/hf-review/seam-01-2-at-3.9s.png",
+          "/tmp/hf-review/seam-01-3-at-4s.png",
+          "/tmp/hf-review/seam-01-4-at-4.1s.png",
+          "/tmp/hf-review/seam-01-5-at-4.2s.png"
+        ],
+        "sheet": "/tmp/hf-review/review-seam-01.jpg"
+      },
+      {
+        "time": 9,
+        "from": "causes",
+        "to": "fixes",
+        "times": [
+          8.8,
+          8.9,
+          9,
+          9.1,
+          9.2
+        ],
+        "paths": [
+          "/tmp/hf-review/seam-02-1-at-8.8s.png",
+          "/tmp/hf-review/seam-02-2-at-8.9s.png",
+          "/tmp/hf-review/seam-02-3-at-9s.png",
+          "/tmp/hf-review/seam-02-4-at-9.1s.png",
+          "/tmp/hf-review/seam-02-5-at-9.2s.png"
+        ],
+        "sheet": "/tmp/hf-review/review-seam-02.jpg"
+      },
+      {
+        "time": 16,
+        "from": "fixes",
+        "to": "payoff",
+        "times": [
+          15.8,
+          15.9,
+          16,
+          16.1,
+          16.2
+        ],
+        "paths": [
+          "/tmp/hf-review/seam-03-1-at-15.8s.png",
+          "/tmp/hf-review/seam-03-2-at-15.9s.png",
+          "/tmp/hf-review/seam-03-3-at-16s.png",
+          "/tmp/hf-review/seam-03-4-at-16.1s.png",
+          "/tmp/hf-review/seam-03-5-at-16.2s.png"
+        ],
+        "sheet": "/tmp/hf-review/review-seam-03.jpg"
+      },
+      {
+        "time": 20,
+        "from": "payoff",
+        "to": "deploy",
+        "times": [
+          19.8,
+          19.9,
+          20,
+          20.1,
+          20.2
+        ],
+        "paths": [
+          "/tmp/hf-review/seam-04-1-at-19.8s.png",
+          "/tmp/hf-review/seam-04-2-at-19.9s.png",
+          "/tmp/hf-review/seam-04-3-at-20s.png",
+          "/tmp/hf-review/seam-04-4-at-20.1s.png",
+          "/tmp/hf-review/seam-04-5-at-20.2s.png"
+        ],
+        "sheet": "/tmp/hf-review/review-seam-04.jpg"
+      },
+      {
+        "time": 24.5,
+        "from": "deploy",
+        "to": "claim",
+        "times": [
+          24.3,
+          24.4,
+          24.5,
+          24.6,
+          24.7
+        ],
+        "paths": [
+          "/tmp/hf-review/seam-05-1-at-24.3s.png",
+          "/tmp/hf-review/seam-05-2-at-24.4s.png",
+          "/tmp/hf-review/seam-05-3-at-24.5s.png",
+          "/tmp/hf-review/seam-05-4-at-24.6s.png",
+          "/tmp/hf-review/seam-05-5-at-24.7s.png"
+        ],
+        "sheet": "/tmp/hf-review/review-seam-05.jpg"
+      }
+    ],
+    "sheets": {
+      "beats": [
+        "/tmp/hf-review/review-beats.jpg"
+      ],
+      "seams": [
+        "/tmp/hf-review/review-seam-01.jpg",
+        "/tmp/hf-review/review-seam-02.jpg",
+        "/tmp/hf-review/review-seam-03.jpg",
+        "/tmp/hf-review/review-seam-04.jpg",
+        "/tmp/hf-review/review-seam-05.jpg"
+      ],
+      "phone": [
+        "/tmp/hf-review/review-phone.jpg"
+      ]
+    },
+    "notes": []
+  },
+  "_meta": {
+    "version": "0.9.59",
+    "updateAvailable": false
+  }
+}

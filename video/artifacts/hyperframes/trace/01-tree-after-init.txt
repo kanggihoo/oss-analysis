@@ -1,0 +1,7 @@
+portfolio-film
+portfolio-film/AGENTS.md
+portfolio-film/CLAUDE.md
+portfolio-film/hyperframes.json
+portfolio-film/index.html
+portfolio-film/meta.json
+portfolio-film/package.json

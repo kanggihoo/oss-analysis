@@ -1,0 +1,21 @@
+┌  hyperframes preview
+
+  Project   portfolio-film
+  Studio    http://localhost:3002/#project/portfolio-film
+  Server    http://localhost:3002
+  Desktop   Keep editing by chatting with Framey in the desktop app: hyperframes open . (this stops the background preview)
+
+  Running in the background. Log: /Users/kkh/.local/state/hyperframes/previews/9c5178fe3dae1669.log
+  Changes reload automatically in the studio.
+
+  Stop with: hyperframes preview /Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film --stop
+
+
+  Project   portfolio-film
+  Studio    http://127.0.0.1:3002/#project/portfolio-film
+  Server    http://127.0.0.1:3002
+  Desktop   Keep editing by chatting with Framey in the desktop app: hyperframes open . (this stops the background preview)
+
+  Background preview running (PID 17200).
+  Log: /Users/kkh/.local/state/hyperframes/previews/9c5178fe3dae1669.log
+

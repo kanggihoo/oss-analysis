@@ -13,7 +13,7 @@
 `rea-video`의 README는 분해 결과를 `capsule-cinema`로 넘겨 재제작한다고 설명한다. 그래서 두 축이 이어지는 지점(읽은 결과를 만드는 쪽이 받는 형식)이 비교의 관심사다. 이 연결은 README 기준이라 `미확인`이고, 코드로 확인하면 여기에 적는다.
 
 - 분석 목적: 레포마다 다르다. `hyperframes`는 학습, `claude-video`는 요청 때 기본값(기능 스펙화), `rea-video`는 **미정**이다. 사용자가 정하면 여기에 적는다.
-- 현재 단계: `claude-video`는 feature map과 구조도까지 있고 범위 승인을 기다린다. `hyperframes`는 기능 스펙 8개가 있다. `rea-video`는 feature map 20행(핵심 19/부속 1)까지 있고 목적은 미정이다. `capsule-cinema`는 clone만 했고 overview는 아직 없다.
+- 현재 단계: `claude-video`는 feature map과 구조도까지 있고 범위 승인을 기다린다. `hyperframes`는 기능 스펙 8개가 있고, 2026-11-19에 기본 경로를 실제로 끝까지 실행한 trace(`artifacts/hyperframes/trace/`, clone은 `repos/hyperframes`, 작업 폴더는 `repos/_scratch/`)가 있다. `rea-video`는 feature map 20행(핵심 19/부속 1)까지 있고 목적은 미정이다. `capsule-cinema`는 clone만 했고 overview는 아직 없다.
 
 ## 디렉터리
 

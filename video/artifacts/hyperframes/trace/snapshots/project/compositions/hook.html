@@ -1,0 +1,95 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Pretendard";
+      src: url("assets/fonts/PretendardVariable.woff2") format("woff2");
+      font-weight: 100 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f7f7f5;
+      font-family: "Pretendard", sans-serif;
+      color: #111111;
+    }
+    #hook-title {
+      position: absolute;
+      left: 160px;
+      top: 120px;
+      font-size: 64px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    #hook-title span {
+      display: inline-block;
+      margin-right: 0.25em;
+    }
+    #hook-counter {
+      position: absolute;
+      left: 160px;
+      top: 230px;
+      font-size: 200px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+    #hook-track {
+      position: absolute;
+      left: 160px;
+      top: 600px;
+      width: 1600px;
+      height: 96px;
+    }
+    #hook-bar {
+      position: absolute;
+      inset: 0;
+      background: #111111;
+      transform-origin: left center;
+    }
+    #hook-tick {
+      position: absolute;
+      left: 0;
+      top: -16px;
+      width: 2px;
+      height: 128px;
+      background: #111111;
+    }
+    #hook-axis {
+      position: absolute;
+      left: 160px;
+      top: 724px;
+      font-size: 28px;
+      font-weight: 500;
+      color: #6b6b66;
+    }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+    <h1 id="hook-title"><span>피크</span><span>시간,</span><span>주문</span><span>조회</span><span>p95</span></h1>
+    <div id="hook-counter">0.0초</div>
+    <div id="hook-track"><div id="hook-tick"></div><div id="hook-bar"></div></div>
+    <div id="hook-axis">요청 시작 0초</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const counter = document.querySelector("#hook-counter");
+      const clock = { v: 0 };
+      tl.fromTo("#hook-title span", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.067, ease: "power2.out" }, 0.1);
+      tl.fromTo("#hook-bar", { scaleX: 0 }, { scaleX: 1, duration: 2.2, ease: "none" }, 0.2);
+      tl.fromTo(
+        clock,
+        { v: 0 },
+        {
+          v: 1.8,
+          duration: 2.2,
+          ease: "none",
+          onUpdate: () => {
+            counter.textContent = clock.v.toFixed(1) + "초";
+          },
+        },
+        0.2,
+      );
+      window.__timelines["hook"] = tl;
+    })();
+  </script>
+</template>

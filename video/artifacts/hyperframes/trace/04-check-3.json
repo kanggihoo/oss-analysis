@@ -1,0 +1,255 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 28.5,
+    "samples": [
+      1.583,
+      4.75,
+      7.917,
+      11.083,
+      14.25,
+      17.417,
+      20.583,
+      23.75,
+      26.917
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.583,
+      7.917,
+      14.25,
+      20.583,
+      26.917
+    ],
+    "checked": 36,
+    "passed": 36
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"피크 시간, 주문 조회 p95\" (5 words) is on screen 0.27 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "피크 시간, 주문 조회 p95",
+        "selector": "#causes-title-old",
+        "dataAttributes": {},
+        "sourceFile": "compositions/causes.html",
+        "bbox": {
+          "x": 160,
+          "y": 120,
+          "width": 617.67,
+          "height": 76
+        },
+        "time": 4,
+        "words": 5,
+        "seconds": 0.273,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 3.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.75,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.875,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 4.125,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 4.25,
+            "opacity": 0.59,
+            "heightPx": 76
+          },
+          {
+            "time": 4.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.625,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"측정해 보니, 원인은 셋\" (4 words) is on screen 0.64 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "측정해 보니, 원인은 셋",
+        "selector": "#fixes-t0",
+        "dataAttributes": {},
+        "sourceFile": "compositions/fixes.html",
+        "bbox": {
+          "x": 160,
+          "y": 120,
+          "width": 541.86,
+          "height": 76
+        },
+        "time": 9,
+        "words": 4,
+        "seconds": 0.641,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 8.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.75,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.875,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 9.125,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 9.25,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 9.375,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 9.5,
+            "opacity": 1,
+            "heightPx": 76
+          },
+          {
+            "time": 9.625,
+            "opacity": 0.7,
+            "heightPx": 76
+          },
+          {
+            "time": 9.75,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.875,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 228
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "7b65baf1-5086-4e42-b9f0-26f48c7bd8bd",
+    "revision": "6adc2930-0e17-4c42-b629-80fde3c56534",
+    "report": "/Users/kkh/Desktop/oss-analysis/video/repos/_scratch/portfolio-film/.hyperframes/artifacts/checks/7b65baf1-5086-4e42-b9f0-26f48c7bd8bd.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.59",
+    "updateAvailable": false
+  }
+}

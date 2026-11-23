@@ -1,0 +1,90 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Pretendard";
+      src: url("assets/fonts/PretendardVariable.woff2") format("woff2");
+      font-weight: 100 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f7f7f5;
+      font-family: "Pretendard", sans-serif;
+      color: #111111;
+    }
+    .deploy-counter {
+      position: absolute;
+      left: 160px;
+      top: 230px;
+      font-size: 200px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+    #deploy-title {
+      position: absolute;
+      left: 160px;
+      top: 120px;
+      font-size: 64px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    #deploy-track {
+      position: absolute;
+      left: 160px;
+      top: 600px;
+      width: 1600px;
+      height: 96px;
+    }
+    #deploy-bar {
+      position: absolute;
+      inset: 0;
+      background: #e8590c;
+      transform-origin: left center;
+    }
+    #deploy-how {
+      position: absolute;
+      left: 160px;
+      top: 724px;
+      font-size: 28px;
+      font-weight: 500;
+      color: #6b6b66;
+    }
+    #deploy-count {
+      position: absolute;
+      left: 160px;
+      top: 820px;
+      font-size: 64px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    #deploy-count em {
+      font-style: normal;
+      color: #e8590c;
+    }
+  </style>
+  <div id="root" data-composition-id="deploy" data-width="1920" data-height="1080">
+    <div class="deploy-counter" id="deploy-c04" style="color: #e8590c">0.4초</div>
+    <div class="deploy-counter" id="deploy-c40" style="opacity: 0">40분</div>
+    <div class="deploy-counter" id="deploy-c8" style="color: #e8590c; opacity: 0">8분</div>
+    <h1 id="deploy-title">배포 시간</h1>
+    <div id="deploy-track"><div id="deploy-bar"></div></div>
+    <div id="deploy-how">GitHub Actions · blue/green 전환 · 실패 시 자동 rollback</div>
+    <div id="deploy-count">월 배포 4회 → <em>22회</em></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#deploy-c04", { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(8px)", duration: 0.15, ease: "power2.in" }, 0.1);
+      tl.fromTo("#deploy-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "expo.out" }, 0.15);
+      tl.fromTo("#deploy-bar", { scaleX: 0.2225, backgroundColor: "#e8590c" }, { scaleX: 1, backgroundColor: "#b9b9b3", duration: 0.6, ease: "expo.out" }, 0.2);
+      tl.fromTo("#deploy-c40", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "expo.out" }, 0.3);
+      tl.fromTo("#deploy-how", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 0.9);
+      tl.to("#deploy-bar", { scaleX: 0.2, backgroundColor: "#e8590c", duration: 0.35, ease: "power3.in" }, 1.6);
+      tl.to("#deploy-c40", { opacity: 0, filter: "blur(8px)", duration: 0.15, ease: "power2.in" }, 1.8);
+      tl.fromTo("#deploy-c8", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "expo.out" }, 1.95);
+      tl.fromTo("#deploy-count", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "expo.out" }, 2.4);
+      window.__timelines["deploy"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,120 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Pretendard";
+      src: url("assets/fonts/PretendardVariable.woff2") format("woff2");
+      font-weight: 100 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f7f7f5;
+      font-family: "Pretendard", sans-serif;
+      color: #111111;
+    }
+    #causes-title {
+      position: absolute;
+      left: 160px;
+      top: 120px;
+      font-size: 64px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    #causes-title-old {
+      position: absolute;
+      left: 160px;
+      top: 120px;
+      font-size: 64px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    #causes-title-old span,
+    #causes-title span {
+      display: inline-block;
+      margin-right: 0.25em;
+    }
+    #causes-counter {
+      position: absolute;
+      left: 160px;
+      top: 230px;
+      font-size: 200px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+    .causes-seg {
+      position: absolute;
+      top: 600px;
+      height: 96px;
+    }
+    .causes-seg .bar {
+      position: absolute;
+      inset: 0;
+      background: #111111;
+    }
+    .causes-seg .lead {
+      position: absolute;
+      left: 50%;
+      top: 104px;
+      width: 2px;
+      height: 40px;
+      background: #111111;
+    }
+    .causes-seg .lab {
+      position: absolute;
+      left: -200px;
+      right: -200px;
+      top: 152px;
+      text-align: center;
+      font-size: 32px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    #causes-note {
+      position: absolute;
+      left: 160px;
+      top: 940px;
+      font-size: 28px;
+      font-weight: 500;
+      color: #6b6b66;
+    }
+  </style>
+  <div id="root" data-composition-id="causes" data-width="1920" data-height="1080">
+    <h1 id="causes-title-old"><span>피크</span><span>시간,</span><span>주문</span><span>조회</span><span>p95</span></h1>
+    <h1 id="causes-title"><span>측정해</span><span>보니,</span><span>원인은</span><span>셋</span></h1>
+    <div id="causes-counter">1.8초</div>
+    <div class="causes-seg" id="causes-base" style="left: 160px; width: 356px"><div class="bar"></div></div>
+    <div class="causes-seg" id="causes-n1" style="left: 516px; width: 622px">
+      <div class="bar"></div><div class="lead"></div><div class="lab" data-layout-allow-overflow>N+1 쿼리</div>
+    </div>
+    <div class="causes-seg" id="causes-idx" style="left: 1138px; width: 356px">
+      <div class="bar"></div><div class="lead"></div><div class="lab" data-layout-allow-overflow>인덱스 누락</div>
+    </div>
+    <div class="causes-seg" id="causes-rep" style="left: 1494px; width: 266px">
+      <div class="bar"></div><div class="lead"></div><div class="lab" data-layout-allow-overflow>같은 상품 반복 조회</div>
+    </div>
+    <div id="causes-note">구간 비율은 설명용 예시</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#causes-title-old", { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in" }, 0.1);
+      tl.fromTo("#causes-title span", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.067, ease: "power2.out" }, 0.3);
+      tl.fromTo("#causes-n1", { x: 0 }, { x: 6, duration: 0.4, ease: "power2.inOut" }, 0.3);
+      tl.fromTo("#causes-idx", { x: 0 }, { x: 12, duration: 0.4, ease: "power2.inOut" }, 0.3);
+      tl.fromTo("#causes-rep", { x: 0 }, { x: 18, duration: 0.4, ease: "power2.inOut" }, 0.3);
+      const steps = [
+        ["#causes-n1", "#9e9e97", 0.8],
+        ["#causes-idx", "#b9b9b3", 1.5],
+        ["#causes-rep", "#d3d3cd", 2.2],
+      ];
+      steps.forEach(([sel, color, at]) => {
+        tl.fromTo(sel + " .bar", { backgroundColor: "#111111" }, { backgroundColor: color, duration: 0.4, ease: "power2.inOut" }, at);
+        tl.fromTo(sel + " .lead", { opacity: 0, scaleY: 0 }, { opacity: 1, scaleY: 1, transformOrigin: "top center", duration: 0.3, ease: "expo.out" }, at + 0.1);
+        tl.fromTo(sel + " .lab", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "expo.out" }, at + 0.2);
+      });
+      tl.fromTo("#causes-note", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 2.8);
+      window.__timelines["causes"] = tl;
+    })();
+  </script>
+</template>

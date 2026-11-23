@@ -1,0 +1,10 @@
+media-use: 1 similar cached asset already exists — run `resolve --candidates --type sfx --intent "soft mouse click"` to review and reuse instead of fetching.
+media-use: heygen CLI not found — it's the free path for bgm/image/voice/avatar-video. Install the CLI from https://developers.heygen.com/cli, then run: hyperframes auth login
+resolved sfx_001 → .media/audio/sfx/sfx_001.mp3 (sfx, 11.1s)
+[soft mouse click] exit=0
+media-use: heygen CLI not found — it's the free path for bgm/image/voice/avatar-video. Install the CLI from https://developers.heygen.com/cli, then run: hyperframes auth login
+resolved sfx_002 → .media/audio/sfx/sfx_002.mp3 (sfx, 2.3s)
+[scissors snip cut] exit=0
+media-use: heygen CLI not found — it's the free path for bgm/image/voice/avatar-video. Install the CLI from https://developers.heygen.com/cli, then run: hyperframes auth login
+resolved sfx_003 → .media/audio/sfx/sfx_003.mp3 (sfx, 2.5s)
+[bright chime success] exit=0
