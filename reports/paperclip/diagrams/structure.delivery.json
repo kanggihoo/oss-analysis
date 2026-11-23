@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "a1377f4d-4a9d-46d1-adb7-d86ee62a2721",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/Users/kkh/Desktop/oss-analysis/reports/paperclip/diagrams/structure.json",
+  "output": "/Users/kkh/Desktop/oss-analysis/reports/paperclip/diagrams/structure.html",
+  "specification": {
+    "sha256": "1d4e07d8b362504d859311427373ae9d206aaabec1345087c6e21c1c7b28551f",
+    "bytes": 8284
+  },
+  "artifact": {
+    "sha256": "e609200f8028c512746d65be28421572dbdd13cd9b203216ea29b6b966ba6233",
+    "bytes": 870929
+  }
+}

@@ -1298,6 +1298,12 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 - 정정과 발견: Stage 1·2 확인 서버(`--daemon`)가 세 번 사라졌다(원인 미확인, 기본 idle 900초 포함). `--wait-only`가 같은 포트로 복구하고, 마지막은 PowerShell `Start-Process`로 분리해 정상 확정했다. `--timeout 0` 사용. agent가 서버에 HTTP를 보내지 않고 `recommendations.stage2.json`을 쓰면 서버가 요청 때 읽는 구조임을 로그로 확인했다(`04b`).
 - 이 run에서 하지 않은 것: Step 5(이미지 출처 `none`), 템플릿 모드(`free_design`), `--native-charts-and-tables`(표는 shape로 변환됨), `preset-shape-vocabulary.md` 읽기(필수 core였는데 누락), 페이지별 `modules:` 한 줄(P01, P06만), 5장 뒤 lock 재읽기. 자세한 목록은 `06-07-executor-and-export.md` 2절·4절.
 
+## [2026-11-19] workflow | 레포 explainer 지침과 템플릿 추가
+- `EXPLAINER-PROMPT.md`: reports를 archify explainer로 보여 주는 절차. 개요 1장(결론 → 대표 동작의 코드 경로 → 모듈 구조 → feature map → 더 보기)을 먼저 만들고, 상세는 사용자가 고른 노드·모듈·기능·질문만 추가해 `page:` 링크로 잇는다.
+- `templates/explainer-overview.archify.md`, `templates/explainer-detail.archify.md`: 패널 순서·id·제목을 고정. steps는 입력·코드·출력·처리·검증 라벨 행.
+- `scripts/render-explainer.py`: 원본 clone(`repos/<repo>`)을 `--repo-root`로 넘겨 기준 SHA의 원본 줄을 인용하고, `page:` 링크 대상을 확인한다. book-to-skill 값으로 채운 견본 개요·상세가 통과했다.
+- `AGENTS.md` 상황별 표에 explainer 행 추가.
+
 ## [2026-11-22] update | roast-room 복구
 - `5f86fb9`(불필요 opensource 제거)에서 지웠던 `reports/roast-room/`(overview, questions/q1-seat-communication.md)과 `artifacts/roast-room/repo-metadata.txt`를 `5f86fb9^`에서 복구했다. 내용 변경 없음.
 - `repos/roast-room`를 다시 clone(--depth 50)하고 분석 기준 `e40f406`으로 checkout했다(detached, clean). `index.md` 행 복원. 사유: herdr-discuss 다인 확장 설계의 참고(동시 round, 비발언 의장).

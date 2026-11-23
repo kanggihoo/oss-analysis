@@ -1,0 +1,6 @@
+repo_dir=/Users/kkh/Desktop/oss-analysis/repos/paperclip
+name=paperclip
+date=2026-11-19T18:58:56Z
+commit=46dde54f521b4a21ee2c1ce2540cbed0a962b7a6
+origin=https://github.com/paperclipai/paperclip.git
+worktree=clean

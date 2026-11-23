@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "architecture",
+  "quality": "showcase",
+  "specification": {
+    "path": "/Users/kkh/Desktop/oss-analysis/reports/paperclip/diagrams/structure.json",
+    "sha256": "1d4e07d8b362504d859311427373ae9d206aaabec1345087c6e21c1c7b28551f",
+    "bytes": 8284
+  },
+  "artifact": {
+    "path": "/Users/kkh/Desktop/oss-analysis/reports/paperclip/diagrams/structure.html",
+    "sha256": "e609200f8028c512746d65be28421572dbdd13cd9b203216ea29b6b966ba6233",
+    "bytes": 870929
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/Users/kkh/Desktop/oss-analysis/reports/paperclip/diagrams/structure.finalize.json",
+    "summaryReceipt": "/Users/kkh/Desktop/oss-analysis/reports/paperclip/diagrams/structure.finalize-summary.json",
+    "browserCheckReceipt": "/Users/kkh/Desktop/oss-analysis/reports/paperclip/diagrams/structure.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.2.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-19T19:13:42.171Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 3201,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

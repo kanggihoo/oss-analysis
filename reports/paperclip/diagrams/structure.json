@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Paperclip 전체 모듈 구조 (control plane → agent run)",
+    "output": "reports/paperclip/diagrams/structure.html",
+    "locale": "ko",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/paperclipai/paperclip.git",
+      "provider": "github",
+      "link_mode": "web",
+      "revision": "46dde54f521b4a21ee2c1ce2540cbed0a962b7a6"
+    }
+  },
+  "components": [
+    { "id": "user", "type": "external", "label": "Board 사용자", "sublabel": "브라우저", "pos": [40, 40], "size": [140, 64] },
+    { "id": "ui", "type": "frontend", "label": "Web UI", "sublabel": "React SPA", "pos": [270, 40], "size": [150, 64],
+      "sources": [ { "path": "ui/src/main.tsx", "line": 141, "label": "LiveUpdatesProvider" }, { "path": "ui/src/api/client.ts", "line": 8, "label": "BASE=/api" } ] },
+    { "id": "cli", "type": "frontend", "label": "paperclipai CLI", "sublabel": "onboard · run · 도메인 명령", "pos": [270, 200], "size": [150, 64],
+      "sources": [ { "path": "cli/src/index.ts", "line": 63, "label": "commander program" }, { "path": "cli/src/client/http.ts", "line": 53, "label": "PaperclipApiClient" } ] },
+    { "id": "assistant", "type": "external", "label": "외부 assistant", "sublabel": "MCP client", "pos": [270, 360], "size": [150, 64],
+      "sources": [ { "path": "server/src/routes/public-mcp.ts", "line": 43, "label": "publicMcpIngressRoutes" } ] },
+    { "id": "chat", "type": "external", "label": "채팅 provider", "sublabel": "Slack · Discord · Teams", "pos": [270, 520], "size": [150, 64],
+      "sources": [ { "path": "server/src/routes/chat-channels.ts", "line": 795, "label": "chatWebhookRoutes" }, { "path": "server/src/services/chat-channels.ts", "line": 1297, "label": "heartbeat.wakeup" } ] },
+    { "id": "api", "type": "backend", "label": "HTTP 서버", "sublabel": "/api REST · WS · MCP ingress", "tag": "actorMiddleware", "pos": [530, 40], "size": [160, 544],
+      "sources": [ { "path": "server/src/app.ts", "line": 1149, "label": "app.use(/api)" }, { "path": "server/src/middleware/auth.ts", "line": 275, "label": "actorMiddleware" }, { "path": "server/src/index.ts", "line": 1095, "label": "live events WS" } ] },
+    { "id": "domain", "type": "backend", "label": "도메인 서비스", "sublabel": "issue · agent · approval · budget", "pos": [800, 40], "size": [170, 64],
+      "sources": [ { "path": "server/src/services/issues.ts", "line": 7164, "label": "issueService" }, { "path": "server/src/services/issue-assignment-wakeup.ts", "line": 26, "end_line": 54, "label": "wake hand-off" }, { "path": "server/src/services/approvals.ts", "line": 173, "label": "approvalService" } ] },
+    { "id": "db", "type": "database", "label": "Postgres", "sublabel": "Drizzle · embedded 가능", "pos": [1060, 40], "size": [160, 64],
+      "sources": [ { "path": "packages/db/src/client.ts", "line": 619, "label": "createDb" } ] },
+    { "id": "heartbeat", "type": "backend", "label": "Heartbeat", "sublabel": "wake queue · run 실행", "pos": [800, 200], "size": [170, 64],
+      "sources": [ { "path": "server/src/services/heartbeat/queue.ts", "line": 2774, "label": "enqueueWakeup" }, { "path": "server/src/services/heartbeat.ts", "line": 1965, "label": "executeRunAttempt" }, { "path": "server/src/services/heartbeat/run-completion.ts", "line": 402, "label": "completeRun" } ] },
+    { "id": "runner", "type": "backend", "label": "Native runner", "sublabel": "실험 · Rust runnerd", "tag": "부속", "pos": [1060, 200], "size": [160, 64],
+      "sources": [ { "path": "server/src/services/heartbeat/runtime-execution.ts", "line": 661, "label": "native 분기" }, { "path": "server/src/services/native-runtime/native-session-executor.ts", "line": 10569, "label": "executePaperclipNativeSession" } ] },
+    { "id": "adapters", "type": "backend", "label": "Adapter registry", "sublabel": "claude · codex · … execute()", "pos": [800, 360], "size": [170, 64],
+      "sources": [ { "path": "server/src/adapters/registry.ts", "line": 1164, "label": "getServerAdapter" }, { "path": "packages/adapter-utils/src/types.ts", "line": 508, "label": "ServerAdapterModule" }, { "path": "server/src/services/heartbeat/runtime-execution.ts", "line": 897, "label": "adapter.execute" } ] },
+    { "id": "env", "type": "backend", "label": "환경 · 워크스페이스", "sublabel": "lease · worktree", "pos": [1060, 360], "size": [160, 64],
+      "sources": [ { "path": "server/src/services/heartbeat/workspace-preparation.ts", "line": 658, "label": "acquireForRun" }, { "path": "server/src/services/heartbeat/workspace-preparation.ts", "line": 1004, "label": "realizeExecutionWorkspace" } ] },
+    { "id": "agentproc", "type": "external", "label": "Agent CLI 프로세스", "sublabel": "Claude Code · Codex …", "pos": [800, 520], "size": [170, 64],
+      "sources": [ { "path": "packages/adapters/claude-local/src/server/execute.ts", "line": 1003, "label": "runAdapterExecutionTargetProcess" }, { "path": "server/src/services/heartbeat/runtime-execution.ts", "line": 279, "label": "createLocalAgentJwt" } ] },
+    { "id": "gateway", "type": "security", "label": "Tool gateway", "sublabel": "policy.decide · MCP", "pos": [800, 680], "size": [170, 64],
+      "sources": [ { "path": "server/src/routes/tool-gateway.ts", "line": 267, "label": "mcpGatewayProtocolRoutes" }, { "path": "server/src/services/tool-gateway.ts", "line": 1522, "label": "policy.decide" } ] },
+    { "id": "plugins", "type": "backend", "label": "Plugin workers", "sublabel": "SDK JSON-RPC", "pos": [1060, 680], "size": [160, 64],
+      "sources": [ { "path": "server/src/services/plugin-worker-manager.ts", "line": 4072, "label": "createPluginWorkerManager" }, { "path": "packages/plugins/sdk/src/define-plugin.ts", "line": 625, "label": "definePlugin" } ] }
+  ],
+  "connections": [
+    { "id": "user-ui", "from": "user", "to": "ui", "label": "사용" },
+    { "id": "ui-api", "from": "ui", "to": "api", "label": "REST · WS", "variant": "emphasis" },
+    { "id": "cli-api", "from": "cli", "to": "api", "label": "HTTP" },
+    { "id": "assistant-api", "from": "assistant", "to": "api", "label": "MCP OAuth", "variant": "security" },
+    { "id": "chat-api", "from": "chat", "to": "api", "label": "webhook" },
+    { "id": "api-domain", "from": "api", "to": "domain", "label": "services", "variant": "emphasis" },
+    { "id": "domain-db", "from": "domain", "to": "db", "label": "SQL" },
+    { "id": "domain-heartbeat", "from": "domain", "to": "heartbeat", "label": "wakeup()", "variant": "emphasis" },
+    { "id": "heartbeat-runner", "from": "heartbeat", "to": "runner", "label": "native", "variant": "dashed" },
+    { "id": "heartbeat-env", "from": "heartbeat", "to": "env", "label": "lease", "fromSide": "right", "toSide": "left", "via": [[1015, 232], [1015, 392]] },
+    { "id": "heartbeat-adapters", "from": "heartbeat", "to": "adapters", "label": "execute()", "variant": "emphasis" },
+    { "id": "adapters-agent", "from": "adapters", "to": "agentproc", "label": "spawn", "variant": "emphasis" },
+    { "id": "agent-api", "from": "agentproc", "to": "api", "label": "REST+JWT", "variant": "security" },
+    { "id": "agent-gateway", "from": "agentproc", "to": "gateway", "label": "tools/call" },
+    { "id": "gateway-plugins", "from": "gateway", "to": "plugins", "label": "plugin tool" }
+  ],
+  "cards": [
+    { "dot": "emerald", "title": "주 흐름", "items": ["이슈 생성·할당 → issueService → queueIssueAssignmentWakeup → heartbeat.wakeup", "queue가 run을 claim → 워크스페이스·환경 준비 → adapter.execute()", "에이전트 프로세스가 run JWT로 REST를 호출해 결과를 이슈에 남김(추론)"] },
+    { "dot": "amber", "title": "그림에서 묶거나 뺀 것", "items": ["Live events WS는 HTTP 서버 노드에 포함(index.ts:1095)", "Deadline scheduler(routines·timers·retry)는 heartbeat·domain을 깨움: 노드 생략", "heartbeat도 heartbeat_runs를 DB에 씀, env→plugin sandbox RPC 생략"] },
+    { "dot": "rose", "title": "부속·실험", "items": ["Native runner는 paperclip_runner adapter + 실험 플래그일 때만", "Cloud managed·tailscale broker·docs는 그리지 않음"] }
+  ]
+}

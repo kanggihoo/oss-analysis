@@ -17,5 +17,6 @@
 | 레포에 대한 질문 (답한 뒤 기능 스펙 트리거 확인까지) | [3장](OSS_ANALYSIS_WORKFLOW.md#3-질문과-답변), [7장](OSS_ANALYSIS_WORKFLOW.md#7-근거와-검증-수준), [8장](OSS_ANALYSIS_WORKFLOW.md#8-설명과-문서화) |
 | 기능 스펙 작성 | [4장](OSS_ANALYSIS_WORKFLOW.md#4-기능-스펙) |
 | 분석한 레포의 새 커밋 | [5장](OSS_ANALYSIS_WORKFLOW.md#5-레포가-업데이트됐을-때) |
+| 분석한 레포를 페이지(explainer)로 보여 달라는 요청, 개요 페이지에 상세 추가 | [EXPLAINER-PROMPT.md](EXPLAINER-PROMPT.md) |
 | 세션 마무리 | [6장](OSS_ANALYSIS_WORKFLOW.md#6-세션-마무리) |
 | 저장 위치, 주제 폴더, reports frontmatter | [1장](OSS_ANALYSIS_WORKFLOW.md#1-저장-위치), [SCHEMA.md](SCHEMA.md) |
