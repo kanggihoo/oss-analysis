@@ -1368,3 +1368,28 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 ## [2026-11-22] ingest | claude-trading-skills (trading/, overview만)
 - `tradermonty/claude-trading-skills`를 `trading/repos/`에 clone(`917a9a6`, main, clean)하고 `trading/repos.lock.tsv`에 행을 추가했다. LICENSE는 MIT. README·`skills-index.yaml` 집계·workflow 2개·exposure-coach/breadth/crypto/vcp scorer 상수와 일부 헤더만 읽었고 실행·설치 없음.
 - `trading/reports/claude-trading-skills/overview.md`만 썼다(feature map 12행, 핵심 발견 7개, 적용 의견). 01~05·구조도·스펙·next.md는 요청 범위 밖이라 쓰지 않았다. `index.md` 행 추가. trading/은 `scripts/check.py` 대상이 아니라 돌리지 않았다.
+
+## [2026-11-24] ingest | Ghost-Downloader-3 (feature map)
+- `XiaoYouChR/Ghost-Downloader-3`를 `repos/`에 clone(`83aaefb`, main, clean). LICENSE는 GPL-3.0. `scripts/analyze-repo.sh`로 `artifacts/Ghost-Downloader-3/`(repo-metadata, tokei, pygount) 생성.
+- `engine.py`·`loader.py`·`feature_service.py` 전문, `models/pack.py`·`task.py` 일부, `task_service.py` 큐 로직, 13개 pack parser 진입점, 확장 manifest를 읽고 `reports/Ghost-Downloader-3/overview.md`에 feature map 24행·공유 계약 4·parser 우선순위 표를 썼다. 실행·설치 없음.
+- archify로 구조도(`reports/Ghost-Downloader-3/diagrams/structure.{json,html}`)를 그렸다. finalize 4 gate 통과, 시각 검토 없음. 3절 그림 해설과 6행 검증 수준을 갱신했다.
+- 분석 목적 미정, 범위 승인 전이라 스펙은 쓰지 않았다. `index.md` 행, `handoff.md` 대기 행, `next.md` 추가.
+
+## [2026-11-24] update | stack-diagram (visualization/)
+- `caru-ini/stack-diagram`을 `visualization/repos/stack-diagram`에 최신 `main`(`1b37594`, 2026-11-23, clean)으로 clone하고 `repos.lock.tsv`·`repo-metadata.txt`·`GUIDE.md`·`index.md`를 갱신했다.
+- `5af3b09..1b37594` diff를 확인해 `overview.md` 1절(달라진 점 표)·2절(feature map 행 2~5, 7~10: Databricks/k8s/CNCF 공식 아이콘 소스, built HTML 읽기 경고, PoW 상한 26비트 및 `ICON_PREFIXES` 확장)·`next.md`를 업데이트했다.
+- `EXPLAINER-PROMPT.md` 지침에 따라 `visualization/reports/stack-diagram/explainer/overview.archify.md`를 작성하고 `scripts/render-explainer.py`로 `overview.html`을 렌더했다(`overview.md` 3절 연결).
+
+## [2026-11-24] capability | stack-diagram (visualization/)
+- 승인 범위(핵심 행 1~5 + 공유 계약 C1·C2) 7개 스펙 작성 및 메인 세션 원본 대조 점검 완료(`ready` 7, 재구현 미수행, 독립 검토 미실행 — 사용자 요청).
+- `overview.md` 1·2절, `index.md`, `handoff.md` 대기 행 제거, `scripts/check.py stack-diagram` 통과 확인.
+
+## [2026-11-24] q1 | stack-diagram (visualization/)
+- [q1-how-drawing-and-icons-work.md](visualization/reports/stack-diagram/questions/q1-how-drawing-and-icons-work.md) 작성: 다이어그램 수동 좌표 배치 방식, 로고 수집 출처(공식 세트 6종 + 브랜드 체인 3단 + Lucide), `build.py`의 base64 data URI 치환 구조 정리 및 `overview.md` 4절 연결.
+
+## [2026-11-24] q2 | stack-diagram (visualization/)
+- [q2-ai-vs-script-responsibilities.md](visualization/reports/stack-diagram/questions/q2-ai-vs-script-responsibilities.md) 작성: `geometry.md` 배치·화살표 규칙 요약 및 7단계 워크플로우 내 AI vs 스크립트 책임 경계 정리, `overview.md` 4절 연결.
+
+## [2026-11-25] update | Ghost-Downloader-3 Q1 (aria2 여부와 차별점)
+- `pyproject.toml`, `README.md`, `app/services/aria2_rpc.py`, `app/client.py`, `features/http_pack/task.py`, `features/zip_pack/pack.py`를 읽고 aria2 사용 여부와 기술적·제품적 차별점을 확인했다.
+- [q1-aria2-and-differentiators.md](reports/Ghost-Downloader-3/questions/q1-aria2-and-differentiators.md) 작성 및 `overview.md` 4절 연결. `python scripts/check.py Ghost-Downloader-3` 실행 예정.
