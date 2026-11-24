@@ -1,0 +1,6 @@
+repo_dir=/Users/kkh/Desktop/oss-analysis/repos/Ghost-Downloader-3
+name=Ghost-Downloader-3
+date=2026-11-23T16:50:48Z
+commit=83aaefb67bc2641b3f0bfff9f3773f219e35963a
+origin=https://github.com/XiaoYouChR/Ghost-Downloader-3
+worktree=clean

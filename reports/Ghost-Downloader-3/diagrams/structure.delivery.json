@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "d26148f5-9c42-4510-8eaf-177e50591cea",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "/Users/kkh/Desktop/oss-analysis/reports/Ghost-Downloader-3/diagrams/structure.json",
+  "output": "/Users/kkh/Desktop/oss-analysis/reports/Ghost-Downloader-3/diagrams/structure.html",
+  "specification": {
+    "sha256": "68153ae5bd941034c9c2b0ba8088d7e3f268739b7e877556adc903399315b0f8",
+    "bytes": 8985
+  },
+  "artifact": {
+    "sha256": "4709e45373653d3ea509368ea3735e9d205bc93752811a2efa9904deb6116ed0",
+    "bytes": 860746
+  }
+}

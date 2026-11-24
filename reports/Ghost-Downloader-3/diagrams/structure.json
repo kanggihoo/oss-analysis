@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Ghost-Downloader-3 엔진 구조: 입구 → parser → Task 큐 → pack 실행",
+    "locale": "ko",
+    "output": "reports/Ghost-Downloader-3/diagrams/structure.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "provider": "github",
+      "revision": "83aaefb67bc2641b3f0bfff9f3773f219e35963a"
+    }
+  },
+  "components": [
+    {
+      "id": "ext",
+      "type": "external",
+      "label": "브라우저 확장",
+      "sublabel": "MV3 · 로컬 WebSocket",
+      "pos": [
+        40,
+        40
+      ],
+      "size": [
+        130,
+        60
+      ],
+      "sources": [
+        {
+          "path": "browser_extension/app/public/manifest.json",
+          "line": 23,
+          "end_line": 25,
+          "label": "connect-src ws://127.0.0.1"
+        }
+      ]
+    },
+    {
+      "id": "aria",
+      "type": "external",
+      "label": "aria2 클라이언트",
+      "sublabel": "/jsonrpc",
+      "pos": [
+        40,
+        180
+      ],
+      "size": [
+        130,
+        60
+      ],
+      "sources": [
+        {
+          "path": "app/services/aria2_rpc.py",
+          "line": 152,
+          "end_line": 169,
+          "label": "handle: /jsonrpc"
+        }
+      ]
+    },
+    {
+      "id": "ghd",
+      "type": "external",
+      "label": "ghd 명령",
+      "sublabel": "두 번째 프로세스",
+      "pos": [
+        40,
+        320
+      ],
+      "size": [
+        130,
+        60
+      ],
+      "sources": [
+        {
+          "path": "app/platform/instance.py",
+          "line": 80,
+          "end_line": 98,
+          "label": "request"
+        }
+      ]
+    },
+    {
+      "id": "ent",
+      "type": "backend",
+      "label": "입구 서비스 3종",
+      "sublabel": "Browser·Aria2·Cli",
+      "pos": [
+        290,
+        170
+      ],
+      "size": [
+        150,
+        80
+      ],
+      "sources": [
+        {
+          "path": "app/engine.py",
+          "line": 44,
+          "end_line": 52,
+          "label": "서비스 조립"
+        },
+        {
+          "path": "app/services/browser_service.py",
+          "line": 468,
+          "end_line": 500,
+          "label": "create_task"
+        },
+        {
+          "path": "app/cli.py",
+          "line": 208,
+          "end_line": 245,
+          "label": "_add"
+        }
+      ]
+    },
+    {
+      "id": "loader",
+      "type": "backend",
+      "label": "Pack 로더",
+      "sublabel": "manifest·의존 정렬",
+      "pos": [
+        580,
+        40
+      ],
+      "size": [
+        150,
+        60
+      ],
+      "sources": [
+        {
+          "path": "app/loader.py",
+          "line": 44,
+          "end_line": 70,
+          "label": "loadPacks"
+        },
+        {
+          "path": "app/services/feature_service.py",
+          "line": 76,
+          "end_line": 99,
+          "label": "register"
+        }
+      ]
+    },
+    {
+      "id": "fs",
+      "type": "backend",
+      "label": "FeatureService",
+      "sublabel": "priority 순 parser 라우팅",
+      "pos": [
+        580,
+        170
+      ],
+      "size": [
+        150,
+        80
+      ],
+      "sources": [
+        {
+          "path": "app/services/feature_service.py",
+          "line": 101,
+          "end_line": 121,
+          "label": "parse·_parse"
+        }
+      ]
+    },
+    {
+      "id": "pk",
+      "type": "backend",
+      "label": "Pack TaskParser",
+      "sublabel": "http·bt·m3u8·ytdlp 등",
+      "pos": [
+        880,
+        170
+      ],
+      "size": [
+        150,
+        80
+      ],
+      "sources": [
+        {
+          "path": "features/http_pack/pack.py",
+          "line": 209,
+          "end_line": 228,
+          "label": "HttpParser"
+        },
+        {
+          "path": "features/bittorrent_pack/pack.py",
+          "line": 45,
+          "end_line": 55,
+          "label": "TorrentParser.match"
+        }
+      ]
+    },
+    {
+      "id": "ts",
+      "type": "backend",
+      "label": "TaskService",
+      "sublabel": "큐·상태·이름 충돌",
+      "pos": [
+        580,
+        330
+      ],
+      "size": [
+        150,
+        80
+      ],
+      "sources": [
+        {
+          "path": "app/services/task_service.py",
+          "line": 344,
+          "end_line": 373,
+          "label": "add"
+        },
+        {
+          "path": "app/services/task_service.py",
+          "line": 575,
+          "end_line": 583,
+          "label": "_dispatch"
+        },
+        {
+          "path": "app/services/task_service.py",
+          "line": 639,
+          "end_line": 657,
+          "label": "_rebalance·_pump"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "type": "backend",
+      "label": "Pack Task·TaskStep",
+      "sublabel": "실제 전송 코드",
+      "pos": [
+        880,
+        330
+      ],
+      "size": [
+        150,
+        80
+      ],
+      "sources": [
+        {
+          "path": "features/http_pack/pack.py",
+          "line": 195,
+          "end_line": 206,
+          "label": "buildTask"
+        },
+        {
+          "path": "features/http_pack/task.py",
+          "line": 479,
+          "end_line": 483,
+          "label": "HttpTaskStep.run"
+        }
+      ]
+    },
+    {
+      "id": "net",
+      "type": "external",
+      "label": "원격 서버",
+      "sublabel": "HTTP·BT·FTP 등",
+      "pos": [
+        1170,
+        340
+      ],
+      "size": [
+        130,
+        60
+      ],
+      "sources": [
+        {
+          "path": "features/http_pack/task.py",
+          "line": 306,
+          "end_line": 307,
+          "label": "Range 요청"
+        }
+      ]
+    },
+    {
+      "id": "store",
+      "type": "database",
+      "label": "tasks.jsonl",
+      "sublabel": "Task 레코드",
+      "pos": [
+        580,
+        490
+      ],
+      "size": [
+        150,
+        60
+      ],
+      "sources": [
+        {
+          "path": "app/services/task_service.py",
+          "line": 178,
+          "end_line": 196,
+          "label": "flush"
+        },
+        {
+          "path": "app/services/task_service.py",
+          "line": 198,
+          "end_line": 219,
+          "label": "loadSaved"
+        }
+      ]
+    },
+    {
+      "id": "disk",
+      "type": "database",
+      "label": "출력 파일 + .ghd",
+      "sublabel": "분할 pwrite 기록",
+      "pos": [
+        880,
+        490
+      ],
+      "size": [
+        150,
+        60
+      ],
+      "sources": [
+        {
+          "path": "features/http_pack/task.py",
+          "line": 148,
+          "end_line": 150,
+          "label": "recordPath"
+        },
+        {
+          "path": "features/http_pack/task.py",
+          "line": 316,
+          "end_line": 322,
+          "label": "pwrite"
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "ext-ent",
+      "from": "ext",
+      "to": "ent",
+      "label": "WebSocket",
+      "variant": "emphasis"
+    },
+    {
+      "id": "aria-ent",
+      "from": "aria",
+      "to": "ent",
+      "label": "JSON-RPC"
+    },
+    {
+      "id": "ghd-ent",
+      "from": "ghd",
+      "to": "ent",
+      "label": "argv"
+    },
+    {
+      "id": "ent-fs",
+      "from": "ent",
+      "to": "fs",
+      "label": "parse",
+      "variant": "emphasis"
+    },
+    {
+      "id": "loader-fs",
+      "from": "loader",
+      "to": "fs",
+      "label": "register(pack)",
+      "variant": "dashed"
+    },
+    {
+      "id": "fs-pk",
+      "from": "fs",
+      "to": "pk",
+      "label": "match·parse"
+    },
+    {
+      "id": "ent-ts",
+      "from": "ent",
+      "to": "ts",
+      "label": "add(Task)"
+    },
+    {
+      "id": "pk-run",
+      "from": "pk",
+      "to": "run",
+      "label": "build Task",
+      "variant": "dashed"
+    },
+    {
+      "id": "ts-run",
+      "from": "ts",
+      "to": "run",
+      "label": "task.run()",
+      "variant": "emphasis"
+    },
+    {
+      "id": "run-net",
+      "from": "run",
+      "to": "net",
+      "label": "Range 요청"
+    },
+    {
+      "id": "run-disk",
+      "from": "run",
+      "to": "disk",
+      "label": "pwrite"
+    },
+    {
+      "id": "ts-store",
+      "from": "ts",
+      "to": "store",
+      "label": "flush"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "읽는 순서",
+      "items": [
+        "입구 서비스 → FeatureService → pack parser가 Task를 만든다",
+        "TaskService가 큐에 넣고 task.run()으로 pack 코드를 돌린다"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "확장 방식",
+      "items": [
+        "parser는 priority 오름차순, http는 100으로 마지막",
+        "probe 후에는 앞 parser가 실패하면 다음 parser로 폴백한다"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "구조도에 없는 것",
+      "items": [
+        "데스크톱 UI, 플랫폼 통합, 업데이트, 확장 소스는 제외(미확인 영역)",
+        "BitTorrent·M3U8 등 다른 pack의 task 내부는 http만 그렸다"
+      ]
+    }
+  ]
+}
