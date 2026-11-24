@@ -1,7 +1,7 @@
 ---
-sha: "5af3b095fff7109c905c5284dc510dc06588bade"
+sha: "1b375941783ff0b1503b91afa079cdf59a966523"
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-11-24
 ---
 
 # Next Session Plan: stack-diagram

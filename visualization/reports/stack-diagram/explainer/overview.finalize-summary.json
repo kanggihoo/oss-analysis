@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "/Users/kkh/Desktop/oss-analysis/visualization/reports/stack-diagram/explainer/overview.archify.md",
+    "sha256": "c14fcd78d11d6f10121bb23d4856a0bed6c7f411e39e32b8447f57701e08fb34",
+    "bytes": 11678
+  },
+  "artifact": {
+    "path": "/Users/kkh/Desktop/oss-analysis/visualization/reports/stack-diagram/explainer/overview.html",
+    "sha256": "60a3856cf5867e83a323fddd39029d0dd656daee7239655eafb4dbd86006e888",
+    "bytes": 1109295
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/Users/kkh/Desktop/oss-analysis/visualization/reports/stack-diagram/explainer/overview.finalize.json",
+    "summaryReceipt": "/Users/kkh/Desktop/oss-analysis/visualization/reports/stack-diagram/explainer/overview.finalize-summary.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.2.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-21T11:27:34.516Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 1875,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

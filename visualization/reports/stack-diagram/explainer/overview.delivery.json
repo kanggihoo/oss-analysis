@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "ca34d29b-ba69-453b-8b6f-45d8a82f1c9d",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "/Users/kkh/Desktop/oss-analysis/visualization/reports/stack-diagram/explainer/overview.archify.md",
+  "output": "/Users/kkh/Desktop/oss-analysis/visualization/reports/stack-diagram/explainer/overview.html",
+  "specification": {
+    "sha256": "c14fcd78d11d6f10121bb23d4856a0bed6c7f411e39e32b8447f57701e08fb34",
+    "bytes": 11678
+  },
+  "artifact": {
+    "sha256": "60a3856cf5867e83a323fddd39029d0dd656daee7239655eafb4dbd86006e888",
+    "bytes": 1109295
+  },
+  "explainer": {
+    "preparedSha256": "d3b88977b90907f690a5631e4ddcce615a21d58bf7a2ae3401611285532f4906",
+    "dependencies": [
+      {
+        "kind": "repository",
+        "id": "skillmd",
+        "path": "skills/stack-diagram/SKILL.md",
+        "revision": "1b375941783ff0b1503b91afa079cdf59a966523",
+        "sha256": "4fe9f5fbec77877229ef73aee1dc1376253ab49d21daa6e30e98e3528ee50bd4",
+        "bytes": 25275
+      },
+      {
+        "kind": "repository",
+        "id": "build",
+        "path": "skills/stack-diagram/scripts/build.py",
+        "revision": "1b375941783ff0b1503b91afa079cdf59a966523",
+        "sha256": "28049a14bbec3a1264a9b61a7d6abe435f1932393ba9b991068ea5690e83d3a7",
+        "bytes": 1830
+      },
+      {
+        "kind": "repository",
+        "id": "renderpng",
+        "path": "skills/stack-diagram/scripts/render_png.py",
+        "revision": "1b375941783ff0b1503b91afa079cdf59a966523",
+        "sha256": "588873e0441cf4e796a1f916e00f90975c23c952def4a9477f01ef8ebb0f206b",
+        "bytes": 4416
+      },
+      {
+        "kind": "repository",
+        "id": "share",
+        "path": "skills/stack-diagram/scripts/share.py",
+        "revision": "1b375941783ff0b1503b91afa079cdf59a966523",
+        "sha256": "69be73b20c4fa56bad5f79466ff75a199821dfb78304de61f7f5bd074c34e5d9",
+        "bytes": 10610
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "flow-diagram",
+        "inline": true,
+        "sha256": "c392a3d23ce5339d2e9e21006efd1e68556f79838df261f18ba20ce040332e4c",
+        "bytes": 1718
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "module-map",
+        "inline": true,
+        "sha256": "56fc3819a32f7bff8aaf68745c69aafdd9e6b4cea9702b643ea25326795034a8",
+        "bytes": 1436
+      }
+    ]
+  }
+}
