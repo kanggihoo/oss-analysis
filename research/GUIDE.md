@@ -26,3 +26,4 @@ research/
 |---|---|---|
 | gpt-researcher | https://github.com/assafelovic/gpt-researcher | `3582a68` |
 | hyperresearch | https://github.com/jordan-gibbs/hyperresearch | `aece65f` (MIT, `repos/hyperresearch/LICENSE`) |
+| last30days-skill | https://github.com/mvanhorn/last30days-skill | `331025e` (MIT) |

@@ -1393,3 +1393,7 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 ## [2026-11-25] update | Ghost-Downloader-3 Q1 (aria2 여부와 차별점)
 - `pyproject.toml`, `README.md`, `app/services/aria2_rpc.py`, `app/client.py`, `features/http_pack/task.py`, `features/zip_pack/pack.py`를 읽고 aria2 사용 여부와 기술적·제품적 차별점을 확인했다.
 - [q1-aria2-and-differentiators.md](reports/Ghost-Downloader-3/questions/q1-aria2-and-differentiators.md) 작성 및 `overview.md` 4절 연결. `python scripts/check.py Ghost-Downloader-3` 실행 예정.
+
+## [2026-11-23] create | last30days-skill (research/)
+- 2026-11-23: `last30days-skill (research/)` 초기 등록 (`331025e`, MIT). `research/repos/last30days-skill` clone 및 `research/reports/last30days-skill/overview.md` 작성.
+- 2026-11-23: `last30days-skill (research/)` feature map 8행 및 질문 문서 Q1~Q4 작성 (`overview.md`, `next.md`, `questions/q1~q4`).
