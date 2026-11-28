@@ -1,7 +1,9 @@
 ---
 sha: "3af3e8ef774c4d67ee57e1306d9256d08c9ee1bf"
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-11-26
+summary: "소스 문서를 Markdown과 디자인 명세로 변환한 뒤 SVG 슬라이드 생성·검증·PPTX 조립을 수행하는 에이전트 워크플로"
+tags: [pptx-generation, svg-slides, presentation, design-spec, template-pipeline]
 ---
 
 # ppt-master Analysis Overview
@@ -139,13 +141,17 @@ ppt-master는 **agent(Claude Code·Codex 등)가 읽고 따르는 워크플로(m
 
 ## 4. 질문 (Questions)
 
-아직 없음.
+- [Q1: template(4종)와 layout의 역할](./questions/q1-template-and-layout-role.md) — 템플릿은 `brand`/`style`/`layout`/`deck` 4종 규칙 묶음이고, `layout`은 그중 SVG 프로토타입과 PowerPoint Master/Layout/Placeholder 구조(`structured`)를 담당한다.
+- [Q2: SVG 작성 지침 위치, 아이콘 연동, JS 사용 범위](./questions/q2-svg-guidelines-icons-and-js.md) — SVG 문법 지침은 `references/` 문서 묶음에 있고, 아이콘은 `<project>/icons/<lib>/` + `<use data-icon>`으로 JS 없이 연동하며, `.js` 파일은 로컬 웹 UI 3개뿐이다.
+- [Q3: 번들 아이콘 위치, UI 컴포넌트화, 폰트·크기 일괄 변경](./questions/q3-components-and-typography-override.md) — 아이콘은 `templates/icons/`에 `.svg`로 번들, UI 컴포넌트 시스템은 없음(프리셋 도형만 존재), `.pptx`에서 글꼴은 테마 토큰(`+mj`/`+mn`)으로 일괄 변경되나 글자 크기는 run별 `sz` 고정이라 마스터 일괄 변경이 안 된다.
+- [Q4: 외부 레퍼런스 이미지 처리와 색상 팔레트·미리보기 위치](./questions/q4-reference-images-and-palettes.md) — 레퍼런스 이미지는 영감 참고·`Image to PPTX` 레이어 분해·템플릿 생성으로 분기하며, 실사용 팔레트는 `templates/brands/`(21종), 렌더링 미리보기 `.webp`는 `references/ai-image-comparison/rendering/`(19종)에 있다.
 
 ---
 
 ## 5. 다음 작업 및 연계 링크
 
 - **다음 세션 계획**: [next.md](./next.md)
+- **커스텀 가이드**: [customization-guide.md](./customization-guide.md) (컴포넌트 빌더·폰트 일괄 변경·웹 편집기 확장·외부 SVG/아이콘 연동 방안)
 - **기능 스펙**: 2절 feature map의 "스펙·상태" 칸. 현재 전부 미작성
 - **기준 메타데이터**: [repo-metadata.txt](../../artifacts/ppt-master/repo-metadata.txt)
 - **기존 후보 자료**: [DeepWiki 출력](../../artifacts/ppt-master/deepwiki/pages-md/1-overview.md)(33페이지). 후보일 뿐이며, 이 feature map은 DeepWiki를 읽지 않고 원본 구조로 썼다
