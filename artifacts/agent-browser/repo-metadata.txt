@@ -1,14 +1,7 @@
-repo: vercel-labs/agent-browser
-github_url: https://github.com/vercel-labs/agent-browser
-local_path: /Users/kkh/Desktop/oss-analysis/repos/agent-browser
-captured_at: 2026-06-16T09:28:37Z
+captured_at: 2026-11-29
 branch: main
-head_sha: 2c7991c9eccca1c9db6eee1a26a713414778de5a
-describe: v0.27.3
+head_sha: 3f43a2affd9944298104b7bb39d5f241aef85e91
+describe: v0.45.0-8-g3f43a2af
 remote_url: https://github.com/vercel-labs/agent-browser.git
-status_short:
-latest_commit:
-2c7991c9eccca1c9db6eee1a26a713414778de5a
-Chris Tate <chris@ctate.dev>
-2026-06-12T18:00:50-05:00
-Prepare v0.27.3 release (#1446)
+latest_commit: fix(recording): keep clicks on target while recording at an emulated device scale (#2761) (2026-11-26 20:57:05 -0300)
+status: clean

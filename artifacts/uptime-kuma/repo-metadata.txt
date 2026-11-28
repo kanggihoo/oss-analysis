@@ -1,9 +1,7 @@
-branch=master
-head=b4ce00530ef7a343ed921cb72a5a351b51e7118f
-describe=2.4.0-37-gb4ce0053
-remote=https://github.com/louislam/uptime-kuma.git
-status=(clean)
-commit=b4ce00530ef7a343ed921cb72a5a351b51e7118f
-Jacob Masse <60854020+jacob-masse@users.noreply.github.com>
-2026-06-28T05:08:26-04:00
-feat: add Flowtriq DDoS detection notification provider (#7546)
+captured_at: 2026-11-29
+branch: master
+head_sha: ddbf68609cb76b0f85736ccbcf5683a2e4b9b442
+describe: 3.0.0-beta.3-17-gddbf6860
+remote_url: https://github.com/louislam/uptime-kuma.git
+latest_commit: fix(docker): rename pr-test2 stage and references to pr-test3 (#8289) (2026-11-28 19:56:46 +0800)
+status: clean

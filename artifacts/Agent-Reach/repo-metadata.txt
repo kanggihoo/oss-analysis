@@ -1,12 +1,7 @@
-repo: Panniantong/Agent-Reach
-local_path: /Users/kkh/Desktop/oss-analysis/repos/Agent-Reach
-remote_url: https://github.com/Panniantong/Agent-Reach.git
+captured_at: 2026-11-29
 branch: main
-head_sha: a7c56eb474f915308f02c39b9fa0c20f1abff222
-describe: v1.5.0-11-ga7c56eb
-status: 0 dirty entries
-latest_commit:
-a7c56eb474f915308f02c39b9fa0c20f1abff222
-Pnant <73925474+Panniantong@users.noreply.github.com>
-2026-06-23T21:04:53+08:00
-Merge pull request #420 from Panniantong/codex/add-ark-sponsor
+head_sha: 8d9ecc1f5521fe7d223cde782aaa4005695e2671
+describe: v1.6.1-66-g8d9ecc1
+remote_url: https://github.com/Panniantong/Agent-Reach.git
+latest_commit: Merge pull request #1024 from Panniantong/fix/security-report-1-6-1 (2026-11-24 20:25:15 +0800)
+status: clean
