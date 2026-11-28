@@ -2,6 +2,8 @@
 sha: "03ceb42f7fa2c4439aca01752118044baabffb8f"
 created: 2026-10-25
 updated: 2026-10-25
+summary: "영상 URL·로컬 파일에서 자막·프레임·Whisper 전사를 추출하거나 Gemini로 분석해 에이전트용 증거로 바꾸는 /watch 스킬"
+tags: [video-analysis, frame-extraction, whisper-transcription, yt-dlp, gemini-video, agent-skill]
 ---
 
 # claude-video (watch) Analysis Overview

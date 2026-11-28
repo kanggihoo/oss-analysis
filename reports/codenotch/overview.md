@@ -1,3 +1,8 @@
+---
+summary: "macOS 화면 상단 노치에 설치된 AI 코딩 도구들의 사용량 한도(limit window)를 실시간 링으로 표시하는 메뉴바 앱"
+tags: [macos-notch, menubar-app, usage-limit, coding-tools, rate-limit-monitor]
+---
+
 # Codenotch Analysis Overview
 
 ## 1. 기본 정보 (Code Baseline)

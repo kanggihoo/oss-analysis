@@ -12,8 +12,9 @@
 | `artifacts/<repo>/` | 도구·명령이 출력한 원재료: `repo-metadata.txt`, `scripts/analyze-repo.sh` 출력, DeepWiki 등 분석기 출력. 코드로 확인하기 전에는 **후보** | 작은 근거만. 대용량 출력·캐시는 제외 |
 | `reports/<repo>/` | AI가 코드로 확인하고 쓴 모든 글 | 포함 |
 | `index.md` | 분석한 레포 목록: 기준 SHA, overview, 기능 스펙 | 포함 |
+| `CATALOG.md` | 전체 레포의 한 줄 요약(`summary`)·태그(`tags`)·스펙 수 목차 (`scripts/build_catalog.py`로 자동 생성) | 포함 |
 | `log.md` | 작업 기록 | 포함 |
-| `handoff.md` | 여러 레포에 걸친 **사용자 결정 대기** 목록(범위 승인, 스펙 후보 승인 등). 레포별 상세는 각 `next.md` | 포함 |
+| `scripts/search.py` | 분석 문서(`reports/`, `GUIDE.md`) 대상 SQLite FTS5 + 한글 부분일치 검색 CLI (`.cache/search.sqlite` 제외) | 포함 |
 | `<주제>/` | 같은 목적으로 비교하는 레포 묶음. 아래 "주제 폴더" | `<주제>/repos/` 제외 |
 | `scripts/check.py` | 기계적인 완료 조건 점검: 문서 SHA와 메타데이터 일치, `index.md` 행, 스펙 상태 일치, 상대 링크, 스펙이 인용한 `파일:줄`이 문서 SHA에 존재하는지. `python scripts/check.py [<repo> ...]`. **통과는 형식과 위치 확인일 뿐**, 그 위치가 주장을 뒷받침하는지는 검사하지 않는다(4장 5번에서 사람이 본다). SHA 일치는 "모든 문서가 최신 SHA"가 아니라 "각 문서가 자기 기준 SHA와 맞다"는 뜻이다 | 포함 |
 
@@ -23,7 +24,7 @@
 
 - 구조는 루트와 같다: `<주제>/repos/<repo>/`, `<주제>/artifacts/<repo>/`, `<주제>/reports/<repo>/`. 여기에 `GUIDE.md`(목적, 비교 축, 분석 대상, 이 폴더에만 해당하는 차이)와 `repos.lock.tsv`(`name url branch sha commit_date`, 탭 구분)를 둔다.
 - 이 문서의 `repos/<repo>`·`artifacts/<repo>`·`reports/<repo>`는 주제 폴더 안에서 `<주제>/` 아래 같은 경로로 읽는다. 기준 SHA 기록은 `repo-metadata.txt` 대신 `repos.lock.tsv` 행으로 해도 된다.
-- `index.md`, `log.md`, `handoff.md`, `templates/`, 이 문서는 루트 것 하나만 쓴다. 레포는 루트 `index.md`에 `<repo> (<주제>/)` 이름으로 행을 둔다.
+- `index.md`, `CATALOG.md`, `log.md`, `templates/`, 이 문서는 루트 것 하나만 쓴다. 레포는 루트 `index.md`에 `<repo> (<주제>/)` 이름으로 행을 둔다.
 - 작업 전에 그 폴더의 `GUIDE.md`를 읽는다. GUIDE에는 이 문서에 더하는 규칙만 쓰고, 이 문서와 다르게 하려면 이유를 적는다.
 - 새로 만들 때 `.gitignore`에 `/<주제>/repos/`를 추가한다.
 - `trading/`, `code-review/`는 이 구조 이전에 만든 폴더라 overview 대신 자기 GUIDE의 형식(`comparisons/` 등)을 따르고, `index.md`와 `scripts/check.py` 점검 대상이 아니다.
@@ -67,8 +68,8 @@
 5. **구조도를 그리고 글로 해설한다.** archify로 주요 모듈 구조도 하나를 그린다(실행 흐름도는 선택). 관계는 코드로 확인하고 미확인 영역을 표시한다. archify 스킬의 검증 절차를 따르고, 산출물 검증·브라우저 확인·시각 검토 결과를 구분해 적는다. "그림 해설"에 읽는 순서, 모듈마다 맡은 일과 주고받는 것을 쓴다.
    - 완료: `diagrams/`에 구조도의 JSON과 HTML이 있고, feature map과 그림 해설의 모든 항목에 `파일:심볼`과 검증 수준이 있다.
 6. **스펙 범위를 승인받는다.** feature map 요약과 함께 목적에 맞춘 **권장 범위**(행 번호마다 이유 한 줄)를 기본안으로 내고 한 번에 묻는다: 권장대로 / 행 추가·제외. `부속` 행은 기본 제외로 두고, 넣을 행만 고르게 한다. 요청문에서 범위를 이미 정했으면 그 범위를 보여 주고 확인만 받는다.
-   - 묻기 전에 권장안을 overview 1절 "스펙 범위"에 `승인 전 (권장안: 행 …)`으로 적고 `handoff.md` 대기 표에 행을 넣는다. 세션이 끊겨도 다음 세션이 같은 권장안으로 다시 묻는다.
-   - 완료: overview 1절 "스펙 범위"에 승인된 행과 제외한 행(이유: 사용자 제외)이 있고, `handoff.md`의 해당 대기 행을 지웠다. 승인 전에는 4장을 시작하지 않는다. "feature map만" 요청이면 여기서 끝난다.
+   - 묻기 전에 권장안을 overview 1절 "스펙 범위"에 `승인 전 (권장안: 행 …)`으로 적고 `index.md` 기능 스펙 칸과 `next.md`에 승인 대기 상태를 남긴다. 세션이 끊겨도 다음 세션이 같은 권장안으로 다시 묻는다.
+   - 완료: overview 1절 "스펙 범위"에 승인된 행과 제외한 행(이유: 사용자 제외)이 있고, `index.md`·`next.md`의 대기 표시를 갱신했다. 승인 전에는 4장을 시작하지 않는다. "feature map만" 요청이면 여기서 끝난다.
 
 ## 3. 질문과 답변
 
@@ -128,10 +129,18 @@ feature map의 승인된 행 하나를 `capabilities/<기능-slug>.md` 하나로
 ## 6. 세션 마무리
 
 1. `next.md`에 확인한 범위, 남은 질문, 기능 스펙 후보, 다음에 쓸 기능(feature map 행)과 그 진입 코드·막힌 점과 막힌 경로(시도·결과·재개 조건)를 적고 frontmatter `sha`·`updated`를 맞춘다.
-2. `index.md`에서 바뀐 SHA·기능 스펙을 고치고, `log.md` 맨 아래에 이번 작업을 적는다(형식은 [SCHEMA.md](SCHEMA.md)).
-3. 사용자 결정을 기다리는 항목이 생기거나 해소됐으면 `handoff.md`의 대기 표를 고친다. 레포별 상세는 `next.md`에 두고, handoff에는 레포·기다리는 결정·시작점 링크만 둔다.
-4. `python scripts/check.py <이번에 고친 repo ...>`를 돌린다. 이번 작업으로 생긴 ERROR는 고치고, 이전부터 있던 것은 보고만 한다.
-- 완료: 다음 세션이 `handoff.md`로 대기 중인 결정을, `next.md`로 레포별 다음 작업을 알 수 있다.
+2. `index.md`에서 바뀐 SHA·기능 스펙을 고치고, `overview.md`·스펙을 추가·변경했으면 `python3 scripts/build_catalog.py`로 `CATALOG.md`를 갱신한 뒤, `log.md` 맨 아래에 이번 작업을 적는다(형식은 [SCHEMA.md](SCHEMA.md)).
+3. `python3 scripts/check.py <이번에 고친 repo ...>`를 돌린다. 이번 작업으로 생긴 ERROR는 고치고, 이전부터 있던 것은 보고만 한다.
+- 완료: 다음 세션이 `index.md`로 전체 목록·승인 대기 여부를, `next.md`로 레포별 다음 작업을 알 수 있다.
+
+### 레포 삭제 체크리스트
+
+1. `reports/<repo>/`, `artifacts/<repo>/`, `repos/<repo>/`(주제 폴더면 `<주제>/` 아래)를 삭제한다.
+2. 다른 `reports/` 문서에서 삭제된 레포를 가리키는 상대 링크가 없는지 확인한다.
+3. `index.md`에서 해당 레포 행을 제거하고 `Last updated`를 갱신한다.
+4. `python3 scripts/build_catalog.py`를 실행해 `CATALOG.md`를 갱신한다.
+5. `log.md` 맨 아래에 `## [YYYY-MM-DD] delete | <repo>` 기록을 추가한다.
+6. `python3 scripts/check.py`로 깨진 링크·목록 불일치가 없는지 확인한다.
 
 ## 7. 근거와 검증 수준
 

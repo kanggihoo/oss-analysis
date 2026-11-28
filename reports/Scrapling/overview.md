@@ -2,6 +2,8 @@
 sha: "7a684934907a8c7feaafe9ff1ccfd9d45cc26faf"
 created: 2026-10-18
 updated: 2026-10-18
+summary: "HTML 파싱·적응형 페칭·크롤러 스파이더와 봇 차단 우회를 통합한 Python 웹 스크래핑 프레임워크"
+tags: [web-scraping, html-parser, anti-bot, crawler, http-fetch]
 ---
 
 # Scrapling Analysis Overview

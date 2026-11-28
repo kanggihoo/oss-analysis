@@ -2,6 +2,8 @@
 sha: "6dfdcf048a82491e556b8635eaafb7cb557a902a"
 created: 2026-11-20
 updated: 2026-11-20
+summary: "자체 호스팅 앱 앞단에서 forward_auth/ext_authz 미들웨어와 OIDC SSO·2FA·LDAP를 제공하는 경량 인증 게이트웨이"
+tags: [auth-proxy, forward-auth, oidc-provider, sso, ldap, totp]
 ---
 
 # tinyauth Analysis Overview

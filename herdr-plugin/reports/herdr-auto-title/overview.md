@@ -2,6 +2,8 @@
 sha: "69d7182ce46d539dd092ae666b11298a9a2bc39e"
 created: 2026-10-22
 updated: 2026-10-22
+summary: "LLM 없이 디렉터리·git 브랜치·실행 프로그램·SSH 호스트 규칙으로 herdr 탭과 pane 제목을 자동 갱신하는 플러그인"
+tags: [herdr-plugin, auto-title, terminal-multiplexer, deterministic-rules]
 sources:
   - herdr-plugin.toml
   - README.md

@@ -2,6 +2,8 @@
 sha: "e7bb659d3261491c8b28793dcb9102fa64a46c22"
 created: 2026-11-04
 updated: 2026-11-04
+summary: "PDF·EPUB·DOCX 문서를 결정적 텍스트 추출기와 에이전트 생성기를 거쳐 에이전트 스킬 폴더로 변환하는 도구"
+tags: [pdf-extraction, document-to-skill, skill-authoring, structure-detection, text-cleanup]
 sources:
   - SKILL.md
   - README.md

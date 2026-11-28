@@ -2,6 +2,8 @@
 sha: "916a0e1cd5f4a84de4ec7e485386c7d9941d7e00"
 created: 2026-11-10
 updated: 2026-11-10
+summary: "가격·날짜·정책 등 사실을 보존하면서 번역투 없는 자연스러운 한국어 비즈니스·이력서 글을 쓰는 에이전트 스킬"
+tags: [korean-writing, translation-qa, resume-writing, fact-protection, agent-skill, eval-rubric]
 sources:
   - README.md
   - LICENSE

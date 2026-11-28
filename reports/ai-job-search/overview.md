@@ -2,6 +2,8 @@
 sha: "e16acee3abdaae57f8026789338a3c6eebf4608b"
 created: 2026-10-21
 updated: 2026-10-21
+summary: "채용 공고 검색부터 적합도 평가, CV·커버레터 작성, 서브에이전트 검토, 면접 준비까지 돕는 구직 워크스페이스"
+tags: [job-search, resume-tailoring, cover-letter, subagent-review, claude-workflow]
 ---
 
 # ai-job-search Analysis Overview

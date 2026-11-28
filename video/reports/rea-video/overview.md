@@ -2,6 +2,8 @@
 sha: "538eb3a757db94826cb90c4297279e50c5dd0f83"
 created: 2026-11-18
 updated: 2026-11-18
+summary: "영상의 샷별 제작 기법(실사·AI·3D·코드 렌더)·편집 레이어·사운드를 분해하고 AI 영상 모델용 재제작 계획을 세우는 도구"
+tags: [video-reverse-engineering, shot-classification, remake-plan, video-generation, audio-analysis]
 ---
 
 # rea-video Analysis Overview

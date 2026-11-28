@@ -2,6 +2,8 @@
 sha: "a44493f6ec20e32197a1bca4c3e000be2cd6fe70"
 created: 2026-10-15
 updated: 2026-10-24
+summary: "팀의 skills·rules·agents·hooks·MCP 설정을 하나의 git 저장소에서 팀원 AI 코딩 도구로 자동 동기화하는 CLI"
+tags: [team-sync, git-config, agent-assets, hooks, mcp-sync]
 ---
 
 # teamai-cli Analysis Overview

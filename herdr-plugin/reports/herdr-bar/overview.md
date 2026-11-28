@@ -2,6 +2,8 @@
 sha: "261de9b0441a6972941414bbf16eb4f5df27ac34"
 created: 2026-10-22
 updated: 2026-10-22
+summary: "herdr 작업공간의 탭·에이전트 상태를 스냅샷으로 읽어 빠른 세션 전환과 아이콘 표시를 제공하는 TUI 바 팝업 플러그인"
+tags: [herdr-plugin, tui-bar, session-switcher, terminal-multiplexer]
 sources:
   - herdr-plugin.toml
   - README.md

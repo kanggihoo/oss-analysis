@@ -2,6 +2,8 @@
 sha: "0ce72dd2ccd6bd06d21e6afd1844455c98719605"
 created: 2026-10-16
 updated: 2026-10-16
+summary: "자체 색인 없이 Google·Bing·Wikipedia 등 다수 외부 검색 엔진 결과를 집계·정규화해 반환하는 메타검색 엔진"
+tags: [metasearch, search-aggregator, privacy-search, web-search, engine-adapters]
 ---
 
 # searxng Analysis Overview

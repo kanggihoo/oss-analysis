@@ -2,6 +2,8 @@
 sha: "f8d46390613f068f232eb14ad91804841c64bdfa"
 created: 2026-10-16
 updated: 2026-10-17
+summary: "대용량 도구 출력을 샌드박스·SQLite FTS5에 저장하고 요약만 반환해 컨텍스트 윈도우를 절약하는 MCP 서버·hook"
+tags: [context-saving, mcp-server, claude-hooks, sqlite-fts5, sandbox-execution]
 ---
 
 # context-mode Analysis Overview

@@ -1,3 +1,8 @@
+---
+summary: "Claude Code·Codex·Gemini CLI의 provider 전환과 MCP·Skills·Prompts 설정을 관리하는 Tauri 2 데스크톱 앱"
+tags: [provider-switching, mcp-config, cli-settings, tauri, desktop-app]
+---
+
 # CC Switch Analysis Overview
 
 ## 1. 기본 정보 (Code Baseline)

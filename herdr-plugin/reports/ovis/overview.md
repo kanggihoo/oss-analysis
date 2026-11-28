@@ -2,6 +2,8 @@
 sha: "5e4491326143c1f37c7a19631af966d18a960e52"
 created: 2026-10-24
 updated: 2026-10-24
+summary: "herdr 작업공간용 에이전트 상태 관측·제어 플러그인"
+tags: [herdr-plugin, observability, terminal-multiplexer]
 sources:
   - herdr-plugin.toml
   - README.md

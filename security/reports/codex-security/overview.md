@@ -2,6 +2,8 @@
 sha: "173483d7c658be7a512c93d9559bf01a05d5b196"
 created: 2026-11-16
 updated: 2026-11-16
+summary: "저장소 취약점 탐색·조사·수정을 Codex 스킬·CLI·SDK·GitHub Action으로 통합 제공하는 보안 분석 도구"
+tags: [code-security, vulnerability-scanning, codex-skill, sarif, remediation]
 ---
 
 # codex-security Analysis Overview

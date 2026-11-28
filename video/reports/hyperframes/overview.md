@@ -2,6 +2,8 @@
 sha: "5979991d5f0af542fbb02ba906bdba4de52b2b64"
 created: 2026-10-20
 updated: 2026-11-17
+summary: "HTML·CSS·seek 가능한 애니메이션을 프레임 단위로 캡처·인코딩해 결정적 MP4 영상을 렌더링하는 에이전트용 프레임워크"
+tags: [video-rendering, html-to-mp4, deterministic-render, ffmpeg, audio-mixing, agent-skill]
 ---
 
 # hyperframes Analysis Overview

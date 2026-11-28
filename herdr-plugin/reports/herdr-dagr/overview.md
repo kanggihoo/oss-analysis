@@ -2,6 +2,8 @@
 sha: "52991f9a95a2b8c11518ed66f9530d938c1ba254"
 created: 2026-11-06
 updated: 2026-11-06
+summary: "run.json 파일 기반으로 다중 에이전트의 DAG 태스크·시도(attempt) 실행을 조율하는 herdr 플러그인"
+tags: [herdr-plugin, dag-orchestration, run-manifest, agent-coordination]
 sources:
   - herdr-plugin.toml
   - Cargo.toml

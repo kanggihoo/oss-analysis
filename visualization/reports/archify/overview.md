@@ -2,6 +2,8 @@
 sha: "a7ed6fd6657da90414831d1d42cf95987188750c"
 created: 2026-11-01
 updated: 2026-11-16
+summary: "에이전트가 작성한 다이어그램 JSON·explainer 초안을 검증하고 브라우저 측정까지 거쳐 단일 HTML로 렌더링하는 CLI·스킬"
+tags: [architecture-diagram, html-explainer, json-schema, layout-verification, svg-export, agent-skill]
 ---
 
 # archify Analysis Overview

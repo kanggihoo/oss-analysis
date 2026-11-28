@@ -2,6 +2,8 @@
 sha: "46dde54f521b4a21ee2c1ce2540cbed0a962b7a6"
 created: 2026-11-20
 updated: 2026-11-20
+summary: "여러 AI 에이전트를 회사 조직도·예산·승인·이슈 큐·깨우기 계약으로 조율하는 제어 평면(control plane)"
+tags: [agent-orchestration, control-plane, budget-governance, task-queue, approval-workflow, wake-contract]
 ---
 
 # paperclip Analysis Overview

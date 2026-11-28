@@ -2,6 +2,8 @@
 sha: "ce364e457aab288863a5707e7b3df79786ad07f2"
 created: 2026-11-11
 updated: 2026-11-11
+summary: "시세·컨텍스트·리서치 데이터를 수집해 LLM/에이전트 매매 판단과 스케줄링 리포트를 출력하는 일일 주식 분석 파이프라인"
+tags: [stock-analysis, market-data, llm-decision, scheduling, daily-report]
 ---
 
 # daily_stock_analysis — feature map과 기능 스펙

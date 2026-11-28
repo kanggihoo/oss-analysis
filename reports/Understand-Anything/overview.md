@@ -1,3 +1,8 @@
+---
+summary: "코드베이스를 KnowledgeGraph JSON으로 분석하고 React 대시보드로 탐색하게 하는 Claude Code 플러그인"
+tags: [codebase-graph, knowledge-graph, architecture-explorer, claude-plugin, react-dashboard]
+---
+
 # Understand-Anything Analysis Overview
 
 ## 1. 기본 정보 (Code Baseline)

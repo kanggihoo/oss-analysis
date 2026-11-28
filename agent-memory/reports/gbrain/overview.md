@@ -2,6 +2,8 @@
 sha: "63f62b2cafdaf0c30d9a409eae9d08b8d7ea272e"
 created: 2026-10-22
 updated: 2026-10-24
+summary: "마크다운 페이지를 PGLite/pgvector에 색인해 하이브리드 검색·링크 그래프·사실 추출·합성 답변을 제공하는 에이전트 메모리"
+tags: [agent-memory, pgvector, hybrid-search, fact-extraction, knowledge-base, mcp-server]
 ---
 
 # gbrain Analysis Overview

@@ -2,6 +2,8 @@
 sha: "60fb3bdfddb30b7740c7ce3bd9b28d908f2af6db"
 created: 2026-10-25
 updated: 2026-11-06
+summary: "마스터리 엔진·복습 스케줄러·3계층 메모리·다중 RAG 엔진을 갖춘 AI 튜터 및 학습 워크스페이스"
+tags: [ai-tutor, mastery-learning, spaced-repetition, rag, learning-memory, knowledge-base]
 sources:
   - repos/DeepTutor/deeptutor/modules/catalog.py
   - repos/DeepTutor/deeptutor/modules/manifests/mastery.json

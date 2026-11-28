@@ -2,6 +2,8 @@
 sha: "34f519533bc175d2fe287ab8316b0dd99bb9cc43"
 created: 2026-11-18
 updated: 2026-11-18
+summary: "GUI 앱과 웹 서비스를 에이전트용 CLI 하니스와 SKILL.md로 변환하는 제작 규약·생성기"
+tags: [cli-harness, skill-packaging, app-wrapping, sop, json-contract, registry]
 ---
 
 # CLI-Anything Analysis Overview

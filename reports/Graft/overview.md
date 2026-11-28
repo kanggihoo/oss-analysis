@@ -1,3 +1,8 @@
+---
+summary: "tree-sitter 기반 코드 심볼 그래프를 링크된 마크다운 로컬 캐시로 만들어 에이전트에 제공하는 컨텍스트 도구"
+tags: [code-graph, tree-sitter, context-cache, mcp-server, drift-detection]
+---
+
 # Graft Analysis Overview
 
 ## 1. 기본 정보 (Code Baseline)

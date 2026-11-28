@@ -2,6 +2,8 @@
 sha: "1cd94e66182e276d9cd5ceab9c4ad8e6646cac1a"
 created: 2026-11-17
 updated: 2026-11-17
+summary: "은행·카드·투자·예산·반복 거래·순자산을 셀프 호스팅하고 API·MCP·모바일 앱으로 접근하는 개인 재무·가계부 앱"
+tags: [personal-finance, budgeting, transactions, net-worth, self-hosted, mcp-server]
 sources:
   - repos/sure/README.md
   - repos/sure/docs/clients.md

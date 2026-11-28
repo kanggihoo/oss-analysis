@@ -1,3 +1,8 @@
+---
+summary: "로컬 AI 코딩 도구 세션 로그를 파싱해 토큰 사용량·비용·캐시 효율·낭비 최적화 후보를 집계하는 Node.js CLI"
+tags: [token-cost, usage-analytics, session-logs, cost-optimization, budget-tracking]
+---
+
 # CodeBurn Analysis Overview
 
 ## 1. 기본 정보 (Code Baseline)

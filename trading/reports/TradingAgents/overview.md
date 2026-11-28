@@ -2,6 +2,8 @@
 sha: "c4544913a14ed3df5f1ed7b9e8483270ce20682a"
 created: 2026-11-02
 updated: 2026-11-03
+summary: "시장·뉴스·감성·펀더멘털·리스크 분석 에이전트가 협업하고 체크포인트·백테스트·결정 메모리를 갖춘 멀티에이전트 트레이딩 프레임워크"
+tags: [trading-agents, market-analysis, backtesting, checkpoint-resume, risk-management, multi-agent]
 ---
 # TradingAgents — 최신 feature map
 

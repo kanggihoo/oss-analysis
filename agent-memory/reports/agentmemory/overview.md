@@ -2,6 +2,8 @@
 sha: "70517d2bdf302a0aed11ca470151ee854e74c678"
 created: 2026-10-25
 updated: 2026-10-25
+summary: "코딩 에이전트 훅 이벤트를 비밀값 마스킹 후 저장하고 BM25·벡터·지식 그래프 하이브리드 검색으로 회상하는 메모리 서버"
+tags: [agent-memory, hybrid-search, knowledge-graph, claude-hooks, secret-redaction, mcp-server]
 ---
 
 # agentmemory Analysis Overview

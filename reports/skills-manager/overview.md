@@ -2,6 +2,8 @@
 sha: "7a2219219287f4ef4c543fc169ebcc5b0bff085c"
 created: 2026-10-15
 updated: 2026-10-24
+summary: "SKILL.md 스킬을 중앙 SQLite 라이브러리(~/.skills-manager)에 모으고 여러 AI 코딩 도구 폴더로 배포·동기화하는 Tauri 2 앱·CLI"
+tags: [skill-manager, symlink-sync, sqlite, tauri, git-install, update-check]
 ---
 
 # Skills Manager Analysis Overview

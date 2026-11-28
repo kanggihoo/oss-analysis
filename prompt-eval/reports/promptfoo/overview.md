@@ -2,6 +2,8 @@
 sha: "dfe2d45e6f72be85c866b746e3852de0dd7622c5"
 created: 2026-10-22
 updated: 2026-10-22
+summary: "prompts×providers×assert 조합으로 LLM 앱·에이전트를 평가하고 레드팀 테스트·스킬 호출을 검증하는 CLI·라이브러리"
+tags: [prompt-eval, llm-testing, red-teaming, assertions, provider-matrix, agent-eval]
 sources:
   - README.md
   - AGENTS.md

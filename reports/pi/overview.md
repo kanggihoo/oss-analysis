@@ -1,3 +1,8 @@
+---
+summary: "통합 LLM API, 에이전트 루프, TUI, 코딩 에이전트 CLI 및 원격·durable 패키지를 담은 TypeScript 모노레포"
+tags: [agent-toolkit, unified-llm-api, agent-loop, tui, coding-agent, durable-runtime]
+---
+
 # pi Analysis Overview
 
 ## 1. 기본 정보 (Code Baseline)

@@ -2,6 +2,8 @@
 sha: "278b8c2697e47d9b3da0e0e311841123b78226de"
 created: 2026-10-24
 updated: 2026-10-24
+summary: "Cloudflare 터널·게이트웨이·P2P 경로로 herdr 에이전트 상태를 모바일에 중계하고 승인·입력을 전달하는 릴레이 플러그인"
+tags: [herdr-plugin, mobile-relay, p2p, remote-approval, tunneling]
 sources:
   - herdr-plugin.toml
   - README.md

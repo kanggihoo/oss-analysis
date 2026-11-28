@@ -2,6 +2,8 @@
 sha: "3582a6841fe7dc801e2a34e34ee408641aea9bce"
 created: 2026-10-22
 updated: 2026-10-22
+summary: "질문 계획·다중 리트리버/스크래퍼 조사·컨텍스트 선별을 거쳐 인용 달린 심층 보고서를 작성하는 deep research 에이전트"
+tags: [deep-research, multi-retriever, web-scraper, report-generation, citation, mcp-client]
 ---
 
 # GPT Researcher Analysis Overview

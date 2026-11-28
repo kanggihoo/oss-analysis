@@ -1,3 +1,8 @@
+---
+summary: "자체 CA 인증서로 TLS를 복호화해 HTTP/1·2·3·WebSocket·DNS 트래픽을 가로채고 수정·재생하는 MITM 프록시"
+tags: [http-proxy, mitm, tls-interception, traffic-replay, websocket, network-debugging]
+---
+
 # mitmproxy Analysis Overview
 
 ## 1. 기본 정보 (Code Baseline)

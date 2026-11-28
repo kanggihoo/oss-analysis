@@ -2,6 +2,8 @@
 sha: "b277ee3e0fa24249c1b2d0f9b7fd6ed485f484b9"
 created: 2026-10-25
 updated: 2026-10-27
+summary: "이해도 측정→의존 관계 계획→가르치기→연습 순환과 지식 그래프로 학습을 진행하는 AI 학습 하니스"
+tags: [ai-tutor, mastery-measurement, curriculum-graph, practice-session, teaching-loop]
 ---
 
 # learnharness Analysis Overview

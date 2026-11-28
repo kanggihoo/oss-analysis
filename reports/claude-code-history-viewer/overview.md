@@ -1,11 +1,12 @@
 ---
+summary: "로컬 Claude Code·Codex·OpenCode 세션 로그를 분석·검색·통계 시각화하는 데스크톱 뷰어"
+tags: [session-viewer, claude-code-logs, token-analytics, log-search, desktop-app]
 title: claude-code-history-viewer overview
 repo: https://github.com/jhlee0409/claude-code-history-viewer
 local_checkout: /Users/kkh/Desktop/oss-analysis/repos/claude-code-history-viewer
 commit: 9d86b46e0312b1533d24875cf35b33ebacf9723b
 generated_at: 2026-06-10T09:40:33Z
 status: preliminary-source-verified
-tags: [open-source-analysis, tauri, react, rust, deepwiki]
 ---
 
 # claude-code-history-viewer — 개요

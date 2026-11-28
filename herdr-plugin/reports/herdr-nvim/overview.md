@@ -2,6 +2,8 @@
 sha: "3ca867153baad10d658f731ad8dcdd1d4a1fc1c2"
 created: 2026-10-22
 updated: 2026-10-22
+summary: "herdr 작업공간에서 에이전트가 수정한 파일 탐색과 코드 리뷰 댓글 전송을 연결하는 Rust+Neovim 사이드바 플러그인"
+tags: [herdr-plugin, neovim, file-picker, code-comments, rust-lua]
 sources:
   - herdr-plugin.toml
   - README.md

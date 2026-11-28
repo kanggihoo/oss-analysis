@@ -1,3 +1,8 @@
+---
+summary: "로컬 ~/.claude/projects 세션 로그에서 도구 호출·토큰·서브에이전트·컨텍스트 창을 시각화하는 DevTools UI"
+tags: [claude-code-logs, devtools, context-window, subagent-trace, session-picker]
+---
+
 # claude-devtools Analysis Overview
 
 ## 1. 기본 정보 (Code Baseline)

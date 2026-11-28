@@ -2,6 +2,8 @@
 sha: "3fdb93f205b0f24a9338449c5bbad0092b5cce1c"
 created: 2026-10-22
 updated: 2026-10-22
+summary: "Signature·Module 선언과 Adapter·Optimizer로 LLM 파이프라인의 프롬프트와 가중치를 프로그래밍·최적화하는 프레임워크"
+tags: [prompt-programming, prompt-optimization, signature-module, few-shot-compiler, python-framework]
 sources:
   - README.md
   - LICENSE

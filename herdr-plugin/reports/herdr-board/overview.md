@@ -2,6 +2,8 @@
 sha: "7a215a179acb4e098dd1c2971332497806309360"
 created: 2026-11-06
 updated: 2026-11-06
+summary: "herdr 세션별 소켓 위에서 에이전트 태스크 보드와 작업 상태를 관리하는 플러그인"
+tags: [herdr-plugin, task-board, session-socket, terminal-multiplexer]
 sources:
   - herdr-plugin.toml
   - Cargo.toml

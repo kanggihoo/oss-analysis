@@ -157,6 +157,8 @@ def main(only):
             name = f"{topic}/{repo}" if topic else repo
             fm, text = frontmatter(ov)
             sha = fm.get("sha", "")
+            if not fm.get("summary") or not fm.get("tags"):
+                notes.append(f"[meta] {name}: overview frontmatter summary/tags 누락")
 
             meta, src = metadata_sha(ws, repo)
             if not sha or not meta:
@@ -199,6 +201,11 @@ def main(only):
             for md in sorted(ov.parent.rglob("*.md")):
                 for target in broken_links(md):
                     errors.append(f"[link] {md.relative_to(ROOT).as_posix()}: {target}")
+
+    if not only:
+        import build_catalog
+        if not build_catalog.CATALOG_PATH.is_file() or build_catalog.CATALOG_PATH.read_text(encoding="utf-8", errors="replace") != build_catalog.generate_catalog_text():
+            errors.append("[catalog] CATALOG.md가 최신이 아님 (python3 scripts/build_catalog.py 실행 필요)")
 
     for line in notes:
         print("NOTE  " + line)

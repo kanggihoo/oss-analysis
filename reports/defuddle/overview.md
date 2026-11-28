@@ -2,6 +2,8 @@
 sha: "556d74e8c8fd68c49912d4b11a4ae9ec04d7b2b5"
 created: 2026-10-23
 updated: 2026-10-23
+summary: "웹 페이지에서 광고·내비게이션 등 잡음을 제거하고 본문과 메타데이터만 추출하는 JS/CLI 라이브러리"
+tags: [content-extraction, readability, html-cleaning, markdown-converter, web-parser]
 ---
 
 # defuddle (kepano/defuddle) Analysis Overview

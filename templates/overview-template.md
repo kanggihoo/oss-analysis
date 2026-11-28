@@ -2,6 +2,8 @@
 sha: "<전체 커밋 SHA>"
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
+summary: "<이 레포가 무엇을 하는지 한글 1줄 요약>"
+tags: [<도메인>, <핵심-기능>]
 ---
 
 # <Repo Name> Analysis Overview

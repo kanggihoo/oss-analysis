@@ -2,6 +2,8 @@
 sha: "aece65f9307197119629beacf8aeaf8cc80e999a"
 created: 2026-11-04
 updated: 2026-11-04
+summary: "16단계 파이프라인과 폭/깊이 서브에이전트·로컬 볼트·검증 배터리로 출처 이력이 붙은 연구 보고서를 생성하는 하니스"
+tags: [deep-research, verification-battery, claims-store, scholar-search, subagent-pipeline, vault-store]
 ---
 
 # hyperresearch Analysis Overview

@@ -2,6 +2,8 @@
 sha: "e40f40652d5690c4d9f928c4794c673a99f2cd0e"
 created: 2026-10-26
 updated: 2026-10-26
+summary: "초기 수집 및 메타데이터가 정리된 프로젝트(feature map 미작성)"
+tags: [unmapped, overview-only]
 ---
 
 # roast-room 개요 (질문 단위 분석, 기능 지도 미작성)

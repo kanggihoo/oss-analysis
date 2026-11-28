@@ -2,6 +2,8 @@
 sha: "8258d965c179f9297e96879f9a17680c3eacb49f"
 created: 2026-10-22
 updated: 2026-10-22
+summary: "herdr 작업공간에서 Coordinator 대화와 태스크 보드·워커 에이전트를 묶어 관리하는 프로젝트 오케스트레이션 플러그인"
+tags: [herdr-plugin, project-orchestration, coordinator-agent, task-board]
 sources:
   - herdr-plugin.toml
   - bin/run.sh

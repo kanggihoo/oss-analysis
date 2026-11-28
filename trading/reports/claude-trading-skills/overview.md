@@ -2,6 +2,8 @@
 sha: "917a9a6fa0784164728021ff93d862fc34367b56"
 created: 2026-11-22
 updated: 2026-11-22
+summary: "AI 매매 위임 대신 사람의 시장 점검·리스크 관리·거래 계획·매매일지를 구조화하는 Claude 스킬·Python 계산 툴킷"
+tags: [trading-workflow, risk-management, trading-journal, market-review, agent-skill]
 ---
 
 # claude-trading-skills — 개요

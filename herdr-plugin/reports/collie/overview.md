@@ -2,6 +2,8 @@
 sha: "c6a690d817bf8035092e69f4a7429f26b225a66a"
 created: 2026-10-24
 updated: 2026-10-24
+summary: "herdr 멀티플렉서 위에서 에이전트 팀 통신·협업 상태를 관리하는 플러그인"
+tags: [herdr-plugin, terminal-multiplexer, agent-team, ipc]
 sources:
   - herdr-plugin.toml
   - package.json

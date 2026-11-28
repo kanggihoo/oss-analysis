@@ -1397,3 +1397,78 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 ## [2026-11-23] create | last30days-skill (research/)
 - 2026-11-23: `last30days-skill (research/)` 초기 등록 (`331025e`, MIT). `research/repos/last30days-skill` clone 및 `research/reports/last30days-skill/overview.md` 작성.
 - 2026-11-23: `last30days-skill (research/)` feature map 8행 및 질문 문서 Q1~Q4 작성 (`overview.md`, `next.md`, `questions/q1~q4`).
+
+## [2026-11-26] update | ppt-master Q1: template·layout 역할
+- `docs/templates-architecture.md`, `apply-template-workspace.md`, `strategist-template.md`, `executor-structured.md`, `presentation_core` 레이아웃 예시, `anthropic` 브랜드 예시, `builder.py`를 읽고 4종 템플릿의 역할 분담과 `layout`의 `structured` 컴파일 경로를 확인했다.
+- [q1-template-and-layout-role.md](reports/ppt-master/questions/q1-template-and-layout-role.md) 작성 및 `overview.md` 4절 연결.
+
+## [2026-11-26] update | ppt-master Q2: SVG 지침·아이콘·JS 범위
+- `templates/icons/README.md`, `embed_icons.py`와 `references/` 파일 목록, `git ls-files '*.js' '*.ts' '*package.json'` 결과를 확인해 SVG 작성 지침 위치, 아이콘 연동 규약, 레포 내 JS 사용 범위를 정리했다.
+- [q2-svg-guidelines-icons-and-js.md](reports/ppt-master/questions/q2-svg-guidelines-icons-and-js.md) 작성 및 `overview.md` 4절 연결.
+
+## [2026-11-26] update | ppt-master Q3: 아이콘 위치·컴포넌트화·폰트 일괄 변경
+- `templates/icons/README.md`, `preset_shape_svg.py`, `shape_boolean_svg.py`, `theme_fonts.py`, `elements.py`를 읽고 번들 아이콘 위치, 컴포넌트화 한계, `.pptx` 내 글꼴(`+mj`/`+mn` 테마 연동) vs 글자 크기(run별 `sz` 고정) 일괄 변경 여부를 확인했다.
+- [q3-components-and-typography-override.md](reports/ppt-master/questions/q3-components-and-typography-override.md) 작성 및 `overview.md` 4절 연결.
+
+## [2026-11-26] update | ppt-master Q4: 레퍼런스 이미지 처리·팔레트 위치
+- `image-to-pptx.md`, `brands_index.json`, `styles_index.json`, `image-palettes/_index.md`와 `ai-image-comparison/rendering/` 목록을 확인해 외부 레퍼런스 이미지 3분기 처리 및 팔레트·미리보기 위치를 정리했다.
+- [q4-reference-images-and-palettes.md](reports/ppt-master/questions/q4-reference-images-and-palettes.md) 작성 및 `overview.md` 4절 연결.
+
+## [2026-11-27] update | ppt-master 커스텀 가이드 작성
+- Q1~Q4에서 확인한 `elements.py`, `theme_fonts.py`, `use_expander.py`, `svg_editor`, C3/C4 계약을 바탕으로 커스텀 지점별 구현 방안과 한계를 정리했다.
+- [customization-guide.md](reports/ppt-master/customization-guide.md) 작성 및 `overview.md` 5절 연결.
+
+## [2026-11-27] update | artex-global Q5: BaaRai/ARTEX 비교
+- BaaRai/ARTEX `e5c7bfc`를 임시 clone해 보유 `fdfb7a1`과 git 이력·파일 목록·README·CHANGELOG를 비교했다(실행 안 함).
+- [q5-baarai-comparison.md](ai-pentest/reports/artex-global/questions/q5-baarai-comparison.md) 작성, `overview.md` 4절 연결.
+
+## [2026-11-27] ingest | artex-baarai (ai-pentest/)
+- BaaRai/ARTEX를 `ai-pentest/repos/artex-baarai`에 clone해 `e5c7bfc`에 고정하고 진입점·도구 등록·skill·중복/검증 경로를 읽었다(실행 안 함, 구조도는 사용자 요청으로 생략).
+- `ai-pentest/reports/artex-baarai/{overview,next}.md`, metadata 작성, `GUIDE.md`·`repos.lock.tsv`·`index.md`·`handoff.md` 갱신. feature map 16행, 범위 승인 대기.
+
+## [2026-11-27] update | artex-baarai Q1: skill·CLI·도구 관계
+- `agent/assembly.go`, `server/assembly.go`, skill 문서를 확인해 [q1](ai-pentest/reports/artex-baarai/questions/q1-skills-and-entry.md)을 작성하고 `overview.md` 4절에 연결했다.
+
+## [2026-11-27] capability | Ghost-Downloader-3 (1~7행 엔진 코어)
+- 분석 목적 확정(PySide6 UI 분리 + 핵심 pack 재사용을 위한 엔진 코어·계약 파악) 및 승인 범위(1~7행) 7개 기능 스펙(`boot-engine`, `feature-pack`, `link-routing`, `task-model`, `task-queue`, `name-conflict`, `task-draft`) 작성 완료.
+- 선행 의존 스펙 5건(`feature-pack`, `task-model`, `link-routing`, `name-conflict`, `task-queue`)은 `lean-reviewer` 독립 검토 + 메인 점검, 나머지 2건은 메인 점검을 거쳐 7건 모두 `ready` 승격(재구현 미수행).
+- `overview.md`, `index.md`, `handoff.md`, `next.md` 갱신. `python3 scripts/check.py Ghost-Downloader-3` 실행 예정.
+
+## [2026-11-27] capability | Ghost-Downloader-3 (8~10행 외부 입구)
+- 승인 범위 확장(8~10행)에 따라 `browser-bridge`, `aria2-rpc`, `cli` 3개 기능 스펙 작성 및 메인 점검 완료(`ready` 승격, 재구현 미수행).
+- `overview.md`, `index.md`, `next.md` 갱신(누적 `ready 10 / 미작성 14`). `python3 scripts/check.py Ghost-Downloader-3` 실행 예정.
+
+## [2026-11-28] update | rea 6.10.1 feature map
+- `repos/rea`를 `60c0880`→`2e59f08`로 pull. README·package.json·등록부·진입점을 정적으로 읽음(빌드·실행 없음).
+- `reports/rea/overview.md`(feature map 20행+공유 계약 4, 변경 표)·`next.md`, metadata, index 갱신. 구조도는 사용자 요청으로 갱신하지 않음.
+
+## [2026-11-28] update | rea Q1 (12·14·15·16행)
+- docs/guides를 읽고 reports/rea/questions/q1 작성, overview 4절 링크. 구현 코드 미대조.
+
+## [2026-11-28] update | rea Q2 (모바일 분석)
+- docs의 android·apple·harmony·jeb guide와 AndroidAnalysisService를 읽고 reports/rea/questions/q2 작성, overview 4절 링크.
+
+
+## [2026-11-29] delete | agent-skills
+- 사용자 요청으로 `reports/agent-skills/`, `artifacts/agent-skills/`, `repos/agent-skills/` 삭제 및 `index.md` 행 제거.
+
+## [2026-11-29] workflow | reverse-engineering/ 신설 및 rea·craft-anything 이동
+- 주제 폴더 `reverse-engineering/`(`GUIDE.md`, `repos.lock.tsv`)를 신설하고 루트의 `rea`, `craft-anything`(`repos/`, `artifacts/`, `reports/`)을 이동했다.
+- `.gitignore`에 `/reverse-engineering/repos/` 추가, `index.md` 경로·표기 갱신.
+
+## [2026-11-29] delete | insane-search, obsidian-clipper, peerjs
+- 사용자 요청으로 `reports/`, `artifacts/`, `repos/` 내 `insane-search`, `obsidian-clipper`, `peerjs` 삭제 및 `index.md` 행 제거.
+
+## [2026-11-29] ingest | Agent-Reach, agent-browser, uptime-kuma overview.md
+- 3개 레포를 최신 HEAD(`Agent-Reach` `8d9ecc1`, `agent-browser` `3f43a2a`, `uptime-kuma` `ddbf686`)로 pull하고 `artifacts/<repo>/repo-metadata.txt` 갱신.
+- 각 레포의 LICENSE·매니페스트·진입점·모듈 목록을 정적 코드로 확인해 `reports/<repo>/overview.md`(feature map 포함) 작성 및 `index.md` 갱신. 구조도·기능 스펙은 요청 범위 밖이라 생략.
+
+## [2026-11-29] update | reverse-engineering: rea vs craft-anything 비교 문서 작성
+- `reverse-engineering/reports/rea-vs-craft-anything.md` 작성(조사 파트, 리빌드 루프, 장단점, 2중 구조 비교) 및 `reverse-engineering/GUIDE.md`에 링크 추가.
+
+## [2026-11-29] workflow | 검색 인프라 구축 (summary·tags, CATALOG.md, search.py)
+- `SCHEMA.md`·`templates/overview-template.md`에 `summary`·`tags` 규칙을 추가하고, 전체 `overview.md`(63개)에 frontmatter를 일괄 백필.
+- `scripts/build_catalog.py`·`CATALOG.md` 및 SQLite FTS5 기반 `scripts/search.py`를 추가하고, `.gitignore`( `/.cache/` ), `scripts/check.py`, `AGENTS.md` 탐색 순서를 갱신.
+
+## [2026-11-29] workflow | handoff.md 삭제 및 레포 추가·삭제 체크리스트 반영
+- `handoff.md` 삭제, `AGENTS.md`·`OSS_ANALYSIS_WORKFLOW.md`의 참조를 `index.md`·`next.md`·`CATALOG.md` 기준으로 정리하고 레포 삭제 체크리스트를 추가.

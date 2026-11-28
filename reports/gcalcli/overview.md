@@ -2,6 +2,8 @@
 sha: "405639c27639a82a13538ad72ae012e76942530c"
 created: 2026-11-18
 updated: 2026-11-18
+summary: "Google Calendar API v3 기반 일정 조회·자연어 추가·수정·삭제·ICS 가져오기·리마인드를 제공하는 Python CLI"
+tags: [google-calendar, oauth2, calendar-cli, agenda, ics-import, reminder]
 ---
 
 # gcalcli Analysis Overview

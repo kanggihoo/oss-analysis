@@ -2,6 +2,8 @@
 sha: "a201f47d2b17d6cf6a9347f336691b00c98720a1"
 created: 2026-10-22
 updated: 2026-10-22
+summary: "템플릿 렌더링·이력 체인·반복 재작성·LLM 평가와 캘리브레이션으로 프롬프트를 개선하는 TypeScript·Vue 도구"
+tags: [prompt-optimization, llm-evaluation, iterative-rewrite, template-engine, vue-ui]
 sources:
   - README.md
   - LICENSE

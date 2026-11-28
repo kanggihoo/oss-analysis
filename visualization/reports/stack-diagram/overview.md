@@ -2,6 +2,8 @@
 sha: "1b375941783ff0b1503b91afa079cdf59a966523"
 created: 2026-11-10
 updated: 2026-11-24
+summary: "기술 스택 설명을 받아 공식 로고와 그룹 박스·직교 화살표가 포함된 단일 HTML/PNG/React 아키텍처 다이어그램을 생성하는 도구"
+tags: [tech-stack-diagram, icon-fetch, svg-layout, html-inline, architecture-diagram]
 ---
 
 # stack-diagram Analysis Overview

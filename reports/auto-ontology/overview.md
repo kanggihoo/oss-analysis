@@ -2,6 +2,8 @@
 sha: "c447003f72a822301e927196a4ecb5b597c308d5"
 created: 2026-11-10
 updated: 2026-11-10
+summary: "DB 메타데이터에서 용어·SQL 속성 온톨로지를 생성·검증하고 이를 근거로 text-to-SQL을 수행하는 도구"
+tags: [ontology, text-to-sql, database-metadata, semantic-layer, human-certification]
 ---
 
 # auto-ontology Analysis Overview
