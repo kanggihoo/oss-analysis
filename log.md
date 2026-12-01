@@ -1478,3 +1478,14 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 
 ## [2026-11-30] capability | last30days-skill (research/) 행 5·6·8·11
 - reddit-collection(ready), x-collection·trend-discovery·research-store(draft) 작성. Reddit·X는 독립 검토 지적을 반영, 메인 점검은 일부 R-ID. 원본 실행·재구현 미수행.
+
+## [2026-12-01] capability | last30days-skill (research/) 행 2·4
+- `research/repos/last30days-skill`을 `331025e`에서 `2107c76`으로 fast-forward(원격 `main`은 `28fc8d4`까지 진행, 반영하지 않음).
+- `capabilities/onboarding-doctor.md`(draft), `capabilities/resolve-planning.md`(draft) 작성. 메인 점검만 수행, 실행·재구현·독립 검토 미수행.
+- `overview.md`(범위·feature map·대표 흐름), `next.md`, `index.md` 갱신.
+
+## [2026-12-01] capability | last30days-skill (research/) onboarding-doctor 미결정 해소
+- `doctor.py` source builder, `backends.py`, cookie 선택, setup 요약·Rust 설치, `diagnose`·`available_sources` 코드를 읽고 R-35~R-47 추가, U-01~U-04 제거. 상태는 draft 유지(추가 규칙 원본 대조·독립 검토 미수행).
+
+## [2026-12-01] update | last30days-skill onboarding-doctor
+- R-48(extra host의 X login 보조 `box_chrome_login.py`)과 C-20 추가. 실행·원본 재대조 안 함.
