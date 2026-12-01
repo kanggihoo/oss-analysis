@@ -1478,3 +1478,24 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 
 ## [2026-11-30] capability | last30days-skill (research/) 행 5·6·8·11
 - reddit-collection(ready), x-collection·trend-discovery·research-store(draft) 작성. Reddit·X는 독립 검토 지적을 반영, 메인 점검은 일부 R-ID. 원본 실행·재구현 미수행.
+
+## [2026-12-01] ingest | herdr-plugin: repodash·visor·zoetrope clone, dashboard 구성 방식 정리
+- `herdr-plugin/repos/`에 clone, `repos.lock.tsv`·GUIDE·index 갱신, `herdr-plugin/reports/dashboard-composition.md` 작성. 설치·실행 안 함.
+
+## [2026-12-01] update | herdr-plugin: dashboard 문서에 마우스 조작 절 추가
+- 세 레포의 mouse event 처리 코드를 읽고 `herdr-plugin/reports/dashboard-composition.md` 5절 추가. 실행 안 함.
+
+## [2026-12-01] workflow | log.md 추가 방식 명시
+- `SCHEMA.md` "log.md" 절에 "파일을 읽지 말고 >>로 추가한다" 규칙을 넣었다.
+
+## [2026-12-01] ingest | herdr-plugin: repodash·visor·zoetrope feature map
+- 세 레포의 원본을 읽고 `herdr-plugin/reports/<repo>/overview.md`를 작성(스펙·구조도 없음), index·GUIDE·CATALOG 갱신, 비교 문서의 issue 갱신 간격 보정. 실행 안 함.
+
+## [2026-12-01] update | herdr-plugin: repodash Q1
+- card의 lazygit·note·cover, agent 상태·context, workspace 이동 코드를 읽고 `herdr-plugin/reports/repodash/questions/q1-card-features.md` 작성, overview에 링크.
+
+## [2026-12-01] update | herdr-plugin: visor Q1
+- 화면 구성, 조립·그리기, plugin runtime 코드를 읽고 `herdr-plugin/reports/visor/questions/q1-screen-and-plugin.md` 작성, overview에 링크.
+
+## [2026-12-01] update | herdr-plugin: visor Q1 보충, zoetrope Q1
+- visor built-in 추가 방법을 Q1에 보충, zoetrope의 live tail·replay 코드를 읽고 `herdr-plugin/reports/zoetrope/questions/q1-live-and-replay.md` 작성.

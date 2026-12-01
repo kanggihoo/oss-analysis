@@ -1,6 +1,6 @@
 # Index
 
-> Last updated: 2026-11-30
+> Last updated: 2026-12-01
 > 레포에 관한 분석은 모두 `reports/<repo>/`에 있다. 형식은 [SCHEMA.md](SCHEMA.md), 절차는 [OSS_ANALYSIS_WORKFLOW.md](OSS_ANALYSIS_WORKFLOW.md).
 
 ## 분석한 레포
@@ -51,6 +51,9 @@
 | collie (herdr-plugin/) | `c6a690d` | [overview](herdr-plugin/reports/collie/overview.md) | — |
 | herdr-dagr (herdr-plugin/) | `52991f9` | [overview](herdr-plugin/reports/herdr-dagr/overview.md) | — |
 | herdr-board (herdr-plugin/) | `7a215a1` | [overview](herdr-plugin/reports/herdr-board/overview.md) | — |
+| repodash (herdr-plugin/) | `f0ac782` | [overview](herdr-plugin/reports/repodash/overview.md) | — |
+| visor (herdr-plugin/) | `73040e2` | [overview](herdr-plugin/reports/visor/overview.md) | — |
+| zoetrope (herdr-plugin/) | `b1f31dd` | [overview](herdr-plugin/reports/zoetrope/overview.md) | — |
 | dspy (prompt-eval/) | `3fdb93f` | [overview](prompt-eval/reports/dspy/overview.md) | — (범위 제외) |
 | promptfoo (prompt-eval/) | `dfe2d45` | [overview](prompt-eval/reports/promptfoo/overview.md), [next](prompt-eval/reports/promptfoo/next.md) | [provider-contract](prompt-eval/reports/promptfoo/capabilities/provider-contract.md), [skill-calls-metadata](prompt-eval/reports/promptfoo/capabilities/skill-calls-metadata.md), [eval-records](prompt-eval/reports/promptfoo/capabilities/eval-records.md), [default-providers](prompt-eval/reports/promptfoo/capabilities/default-providers.md), [config-loading](prompt-eval/reports/promptfoo/capabilities/config-loading.md), [assertion-family](prompt-eval/reports/promptfoo/capabilities/assertion-family.md), [model-graded-matchers](prompt-eval/reports/promptfoo/capabilities/model-graded-matchers.md), [agent-providers](prompt-eval/reports/promptfoo/capabilities/agent-providers.md), [response-cache](prompt-eval/reports/promptfoo/capabilities/response-cache.md), [script-bridges](prompt-eval/reports/promptfoo/capabilities/script-bridges.md), [generate-datasets](prompt-eval/reports/promptfoo/capabilities/generate-datasets.md), [eval-run](prompt-eval/reports/promptfoo/capabilities/eval-run.md), [results-store](prompt-eval/reports/promptfoo/capabilities/results-store.md), [prompt-optimize](prompt-eval/reports/promptfoo/capabilities/prompt-optimize.md), [web-ui](prompt-eval/reports/promptfoo/capabilities/web-ui.md) (모두 ready) |
 | prompt-optimizer (prompt-eval/) | `a201f47` | [overview](prompt-eval/reports/prompt-optimizer/overview.md), [next](prompt-eval/reports/prompt-optimizer/next.md) | [template-rendering](prompt-eval/reports/prompt-optimizer/capabilities/template-rendering.md), [history-chain](prompt-eval/reports/prompt-optimizer/capabilities/history-chain.md), [prompt-optimize](prompt-eval/reports/prompt-optimizer/capabilities/prompt-optimize.md), [llm-evaluation](prompt-eval/reports/prompt-optimizer/capabilities/llm-evaluation.md), [iterate-rewrite](prompt-eval/reports/prompt-optimizer/capabilities/iterate-rewrite.md), [calibration-script](prompt-eval/reports/prompt-optimizer/capabilities/calibration-script.md) (모두 ready) |

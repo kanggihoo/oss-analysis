@@ -1,7 +1,7 @@
 # Catalog
 
 > 자동 생성 파일(수동 편집 금지). 갱신: `python3 scripts/build_catalog.py`
-> 등록 레포: 64개
+> 등록 레포: 67개
 
 | 레포 | 주제 | 한 줄 요약 | 태그 | 입구 | 스펙 |
 |---|---|---|---|---|---|
@@ -52,6 +52,9 @@
 | herdr-nvim | `herdr-plugin/` | herdr 작업공간에서 에이전트가 수정한 파일 탐색과 코드 리뷰 댓글 전송을 연결하는 Rust+Neovim 사이드바 플러그인 | `herdr-plugin`, `neovim`, `file-picker`, `code-comments`, `rust-lua` | [overview](herdr-plugin/reports/herdr-nvim/overview.md) | — |
 | herdr-projects | `herdr-plugin/` | herdr 작업공간에서 Coordinator 대화와 태스크 보드·워커 에이전트를 묶어 관리하는 프로젝트 오케스트레이션 플러그인 | `herdr-plugin`, `project-orchestration`, `coordinator-agent`, `task-board` | [overview](herdr-plugin/reports/herdr-projects/overview.md) | — |
 | ovis | `herdr-plugin/` | herdr 작업공간용 에이전트 상태 관측·제어 플러그인 | `herdr-plugin`, `observability`, `terminal-multiplexer` | [overview](herdr-plugin/reports/ovis/overview.md) | — |
+| repodash | `herdr-plugin/` | 로컬 여러 git repo의 상태, GitHub issue, 코딩 에이전트 상태를 카드로 보여 주는 dashboard (TUI, web, Herdr desktop app mod, herdr plugin) | `herdr-plugin`, `repo-dashboard`, `git-status`, `terminal-ui`, `agent-monitoring`, `web-dashboard` | [overview](herdr-plugin/reports/repodash/overview.md) | — |
+| visor | `herdr-plugin/` | PR·Jira·일정 등 widget을 조립해 한 화면에 그리는 terminal dashboard이며 herdr plugin으로 overlay pane에 열고 닫는다 | `herdr-plugin`, `terminal-dashboard`, `widget-layout`, `bubble-tea`, `json-rpc-plugin` | [overview](herdr-plugin/reports/visor/overview.md) | — |
+| zoetrope | `herdr-plugin/` | Claude Code와 Codex 세션 transcript를 터미널이나 브라우저에서 live flow graph로 보여 주는 뷰어이며 herdr plugin으로 focus한 agent pane의 세션을 바로 연다 | `herdr-plugin`, `session-viewer`, `flow-graph`, `tui-dashboard`, `transcript-replay`, `claude-code`, `codex-sessions`, `wasm` | [overview](herdr-plugin/reports/zoetrope/overview.md) | — |
 | dspy | `prompt-eval/` | Signature·Module 선언과 Adapter·Optimizer로 LLM 파이프라인의 프롬프트와 가중치를 프로그래밍·최적화하는 프레임워크 | `prompt-programming`, `prompt-optimization`, `signature-module`, `few-shot-compiler`, `python-framework` | [overview](prompt-eval/reports/dspy/overview.md) | — |
 | prompt-optimizer | `prompt-eval/` | 템플릿 렌더링·이력 체인·반복 재작성·LLM 평가와 캘리브레이션으로 프롬프트를 개선하는 TypeScript·Vue 도구 | `prompt-optimization`, `llm-evaluation`, `iterative-rewrite`, `template-engine`, `vue-ui` | [overview](prompt-eval/reports/prompt-optimizer/overview.md) | 6개 |
 | promptfoo | `prompt-eval/` | prompts×providers×assert 조합으로 LLM 앱·에이전트를 평가하고 레드팀 테스트·스킬 호출을 검증하는 CLI·라이브러리 | `prompt-eval`, `llm-testing`, `red-teaming`, `assertions`, `provider-matrix`, `agent-eval` | [overview](prompt-eval/reports/promptfoo/overview.md) | 15개 |
