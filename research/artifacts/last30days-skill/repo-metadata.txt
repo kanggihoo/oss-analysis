@@ -1,4 +1,7 @@
 repo: last30days-skill
 url: https://github.com/mvanhorn/last30days-skill
-sha: 331025e662756ca51e86dfddcf59969f6dba25a0
+head_sha: 2107c767942af0e3b15c387f6ef3509179c5e91d
+branch: main
+commit_date: 2026-11-28
+worktree: clean
 license: MIT

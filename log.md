@@ -1472,3 +1472,9 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 
 ## [2026-11-29] workflow | handoff.md 삭제 및 레포 추가·삭제 체크리스트 반영
 - `handoff.md` 삭제, `AGENTS.md`·`OSS_ANALYSIS_WORKFLOW.md`의 참조를 `index.md`·`next.md`·`CATALOG.md` 기준으로 정리하고 레포 삭제 체크리스트를 추가.
+
+## [2026-11-30] update | last30days-skill (research/) 기준 SHA 갱신
+- 새 clone 후 `331025e` → `2107c76`. overview feature map을 8행에서 13행으로 다시 쓰고 repo-metadata·repos.lock.tsv·GUIDE·index를 갱신. Q1~Q4는 이전 SHA 기준.
+
+## [2026-11-30] capability | last30days-skill (research/) 행 5·6·8·11
+- reddit-collection(ready), x-collection·trend-discovery·research-store(draft) 작성. Reddit·X는 독립 검토 지적을 반영, 메인 점검은 일부 R-ID. 원본 실행·재구현 미수행.
