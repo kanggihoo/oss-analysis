@@ -3,7 +3,7 @@ sha:
   rea: "2e59f08992271b10bedfe92b1d39fdfa521d2d21"
   craft-anything: "8374ad71544f2cc44698ea74ef990aa31600bac6"
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-01
 sources:
   - rea/README.md
   - rea/docs/reference/supported-targets.md
@@ -14,6 +14,12 @@ sources:
   - craft-anything/docs/tools.md
   - craft-anything/crates/engines/src/lib.rs
   - craft-anything/crates/engines/src/table.rs
+  - craft-anything/crates/engines/src/cdp.rs
+  - craft-anything/crates/engine/src/tools/browser_tools.rs
+  - craft-anything/crates/engine/src/tools/web_tools.rs
+  - rea/src/browser/CdpCaptureEvents.ts
+  - rea/src/browser/PlaywrightScenarioBrowser.ts
+  - rea/src/browser/history/MitmproxyCaptureAdapter.ts
 ---
 
 # REA vs Craft Anything 비교 및 장단점
@@ -96,6 +102,21 @@ sources:
 | **게임·에셋** | IL2CPP(`global-metadata.dat`), Godot PCK | **Unreal pak/IoStore 목록·추출·텍스처 내보내기**, **Unity bundle/assets 목록·에셋 내보내기** + IL2CPP |
 | **웹·Electron** | CDP·HAR/SAZ·mitmdump, AST 모듈/IPC 그래프, semantic trace, **웹·데스크톱 RL/agent environment 빌드·replay** | **웹 리빌드용 다중 폭 캡처(`web_site_capture`)**, 메뉴/다이얼로그 상태 캡처(`web_page_states_capture`), **stand-in 백엔드 생성**, **픽셀 비교(`web_pixels_compare`)**, JS 코드 커버리지 |
 | **모바일·관리형 언어** | Android JADX·Apktool·**JEB MCP**·Flutter·adb, .NET CIL 정적 분석, Apple·Harmony graph | Java **Vineflower 디컴파일**, .NET **ILSpy 디컴파일**·재구성 검사, Apple **NIB/Asset catalog 디코드·UI action trace**, Android/Apple/Harmony app graph |
+
+---
+
+### 3.5 웹 네트워크 캡처: proxy가 아니라 browser의 CDP
+
+**둘 다 직접 proxy를 띄워 traffic을 가로채지 않는다.** live 관찰은 Chromium의 CDP(Chrome DevTools Protocol)에서 network event를 받고, proxy 도구는 **이미 저장된 capture 파일**을 읽는 데만 관여한다 (`코드 확인`: 아래 파일, proxy 실행 코드가 없다는 점은 `mitm`·`proxy` 검색 기준).
+
+| 구분 | `rea` | `craft-anything` |
+|---|---|---|
+| live 관찰 | `inspect_web_page`: 지정한 CDP endpoint에 attach(`src/browser/CdpCaptureEvents.ts`). browser scenario: `playwright-core`로 launch 또는 `connectOverCDP`, `request`·`response` event 수집(`PlaywrightScenarioBrowser.ts`, `PlaywrightScenarioEvents.ts`) | 자체 Rust CDP client(`crates/engines/src/cdp.rs`). `web_walkthrough_record`는 endpoint가 없으면 Chromium을 띄우고 `Network.enable`(`browser_tools.rs`) |
+| HAR | 저장된 HAR 읽기 | CDP event를 HAR 1.2로 저장(`har_from_network`), 웹 Study의 `original.har` → `web_standin_*`가 loopback stand-in 백엔드로 응답 |
+| mitmproxy | 저장된 `.mitm` flow 해독만. 사용자가 준비한 `mitmdump` 12.3.1을 `--no-server`로 실행(`MitmproxyCaptureAdapter.ts`, `bridge/mitmproxy/capture.py`), Linux 전용 | 실행하지 않음. engine 목록의 manual 항목(`crates/engines/src/table.rs:475`)뿐이고, `.mitm` 입력은 HAR로 export하라는 오류(`web_tools.rs:301`) |
+| 그 밖의 capture | Fiddler SAZ, aioquic qlog. packet capture는 TShark(Linux)로 기존 파일 읽기 | packet capture 읽기(`packets_*`, TShark는 선택) |
+
+한계(`추론`): CDP 방식은 그 browser 안의 traffic만 본다. native app·mobile app의 HTTPS를 가로채려면 mitmproxy 같은 proxy를 따로 띄워 capture를 만든 뒤 입력해야 한다.
 
 ---
 

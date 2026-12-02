@@ -1,7 +1,7 @@
 # Catalog
 
 > 자동 생성 파일(수동 편집 금지). 갱신: `python3 scripts/build_catalog.py`
-> 등록 레포: 67개
+> 등록 레포: 68개
 
 | 레포 | 주제 | 한 줄 요약 | 태그 | 입구 | 스펙 |
 |---|---|---|---|---|---|
@@ -70,5 +70,6 @@
 | claude-video | `video/` | 영상 URL·로컬 파일에서 자막·프레임·Whisper 전사를 추출하거나 Gemini로 분석해 에이전트용 증거로 바꾸는 /watch 스킬 | `video-analysis`, `frame-extraction`, `whisper-transcription`, `yt-dlp`, `gemini-video`, `agent-skill` | [overview](video/reports/claude-video/overview.md) | — |
 | hyperframes | `video/` | HTML·CSS·seek 가능한 애니메이션을 프레임 단위로 캡처·인코딩해 결정적 MP4 영상을 렌더링하는 에이전트용 프레임워크 | `video-rendering`, `html-to-mp4`, `deterministic-render`, `ffmpeg`, `audio-mixing`, `agent-skill` | [overview](video/reports/hyperframes/overview.md) | 8개 |
 | rea-video | `video/` | 영상의 샷별 제작 기법(실사·AI·3D·코드 렌더)·편집 레이어·사운드를 분해하고 AI 영상 모델용 재제작 계획을 세우는 도구 | `video-reverse-engineering`, `shot-classification`, `remake-plan`, `video-generation`, `audio-analysis` | [overview](video/reports/rea-video/overview.md) | — |
+| video-shotcraft | `video/` | 프론트엔드 프로젝트·웹페이지를 Remotion으로 시네마틱 제품 홍보 영상으로 만드는 agent skill. 샷 레시피 카드 124장, demo 구현, Ink Press 템플릿, Freesound SFX, 편집 워크벤치를 묶음 | `video-generation`, `remotion`, `agent-skill`, `motion-design`, `product-promo`, `shot-library`, `sound-design` | [overview](video/reports/video-shotcraft/overview.md) | — |
 | archify | `visualization/` | 에이전트가 작성한 다이어그램 JSON·explainer 초안을 검증하고 브라우저 측정까지 거쳐 단일 HTML로 렌더링하는 CLI·스킬 | `architecture-diagram`, `html-explainer`, `json-schema`, `layout-verification`, `svg-export`, `agent-skill` | [overview](visualization/reports/archify/overview.md) | 16개 |
 | stack-diagram | `visualization/` | 기술 스택 설명을 받아 공식 로고와 그룹 박스·직교 화살표가 포함된 단일 HTML/PNG/React 아키텍처 다이어그램을 생성하는 도구 | `tech-stack-diagram`, `icon-fetch`, `svg-layout`, `html-inline`, `architecture-diagram` | [overview](visualization/reports/stack-diagram/overview.md) | 7개 |

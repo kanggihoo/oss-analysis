@@ -1,0 +1,7 @@
+repo_dir=repos/video-shotcraft
+name=video-shotcraft
+date=2026-12-01
+commit=28c4648da7ad101cfdce7dd0576d646dca8dc439
+commit_date=2026-11-29T14:01:36+08:00
+origin=https://github.com/Vincentwei1021/video-shotcraft
+worktree=clean

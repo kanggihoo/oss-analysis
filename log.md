@@ -1491,6 +1491,9 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 ## [2026-12-01] ingest | herdr-plugin: repodash·visor·zoetrope feature map
 - 세 레포의 원본을 읽고 `herdr-plugin/reports/<repo>/overview.md`를 작성(스펙·구조도 없음), index·GUIDE·CATALOG 갱신, 비교 문서의 issue 갱신 간격 보정. 실행 안 함.
 
+## [2026-12-01] ingest | video-shotcraft (video/) clone·feature map
+- `video/repos/video-shotcraft`에 clone(`28c4648`), repo-metadata·repos.lock.tsv·GUIDE·index 갱신. SKILL.md 전문, 매니페스트, CLI·workbench 진입점을 읽고 `video/reports/video-shotcraft/overview.md`(feature map 18행, 공유 계약 4)·`next.md` 작성. 구조도·실행 없음.
+
 ## [2026-12-01] update | herdr-plugin: repodash Q1
 - card의 lazygit·note·cover, agent 상태·context, workspace 이동 코드를 읽고 `herdr-plugin/reports/repodash/questions/q1-card-features.md` 작성, overview에 링크.
 
@@ -1499,3 +1502,15 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 
 ## [2026-12-01] update | herdr-plugin: visor Q1 보충, zoetrope Q1
 - visor built-in 추가 방법을 Q1에 보충, zoetrope의 live tail·replay 코드를 읽고 `herdr-plugin/reports/zoetrope/questions/q1-live-and-replay.md` 작성.
+
+## [2026-12-01] update | reverse-engineering: 웹 네트워크 캡처 방식 확인
+- rea·craft-anything의 CDP·HAR·mitmproxy 코드를 읽고 reverse-engineering/reports/rea-vs-craft-anything.md 3.5절 추가. 실행 안 함.
+
+## [2026-12-02] update | video-shotcraft (video/) Q1 입력 영상 분석 방식
+- SKILL.md·pipeline.md·aesthetic-rules.md·sfx-source.py를 확인해 `questions/q1-video-input-analysis.md` 작성, overview 4절 링크. 실행 없음.
+
+## [2026-12-02] update | rea-video (video/) 기준 SHA 갱신
+- `538eb3a` → `966fe40`(커밋 72개). diff·CLI 등록부·신규 모듈 docstring을 읽고 overview feature map 21행으로 갱신(moments 추가, 7행 수정), 변경 표 추가, repo-metadata·repos.lock.tsv·GUIDE·index·next 갱신. Q1~Q6은 이전 SHA 기준으로 두고 next에 재확인 표시. 실행 없음.
+
+## [2026-12-02] update | rea-video (video/) Q7 영상 이해 방식
+- `pipeline.py` `decompose` 본문, `survey.py`·`features.py` docstring, `vlm.py` `SHOT_PROMPT`·`shot_hints`를 읽고 `questions/q7-how-it-understands.md` 작성, overview 4절 링크. 실행 없음.

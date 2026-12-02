@@ -1,7 +1,7 @@
 ---
-sha: "538eb3a757db94826cb90c4297279e50c5dd0f83"
+sha: "966fe40a3ca22bb15d3fab7935f0e24727163e20"
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-02
 ---
 
 # Next Session Plan: rea-video
@@ -13,6 +13,8 @@ updated: 2026-11-18
 ## 1. 이번 세션에서 확인한 범위
 
 - [x] clone(`538eb3a`)·라이선스 기록, feature map 20행(핵심 19/부속 1)·공유 계약 5건(overview 2절)
+- [x] 2026-12-02 `966fe40`로 갱신: feature map 21행(21행 moments 추가, 3·12·13·14·17·19·20행 수정), 공유 계약 6건, overview 1절 변경 표
+- [ ] Q1~Q6 재확인: 모두 `sources`가 바뀐 파일과 겹친다(`vlm.py`·`pipeline.py`·`cli.py`·`remake.py`·`generation.py` 등). 지금은 `538eb3a` 기준 문서로 둔다. 특히 Q1(VLM, Gemini 경로 추가)·Q6(재제작, Capsule Cinema 위임)은 내용이 달라졌을 가능성이 높다
 - [ ] 분석 목적 결정
 - [ ] 구조도(archify)
 - [ ] 사용자 스펙 범위 승인(overview 1절 "스펙 범위"는 "feature map만")
