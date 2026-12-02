@@ -14,8 +14,8 @@ feature map의 한 행을 스펙으로 쓰게 할 때 쓴다. 단계와 완료 �
 기능: <feature map의 기능 이름>
 사용자 동작·경계: <feature map 칸>
 진입점·처음 읽을 코드: <feature map 칸>
-선행 스펙: <없음 | capabilities/<slug>.md>
-출력: reports/<repo>/capabilities/<기능-slug>.md
+선행 스펙: <없음 | capabilities/NN-<slug>.md>
+출력: reports/<repo>/capabilities/NN-<기능-slug>.md
 
 AGENTS.md와 OSS_ANALYSIS_WORKFLOW.md 4장대로 원본 동작을 스펙으로 써.
 읽기 기본값은 2장 3번을 따르고, 진입점에서 시작해 필요하면 호출자·피호출자로 좁게 따라가.

@@ -45,16 +45,16 @@ updated: 2026-12-02
 
 | 기능 | 스펙 | 상태 |
 |---|---|---|
-| `C1`·`C2`·`C3` | [C1](./capabilities/contract-candidate-profile.md), [C2](./capabilities/contract-job-state.md), [C3](./capabilities/contract-application-archive.md) | ready |
-| 행 1 프로필 구축 | [profile-setup](./capabilities/profile-setup.md) | ready |
-| 행 2 공고 검색 | [job-scraping](./capabilities/job-scraping.md) | ready |
-| 행 3 포털 추가 | [add-portal](./capabilities/add-portal.md) | ready |
-| 행 4 일괄 점수화 | [batch-ranking](./capabilities/batch-ranking.md) | ready |
-| 행 6 적합도 평가 | [fit-evaluation](./capabilities/fit-evaluation.md) | ready |
-| 행 7 지원서 초안 | [application-drafting](./capabilities/application-drafting.md) | ready |
-| 행 8 지원서 검토·기록 | [application-review-verify](./capabilities/application-review-verify.md) | ready |
-| 행 9 면접 준비 | [interview-prep](./capabilities/interview-prep.md) | ready |
-| 행 11 역량 분석·확장 | [upskill-and-expand](./capabilities/upskill-and-expand.md) | ready |
+| `C1`·`C2`·`C3` | [C1](./capabilities/01-contract-candidate-profile.md), [C2](./capabilities/03-contract-job-state.md), [C3](./capabilities/09-contract-application-archive.md) | ready |
+| 행 1 프로필 구축 | [profile-setup](./capabilities/02-profile-setup.md) | ready |
+| 행 2 공고 검색 | [job-scraping](./capabilities/04-job-scraping.md) | ready |
+| 행 3 포털 추가 | [add-portal](./capabilities/05-add-portal.md) | ready |
+| 행 4 일괄 점수화 | [batch-ranking](./capabilities/07-batch-ranking.md) | ready |
+| 행 6 적합도 평가 | [fit-evaluation](./capabilities/06-fit-evaluation.md) | ready |
+| 행 7 지원서 초안 | [application-drafting](./capabilities/08-application-drafting.md) | ready |
+| 행 8 지원서 검토·기록 | [application-review-verify](./capabilities/10-application-review-verify.md) | ready |
+| 행 9 면접 준비 | [interview-prep](./capabilities/11-interview-prep.md) | ready |
+| 행 11 역량 분석·확장 | [upskill-and-expand](./capabilities/12-upskill-and-expand.md) | ready |
 
 - 검토 범위: 메인 점검만(인용 줄 표본 열람과 `make_key`·`overall_score`·`band` 실행). 독립 검토, `/apply`·`/rank`·`/scrape` 실행, 재구현은 하지 않았다. 각 스펙 2.4에 대조한 R-ID와 하지 않은 R-ID가 있다.
 - 미작성: 행 5(공고 무결성 가드, 행 7 R-01·R-02가 경계만 다룸), 행 10(결과 기록, C3가 `outcome.md` 형식을 다룸), 행 12·13·14.

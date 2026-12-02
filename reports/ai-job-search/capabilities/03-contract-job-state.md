@@ -19,14 +19,14 @@ status: ready
 ## 1부. 동작 설명
 
 ### 1.1 한눈에 보는 흐름 [필수]
-1. `/scrape`가 찾은 공고 후보를 `scrape_state.py candidates`에 넣어, 이미 본 것·이미 지원한 것·배치 내 중복을 걸러낸다(`job-scraping.md`).
+1. `/scrape`가 찾은 공고 후보를 `scrape_state.py candidates`에 넣어, 이미 본 것·이미 지원한 것·배치 내 중복을 걸러낸다(`04-job-scraping.md`).
 2. 남은 공고의 상세를 가져온 뒤 `scrape_state.py store`가 `make_key`로 키를 만들어 `seen_jobs.json`에 새 항목만 추가한다.
-3. `/rank`는 `rank_state.py candidates`로 점수화 대상을 고르고, 결과는 `rank_state.py apply`가 같은 파일에 덧붙여 쓴다(`batch-ranking.md`).
+3. `/rank`는 `rank_state.py candidates`로 점수화 대상을 고르고, 결과는 `rank_state.py apply`가 같은 파일에 덧붙여 쓴다(`07-batch-ranking.md`).
 4. 어느 쪽도 상태 파일 전체를 대화 context에 읽어 들이지 않는다. 모든 읽기·쓰기는 도구가 한다.
 
 ### 1.2 범위·통합 지점 [필수]
 - 제공: 키 생성(`make_key`), 항목 스키마와 status 값, 중복 판정 3종, 원자적 저장, 키 감사·이전(`--audit --migrate`).
-- 제외: 점수 계산(`batch-ranking.md`), 포털 CLI 호출(`job-scraping.md`).
+- 제외: 점수 계산(`07-batch-ranking.md`), 포털 CLI 호출(`04-job-scraping.md`).
 - 외부 의존: 지원 이력 `job_search_tracker.csv`(스키마는 C3).
 - 소유 상태·부작용: `job_scraper/seen_jobs.json`(`{"seen": {<key>: <entry>}}`, 맨 위 객체 없이 평평한 dict도 읽는다). 저장은 같은 디렉터리의 임시 파일에 쓴 뒤 `os.replace`로 바꾼다.
 
@@ -55,7 +55,7 @@ status: ready
 | R-05 | 입력 job이 객체가 아니거나 title/url이 비었을 때 | `candidates`는 `invalid[]`에 모으고 계속한다. `store`(strict)는 오류로 종료한다 | 코드 확인 |
 | R-06 | `store` | 항목에 `first_seen, posted_date, deadline, fit, status, portal, source`가 모두 있어야 하고 값 범위가 맞아야 한다. 키가 이미 있으면 건너뛴다. 추가된 키가 있을 때만 파일을 쓴다 | 코드 확인 |
 | R-07 | 상태 파일이 있어도 `seen`이 없는 평평한 dict | `load_state`가 그대로 읽는다. 어떤 값이 객체가 아니면 종료한다 | 코드 확인 |
-| R-08 | `rank_state`가 같은 파일을 쓸 때 | 필드는 추가만 하고 구조를 바꾸지 않는다. 스크래퍼 중복 판정이 계속 동작해야 하기 때문이다(상세 R은 `batch-ranking.md`) | 코드 확인 |
+| R-08 | `rank_state`가 같은 파일을 쓸 때 | 필드는 추가만 하고 구조를 바꾸지 않는다. 스크래퍼 중복 판정이 계속 동작해야 하기 때문이다(상세 R은 `07-batch-ranking.md`) | 코드 확인 |
 | R-09 | `job_key.py --audit` | 비정규 키(`malformed`), 3부 키(`legacy_three_part`), URL 중복, 현재 규칙과 다른 키 수를 보고. `malformed` 또는 URL 중복이 있으면 exit 1. `--migrate`는 백업 후 현재 규칙으로 이름을 바꾸되 이미 있는 키는 덮어쓰지 않고 충돌로 보고한다 | 코드 확인 |
 
 - 불변식: 한 공고는 키 하나로만 존재한다. 키는 파일명에 안전한 문자만 쓴다.
@@ -99,7 +99,7 @@ status: ready
 | R-05 | `tools/scrape_state.py:69-78` | `strict=args.command == "store"`는 `:122` |
 | R-06 | C-06 | 코드 직독 |
 | R-07 | `tools/rank_state.py:84-98` | 코드 직독 |
-| R-08 | `.claude/commands/rank.md:216` (Important Rules 7) | 지시문 직독. 추가 전용은 `rank_state.py:apply`에서도 확인(`batch-ranking.md`) |
+| R-08 | `.claude/commands/rank.md:216` (Important Rules 7) | 지시문 직독. 추가 전용은 `rank_state.py:apply`에서도 확인(`07-batch-ranking.md`) |
 | R-09 | C-09, `tools/job_key.py:277-320` `migrate` | 코드 직독. 실행하지 않음 |
 | T-01~T-06 | 각 R-ID 근거 | 구현에서 도출, 미실행 |
 

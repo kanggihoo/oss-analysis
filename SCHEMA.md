@@ -37,7 +37,7 @@ tags: [domain, capability]    # overview.md만. 도메인·기능 중심 소문�
 sources:                      # questions/, <패키지>/NN-주제.md, capabilities/
   - <repos/<repo>/ 기준 상대 경로>
 depends:                      # capabilities/만. 선행 스펙 (이 파일 기준 상대 경로)
-  - <../capabilities/<slug>.md>
+  - <./NN-<slug>.md>
 status: draft | ready         # capabilities/만
 ---
 ```

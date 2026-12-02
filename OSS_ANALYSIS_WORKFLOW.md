@@ -37,7 +37,7 @@
 | `diagrams/` | archify JSON과 HTML | — |
 | `questions/qN-<주제>.md` | 사용자 질문의 답 | [question-template.md](templates/question-template.md) |
 | `<패키지>/NN-주제.md` | 큰 주제를 코드 흐름 순서로 나눈 정리 (예: `reports/pi/ai/03-1-api-anthropic.md`) | — |
-| `capabilities/<기능-slug>.md` | 기능 스펙 | [capability-spec-template.md](templates/capability-spec-template.md) |
+| `capabilities/NN-<기능-slug>.md` | 기능 스펙 (`NN`은 읽기·의존 순서 두 자리 번호) | [capability-spec-template.md](templates/capability-spec-template.md) |
 | `next.md` | 다음 세션 시작점 | [next-template.md](templates/next-template.md) |
 
 - 모든 reports 문서 맨 위에 frontmatter(`sha`, `created`, `updated`, `sources` 등)를 둔다. 규칙은 [SCHEMA.md](SCHEMA.md).
@@ -89,7 +89,7 @@
 
 ## 4. 기능 스펙
 
-feature map의 승인된 행 하나를 `capabilities/<기능-slug>.md` 하나로 쓴다. 본문은 기준 SHA의 **원본 동작**이다. 우리가 바꾸고 싶은 점은 끝의 "적용 메모"에만 둔다. 말보다 코드가 짧고 정확한 규칙은 코드 위치(C-ID)로 넘기고, 단계 순서·상태 소유·실패 전달 같은 경계는 글로 쓴다. 섹션별 작성 규칙은 [capability-spec-template.md](templates/capability-spec-template.md) 주석, 지시문은 [capability-request-template.md](templates/capability-request-template.md)다. feature map이 없으면 2장을 먼저 한다.
+feature map의 승인된 행 하나를 `capabilities/NN-<기능-slug>.md` 하나로 쓴다. `NN`은 두 자리 번호(`01`, `02`, ...)로, 파일 이름 정렬만으로 읽어야 할 순서가 드러나도록 `depends`로 참조하는 선행 계약·스펙이 앞 번호, 소비 기능과 실행 흐름이 뒤 번호를 갖게 붙인다. 본문은 기준 SHA의 **원본 동작**이다. 우리가 바꾸고 싶은 점은 끝의 "적용 메모"에만 둔다. 말보다 코드가 짧고 정확한 규칙은 코드 위치(C-ID)로 넘기고, 단계 순서·상태 소유·실패 전달 같은 경계는 글로 쓴다. 섹션별 작성 규칙은 [capability-spec-template.md](templates/capability-spec-template.md) 주석, 지시문은 [capability-request-template.md](templates/capability-request-template.md)다. feature map이 없으면 2장을 먼저 한다.
 
 1. **feature map 행을 지시문으로 넘긴다.** 요청문 1번에 행의 기능·경계, 기준 SHA, 진입점, 선행 스펙, 출력 경로를 채운다. feature map 순서대로 쓰고, 선행 계약이 있으면 그것부터 쓴다. 병렬로 맡길 때 작업자는 자기 스펙만 쓰고, feature map·`index.md`·`log.md`는 메인 세션이 고친다.
 2. **근거를 조사한다.** 진입점에서 시작해, 동작을 설명하는 데 필요하면 호출자·피호출자·기본값·등록 코드까지 좁게 따라간다. 읽기 기본값은 2장 3번이다. 테스트는 파일명·사례명 검색까지만 하고, 코드만으로 경계·오류·포맷을 정하기 어려울 때 해당 사례만 연다. 문서와 구현이 다르면 구현을 사실로 쓰고 차이를 2.1에 남긴다.

@@ -7,8 +7,8 @@ sources:
   - .claude/skills/job-scraper/SKILL.md
   - tools/install_portal_clis.py
 depends:
-  - ./contract-job-state.md
-  - ./job-scraping.md
+  - ./03-contract-job-state.md
+  - ./04-job-scraping.md
 status: ready
 ---
 
@@ -29,7 +29,7 @@ status: ready
 ### 1.2 범위·통합 지점 [필수]
 - 제공: 조사 절차, 스캐폴딩 구조, 포털 계약(모든 생성 스킬이 지킬 조건), 검증 절차, 등록.
 - 제외: CLI의 실제 파싱 코드(포털마다 다름), 포털별 약관 판단(사용자 결정). 로그인이 필요한 포털은 만들지 않는다.
-- 외부 의존·선행 계약: C2는 간접 의존(CLI가 만든 결과가 `seen_jobs.json`으로 흐른다), `job-scraping.md`의 CLI 계약을 같은 형태로 공급한다. `bun`, 포털 사이트.
+- 외부 의존·선행 계약: C2는 간접 의존(CLI가 만든 결과가 `seen_jobs.json`으로 흐른다), `04-job-scraping.md`의 CLI 계약을 같은 형태로 공급한다. `bun`, 포털 사이트.
 - 소유 상태·부작용: `.agents/skills/<name>/` 디렉터리 전체. 등록 시 `.claude/settings.json` `permissions.allow`와 `tools/security_guards.py`의 `ALLOWED_PERMISSIONS`를 같은 commit에서 수정. 선택적으로 `search-queries.md`에 `[YOUR_JOB_BOARD]` 형식 자리표시자 추가.
 
 ### 1.3 인터페이스와 데이터 의미 [필수]
@@ -81,19 +81,19 @@ status: ready
 ### 2.1 요구사항별 근거 feature map [필수]
 | R-ID / T-ID | 근거 (repo@98dbac6) | 확인 방법·한계 |
 |---|---|---|
-| R-01 | `.claude/commands/add-portal.md:160` | 지시문 직독 |
-| R-02, R-03, R-04 | `add-portal.md:41-46` | 지시문 직독 |
-| R-05, R-06 | `add-portal.md:85-87` | 지시문 직독 |
-| R-07 | `add-portal.md:100-121`, `:96` | 지시문 직독 |
-| R-08 | `add-portal.md:125-137` | 지시문 직독 |
-| R-09 | `add-portal.md:153` | 지시문 직독 |
-| R-10 | `add-portal.md:9` | 지시문 직독 |
-| 1.3 계약 표 | `add-portal.md:76-88`, `:93` | 지시문 직독 |
+| R-01 | `.claude/commands/05-add-portal.md:160` | 지시문 직독 |
+| R-02, R-03, R-04 | `05-add-portal.md:41-46` | 지시문 직독 |
+| R-05, R-06 | `05-add-portal.md:85-87` | 지시문 직독 |
+| R-07 | `05-add-portal.md:100-121`, `:96` | 지시문 직독 |
+| R-08 | `05-add-portal.md:125-137` | 지시문 직독 |
+| R-09 | `05-add-portal.md:153` | 지시문 직독 |
+| R-10 | `05-add-portal.md:9` | 지시문 직독 |
+| 1.3 계약 표 | `05-add-portal.md:76-88`, `:93` | 지시문 직독 |
 | T-01~T-04 | 각 R-ID 근거 | 구현에서 도출 |
 
 ### 2.4 검토 기록 [필수, ready 스펙]
 - 방식: 메인 점검 (작성자가 근거 줄을 다시 열거나 함수를 실행해 주장과 대조. 독립 검토자 서브에이전트는 돌리지 않았다)
-- 대조한 R-ID: R-08(add-portal.md:129 열람). 불일치 없음(문서 줄 번호 1건과 키 사례 1건은 대조 중 고쳤다)
+- 대조한 R-ID: R-08(05-add-portal.md:129 열람). 불일치 없음(문서 줄 번호 1건과 키 사례 1건은 대조 중 고쳤다)
 - 대조하지 않은 R-ID: R-01~R-07, R-09, R-10(지시문 직독)
 - 재구현: 미수행
 

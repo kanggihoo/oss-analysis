@@ -7,9 +7,9 @@ sources:
   - .claude/agents/posting-scorer.md
   - tools/rank_state.py
 depends:
-  - ./contract-candidate-profile.md
-  - ./contract-job-state.md
-  - ./fit-evaluation.md
+  - ./01-contract-candidate-profile.md
+  - ./03-contract-job-state.md
+  - ./06-fit-evaluation.md
 status: ready
 ---
 
@@ -29,7 +29,7 @@ status: ready
 
 ### 1.2 범위·통합 지점 [필수]
 - 제공: 후보 선택, 점수 합산과 상태 기록, 만료 정리, 순위 보고.
-- 제외: 점수 채점 기준(`fit-evaluation.md`), 키·스키마(`contract-job-state.md`), 포털 호출(`job-scraping.md`), 회사 조사·급여 조회(triage 깊이에서 의도적으로 제외).
+- 제외: 점수 채점 기준(`06-fit-evaluation.md`), 키·스키마(`03-contract-job-state.md`), 포털 호출(`04-job-scraping.md`), 회사 조사·급여 조회(triage 깊이에서 의도적으로 제외).
 - 외부 의존·선행 계약: C1(rubric 원천), C2(`seen_jobs.json`, 트래커 쌍), `posting-scorer` 에이전트(Read, Glob, WebFetch, WebSearch, Bash만. Edit·Write 없음).
 - 소유 상태·부작용: `seen_jobs.json`의 `status`, `rank_*`, 게이트 필드, `deadline`, `strengths`, `gaps`, `guard`, 재시도 필드. 트래커는 읽기만 한다.
 
@@ -74,7 +74,7 @@ status: ready
 | C-02 | `tools/rank_state.py:240-289` `cmd_sweep` | 마감 비교, `closing_soon`, `unparseable` | R-12 |
 | C-03 | `tools/rank_state.py:316-519` `cmd_apply` | 상태 전이, 마감 만료, 재시도·포기, 게이트 값 검증, 필드 쓰기, 정렬·veto 분리 | R-06~R-11 |
 | C-04 | `tools/rank_state.py:59-80` 상수, `:132-140` `parse_iso` | 기본 한도, 긴급 일수 7, 재시도 상수, 엄격한 날짜 파싱 | R-10, R-12 |
-| C-05 | `tools/rank_state.py:292-313` | 점수·구간(`fit-evaluation.md` C-02·C-03과 같다) | R-06 |
+| C-05 | `tools/rank_state.py:292-313` | 점수·구간(`06-fit-evaluation.md` C-02·C-03과 같다) | R-06 |
 
 ### 1.6 수락 사례 [필수]
 출처: 구현에서 도출. 도구 호출은 실행하지 않았다.

@@ -8,9 +8,9 @@ sources:
   - tools/rank_state.py
   - .claude/commands/apply.md
 depends:
-  - ./contract-candidate-profile.md
-  - ./contract-job-state.md
-  - ./contract-application-archive.md
+  - ./01-contract-candidate-profile.md
+  - ./03-contract-job-state.md
+  - ./09-contract-application-archive.md
 status: ready
 ---
 
@@ -34,7 +34,7 @@ status: ready
 
 ### 1.2 범위·통합 지점 [필수]
 - 제공: 격차 집계·가중치, 학습 계획, 보고서·diff, 숨은 역량 발굴.
-- 제외: 공고 수집·점수화(`batch-ranking.md`), 학습 자료 자체. `posting_guard` 내부(행 5).
+- 제외: 공고 수집·점수화(`07-batch-ranking.md`), 학습 자료 자체. `posting_guard` 내부(행 5).
 - 외부 의존·선행 계약: C1(`01` 읽기·추가), C2(`seen_jobs.json` 필드 `gaps`, `rank_score`, 게이트), C3(tracker 열 `fit_rating`). WebSearch, WebFetch, `python3 tools/posting_guard.py`.
 - 소유 상태·부작용: `upskill/report-*.md`, `01`·`02`(추가만).
 

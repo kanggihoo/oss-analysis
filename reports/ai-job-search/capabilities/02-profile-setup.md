@@ -8,7 +8,7 @@ sources:
   - .claude/skills/job-application-assistant/01-candidate-profile.md
   - .claude/skills/job-application-assistant/04-job-evaluation.md
 depends:
-  - ./contract-candidate-profile.md
+  - ./01-contract-candidate-profile.md
 status: ready
 ---
 
@@ -29,7 +29,7 @@ status: ready
 ### 1.2 범위·통합 지점 [필수]
 - 제공: 프로필 생성·갱신, 교차 점검, 결과 기반 평가 기준 보정(`04`의 "Calibration from Past Applications" 절), 검색 질의 설정.
 - 제외: LaTeX 템플릿 자체의 조판(`05`·`06`의 연락처 블록 치환만 포함), 포털 CLI 복사(사용자가 직접 한다. `/setup`은 복사 프롬프트를 출력만 한다).
-- 외부 의존·선행 계약: C1(`contract-candidate-profile.md`). 입력은 `documents/` 하위 폴더(`cv`, `linkedin`, `diplomas`, `references`, `projects`, `applications`)와 C3 아카이브.
+- 외부 의존·선행 계약: C1(`01-contract-candidate-profile.md`). 입력은 `documents/` 하위 폴더(`cv`, `linkedin`, `diplomas`, `references`, `projects`, `applications`)와 C3 아카이브.
 - 소유 상태·부작용: C1 세 원본, `02`, `04`(Permit limits 줄, Calibration 절), `05`, `06`, `07`(STAR stub), `.claude/skills/job-scraper/search-queries.md`를 쓴다.
 
 ### 1.3 인터페이스와 데이터 의미 [필수]

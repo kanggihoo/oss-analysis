@@ -1502,3 +1502,10 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 - 검토는 메인 점검만: 인용한 줄 약 25곳을 다시 열고 `make_key`·`overall_score`·`band`를 직접 실행해 사례를 확인. 이 과정에서 04 줄 번호 설명과 `C++` 키 사례를 고침. 독립 검토·재구현·`/apply` 등 명령 실행은 하지 않음.
 - `overview.md` feature map 상태·링크, `index.md` 갱신. 행 5·10·12·13·14는 미작성.
 
+
+## [2026-12-02] update | ai-job-search capabilities 파일 읽기 순서 번호 부여
+- `reports/ai-job-search/capabilities/` 12개 스펙 파일에 읽기·의존 순서(`01-`~`12-`) 접두사를 붙이고, 스펙 내부 `depends`·본문 참조, `overview.md`, `next.md`, `index.md` 링크를 일괄 갱신.
+- `python scripts/check.py ai-job-search` 통과 (`ERROR 0 / NOTE 2`).
+
+## [2026-12-02] update | 기능 스펙 파일명 NN-<기능-slug>.md 규칙 반영
+- `OSS_ANALYSIS_WORKFLOW.md`(1장·4장), `SCHEMA.md`, `templates/capability-request-template.md`, `templates/overview-template.md`, `templates/next-template.md`에 읽기·의존 순서 두 자리 번호(`NN-`) 접두사 규칙을 반영.

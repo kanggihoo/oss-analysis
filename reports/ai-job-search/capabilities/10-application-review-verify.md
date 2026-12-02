@@ -9,9 +9,9 @@ sources:
   - .claude/skills/job-application-assistant/04-job-evaluation.md
   - CLAUDE.md
 depends:
-  - ./contract-candidate-profile.md
-  - ./contract-application-archive.md
-  - ./application-drafting.md
+  - ./01-contract-candidate-profile.md
+  - ./09-contract-application-archive.md
+  - ./08-application-drafting.md
 status: ready
 ---
 
@@ -32,7 +32,7 @@ status: ready
 ### 1.2 범위·통합 지점 [필수]
 - 제공: 검토 에이전트 계약, 수정 반영 규칙, 최종 체크리스트(내용 항목), tracker 기록 규칙, 공고 보관, echo trap 보고.
 - 제외: 컴파일·페이지 수·레이아웃·ATS 텍스트 추출(`verify_pdf.py`, `verify_layout.py`, 5단계). 체크리스트의 조판·PDF 항목은 이 스펙에서 다루지 않는다.
-- 외부 의존·선행 계약: C1, C3, `application-drafting.md`, 회사 조사 캐시 스키마(`fit-evaluation.md` 1.3). WebSearch·WebFetch·`fetch_page.py`.
+- 외부 의존·선행 계약: C1, C3, `08-application-drafting.md`, 회사 조사 캐시 스키마(`06-fit-evaluation.md` 1.3). WebSearch·WebFetch·`fetch_page.py`.
 - 소유 상태·부작용: 두 초안 파일(Edit), `company_research/<이름>.json`(메인만 쓴다), `job_search_tracker.csv`, `documents/applications/<company>_<role>/job_posting.md`.
 
 ### 1.3 인터페이스와 데이터 의미 [필수]

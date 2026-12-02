@@ -8,8 +8,8 @@ sources:
   - .claude/skills/job-application-assistant/04-job-evaluation.md
   - documents/README.md
 depends:
-  - ./contract-candidate-profile.md
-  - ./contract-application-archive.md
+  - ./01-contract-candidate-profile.md
+  - ./09-contract-application-archive.md
 status: ready
 ---
 
@@ -31,7 +31,7 @@ status: ready
 ### 1.2 범위·통합 지점 [필수]
 - 제공: 지원서 한 건 기준 단계별 준비 문서, 모의 면접.
 - 제외: 특정 지원서 없이 하는 일반 연습(실제 추적 지원서 기준으로 준비하자고 안내), 결과 기록(`/outcome`, 행 10).
-- 외부 의존·선행 계약: C1, C3, 회사 조사 캐시(`fit-evaluation.md` 1.3), WebFetch/WebSearch, `posting_guard`, `fetch_page.py`.
+- 외부 의존·선행 계약: C1, C3, 회사 조사 캐시(`06-fit-evaluation.md` 1.3), WebFetch/WebSearch, `posting_guard`, `fetch_page.py`.
 - 소유 상태·부작용: `interview_prep_<stage>.md`(아카이브 폴더, 단계당 한 파일), `company_research/<이름>.json`, 그리고 사용자가 명시적으로 승인한 경우 `07`에 STAR 예시 추가, 새 사실은 `01`에 추가(R-10).
 
 ### 1.3 인터페이스와 데이터 의미 [필수]
@@ -54,7 +54,7 @@ status: ready
 | R-05 | 예상 질문 출처 | 우선순위: 이전 단계 피드백 → 평가의 격차(요건 중 프로필이 약한 것) → 공고의 명시 요건 → 단계 유형(전화 선별은 동기·일정, 기술 면접은 공고 스택, 최종은 가치관·연봉·"우려 사항") | 코드 확인 |
 | R-06 | 격차 질문 | 인정 → 인접 경험 연결 → 학습 경로의 순서로 답을 준비하고, 없는 경험을 만든 답은 절대 준비하지 않는다 | 코드 확인 |
 | R-07 | STAR 매핑 | `07`의 기존 STAR의 "Use for" 태그로 질문에 매핑한다. 기존 예시가 덮지 못하는 예상 질문은 `01` 사실만으로 S/T/A/R을 재배열한 초안을 쓴다(과장 금지). `07`에는 사용자가 명시적으로 승인한 경우에만 추가한다. `/setup`이 남긴 STAR stub이 관련 있으면 사용자가 채우도록 드러낸다 | 코드 확인 |
-| R-08 | 회사 조사 | 캐시가 있고 TTL 안이면 출발점으로 쓴다(`fit-evaluation.md` R-11). 준비 문서에 들어갈 모든 회사 주장은 WebFetch/WebSearch로 독립 확인하고 403이면 브라우저 헤더로 재시도한다. 면접관 정보는 공개된 직업적 정보만 쓰고 추측하지 않는다 | 코드 확인 |
+| R-08 | 회사 조사 | 캐시가 있고 TTL 안이면 출발점으로 쓴다(`06-fit-evaluation.md` R-11). 준비 문서에 들어갈 모든 회사 주장은 WebFetch/WebSearch로 독립 확인하고 403이면 브라우저 헤더로 재시도한다. 면접관 정보는 공개된 직업적 정보만 쓰고 추측하지 않는다 | 코드 확인 |
 | R-09 | 쓰기 범위 | 준비 문서는 아카이브 폴더에만 쓴다(폴더가 없으면 만든다). 단계마다 한 파일이라 이전 문서는 이력으로 남는다. 프레임워크 파일은 수정하지 않는다(승인된 STAR 추가만 예외) | 코드 확인 |
 | R-10 | 새 사실(지표, 범위 정정, STAR stub 채움) | 준비 문서와 별개로 `01-candidate-profile.md`에 쓴다. 준비 파일에만 있는 사실은 다음 초안 세션에서 근거 없음으로 지워진다 | 코드 확인 |
 | R-11 | 모의 면접 피드백 | `02`의 후보자 고유 어조에 맞춰 코칭한다(일반적 이상형이 아니라). 어떤 STAR 예시가 더 나았을지 말한다 | 코드 확인 |

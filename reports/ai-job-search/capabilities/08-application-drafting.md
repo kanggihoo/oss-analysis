@@ -8,8 +8,8 @@ sources:
   - .claude/skills/job-application-assistant/10-echo-traps.md
   - .claude/skills/job-application-assistant/08-application-forms.md
 depends:
-  - ./contract-candidate-profile.md
-  - ./fit-evaluation.md
+  - ./01-contract-candidate-profile.md
+  - ./06-fit-evaluation.md
 status: ready
 ---
 
@@ -22,15 +22,15 @@ status: ready
 ### 1.1 한눈에 보는 흐름 [필수]
 1. 입력이 URL이면 `posting-fetcher`가 가져오고, 붙여넣은 텍스트이면 `posting_guard`를 직접 돌려 정제한다. 본문이 없으면 평가하지 않고 사용자에게 본문을 요청한다.
 2. 회사명·직무명·부서·위치·마감일·공고 언어를 뽑고 공고 원문 전체를 보관해 둔다.
-3. 평가(`fit-evaluation.md`)를 보여 주고 "초안을 쓸까요?"를 묻는다. 아니오면 멈춘다.
+3. 평가(`06-fit-evaluation.md`)를 보여 주고 "초안을 쓸까요?"를 묻는다. 아니오면 멈춘다.
 4. 초안에 필요한 규칙 파일(`03`, `05`, `06`, `10`)을 읽고, 요건 목록(1단계 평가에서 뽑은 것)을 기준으로 CV와 커버레터를 쓴다.
 5. 쓰기 전에 모든 날짜·역할·수치를 3원본 합집합과 대조한다(근거 감사).
-6. 두 초안을 파일로 쓰고, 검토 단계(`application-review-verify.md`)에 넘긴다. 사용자가 포털 입력란 작성을 원하면 그때만 `08`에 따라 추가로 쓴다.
+6. 두 초안을 파일로 쓰고, 검토 단계(`10-application-review-verify.md`)에 넘긴다. 사용자가 포털 입력란 작성을 원하면 그때만 `08`에 따라 추가로 쓴다.
 
 ### 1.2 범위·통합 지점 [필수]
 - 제공: 요건 대응 규칙, 근거 감사, 언어 선택 규칙, 문체 규칙, echo trap 회피, 포털 입력란 규칙.
-- 제외: 공고 수집·무결성 검사(행 5), 검토·수정 반영(`application-review-verify.md`), LaTeX 템플릿·컴파일·PDF 검사(조판은 이 스펙의 범위 밖. 파일 확장자와 컴파일 명령은 `ACTIVE-TEMPLATE` 블록이 정하며 원본이 그렇게 연결한다는 사실만 R-12에 적는다).
-- 외부 의존·선행 계약: C1(근거 원본), 평가(`fit-evaluation.md`).
+- 제외: 공고 수집·무결성 검사(행 5), 검토·수정 반영(`10-application-review-verify.md`), LaTeX 템플릿·컴파일·PDF 검사(조판은 이 스펙의 범위 밖. 파일 확장자와 컴파일 명령은 `ACTIVE-TEMPLATE` 블록이 정하며 원본이 그렇게 연결한다는 사실만 R-12에 적는다).
+- 외부 의존·선행 계약: C1(근거 원본), 평가(`06-fit-evaluation.md`).
 - 소유 상태·부작용: `cv/main_<company>_<role><ext>`, `cover_letters/cover_<company>_<role><ext>`, 선택 `.txt` 입력란 파일. 새 사실은 `01`에 되쓴다(C1 R-03).
 
 ### 1.3 인터페이스와 데이터 의미 [필수]

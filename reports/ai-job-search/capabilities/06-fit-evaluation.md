@@ -8,7 +8,7 @@ sources:
   - .claude/commands/apply.md
   - .claude/commands/rank.md
 depends:
-  - ./contract-candidate-profile.md
+  - ./01-contract-candidate-profile.md
 status: ready
 ---
 
@@ -27,7 +27,7 @@ status: ready
 
 ### 1.2 범위·통합 지점 [필수]
 - 제공: 평가 기준(`04`), 게이트 판정 규칙, 가중합·구간 계산(`rank_state.py`).
-- 제외: 일괄 실행·상태 저장(`batch-ranking.md`), 급여 벤치마크(`salary_lookup.py`, 부속), 회사 조사 캐시 사용법(`/apply`·`/interview`가 소비. 스키마는 1.3에만 적는다).
+- 제외: 일괄 실행·상태 저장(`07-batch-ranking.md`), 급여 벤치마크(`salary_lookup.py`, 부속), 회사 조사 캐시 사용법(`/apply`·`/interview`가 소비. 스키마는 1.3에만 적는다).
 - 외부 의존·선행 계약: C1(프로필·Work authorization·Languages).
 - 소유 상태·부작용: 평가 자체는 상태를 쓰지 않는다. `04`의 Work authorization 되묻기 후 `CLAUDE.md`·`01`에 답을 쓰는 것만 부작용이다.
 

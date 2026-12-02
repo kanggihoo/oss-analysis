@@ -21,13 +21,13 @@ status: ready
 ## 1부. 동작 설명
 
 ### 1.1 한눈에 보는 흐름 [필수]
-1. `/setup`이 세 원본을 채운다(자세한 절차는 `profile-setup.md`).
+1. `/setup`이 세 원본을 채운다(자세한 절차는 `02-profile-setup.md`).
 2. 평가·초안·검토·면접 준비는 주장마다 세 원본의 합집합에서 근거를 찾는다. 하나라도 지지하면 근거가 있는 것이다.
 3. 세 원본끼리 어긋나면 초안 오류가 아니라 "프로필 일관성 경고"로 사용자에게 알린다.
 4. 대화 중 사용자가 확인·정정한 새 사실은 같은 턴에 `01-candidate-profile.md`에 되쓴다. 안 쓰면 다음 세션이 근거 없는 주장으로 보고 지운다.
 
 ### 1.2 범위·통합 지점 [필수]
-- 제공: "무엇이 사실인가"를 판정하는 단일 기준. 소비 기능은 평가(`fit-evaluation.md`), 일괄 점수화(`batch-ranking.md`), 초안·검토(`application-drafting.md`, `application-review-verify.md`), 면접 준비(`interview-prep.md`), 역량 분석(`upskill-and-expand.md`)이다.
+- 제공: "무엇이 사실인가"를 판정하는 단일 기준. 소비 기능은 평가(`06-fit-evaluation.md`), 일괄 점수화(`07-batch-ranking.md`), 초안·검토(`08-application-drafting.md`, `10-application-review-verify.md`), 면접 준비(`11-interview-prep.md`), 역량 분석(`12-upskill-and-expand.md`)이다.
 - 제외: 행동 성향 파일(`02-behavioral-profile.md`)은 사실 원본이 아니라 문체·태도 보정용이라 이 계약에 넣지 않는다(근거 감사의 세 원본에 없다).
 - 외부 의존: 없음. 전부 작업공간 안의 Markdown·LaTeX 파일이다.
 - 소유 상태·부작용: 세 파일을 쓰는 주체는 `/setup`, `/expand`(`01`에 추가만), `/apply`·`/interview`의 되쓰기 규칙이다.
@@ -50,7 +50,7 @@ status: ready
 | R-03 | 사용자가 `01`에 없는 사실(수치·프로젝트 세부·기술·범위 정정)을 확인하거나 알려줄 때 | 같은 턴에 `01-candidate-profile.md`를 갱신한다. 그 사실이 `CLAUDE.md`나 마스터 CV의 기존 진술을 정정하는 것이면 그쪽도 고친다 | 코드 확인 |
 | R-04 | 기존 맞춤 CV·커버레터를 참고할 때 | 구조·문구 참고에만 쓰고 주장의 근거로 쓰지 않는다 | 코드 확인 |
 | R-05 | Work authorization 값을 기록할 때 | 나라마다 한 항목. "citizen, no sponsorship needed"라도 나라 이름 없는 항목은 "미상"으로 읽혀 다시 묻는다. `CLAUDE.md`·`01` 두 곳에 같은 값을 쓴다 | 코드 확인 |
-| R-06 | 면접 준비 중 새 사실이 나올 때 | 준비 문서뿐 아니라 `01`에도 쓴다(`interview-prep.md` R-10과 같은 규칙) | 코드 확인 |
+| R-06 | 면접 준비 중 새 사실이 나올 때 | 준비 문서뿐 아니라 `01`에도 쓴다(`11-interview-prep.md` R-10과 같은 규칙) | 코드 확인 |
 | R-07 | 마스터 파일이 템플릿 상태일 때 | 자리표시자 `[YOUR_...]`가 그대로 남아 있고, 평가·초안 규칙은 이를 사실로 쓰지 않는다. 자리표시자를 채우는 것은 `/setup`뿐이다 | 추론 |
 
 - 불변식: 근거 판정은 세 원본의 합집합에 대해 "하나라도"이다. 근거가 합집합에 없으면, 대화에서 말한 사실이어도 다음 세션에서는 지워진다(R-03이 이를 막는 유일한 수단).
