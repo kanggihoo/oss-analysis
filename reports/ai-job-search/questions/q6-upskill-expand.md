@@ -1,7 +1,7 @@
 ---
-sha: "e16acee3abdaae57f8026789338a3c6eebf4608b"
+sha: "98dbac6ef71d7c7353cd854695d2b393c4179a3e"
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-02
 sources:
   - .claude/skills/upskill/SKILL.md
   - .claude/commands/expand.md
@@ -29,8 +29,8 @@ sources:
 
 | 모드 | 입력 | 특징 |
 |---|---|---|
-| 집계(`/upskill`) | 지원 이력 표(`fit_rating`)와 점수 매겨진 공고(`rank_score >= 45`)의 **저장된 `gaps`** | 여러 공고를 합쳐 "자주 나오는 부족한 기술"을 찾는다 |
-| 대상 지정(`/upskill <URL>`) | 공고 한 건 | 표와 상태 파일은 **읽지 않는다**. 필수 부족은 Critical/High, 우대는 Medium |
+| 집계(`/upskill`) | 지원 이력 표(`fit_rating`)와 점수 매겨진 공고(`rank_score >= 45`, 위치·언어 veto 제외)의 **저장된 `gaps`** | 여러 공고를 합쳐 "자주 나오는 부족한 기술"을 찾는다 (`98dbac6`: URL fetch 시 `posting_guard.py` 게이트 적용) |
+| 대상 지정(`/upskill <URL>`) | 공고 한 건 (`posting_guard.py` 정제 후 추출) | 표와 상태 파일은 **읽지 않는다**. 필수 부족은 Critical/High, 우대는 Medium |
 
 ### 2-3. 집계 모드 실제 사례 (값은 형식을 보이려는 가짜 예시)
 

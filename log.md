@@ -1489,3 +1489,16 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 
 ## [2026-12-01] update | last30days-skill onboarding-doctor
 - R-48(extra host의 X login 보조 `box_chrome_login.py`)과 C-20 추가. 실행·원본 재대조 안 함.
+
+## [2026-12-02] update | ai-job-search 기준 SHA 갱신 및 feature map 재작성
+- `repos/ai-job-search`를 새로 clone해 `e16acee` → `98dbac6` 변경분(포털 CLI 외부 `community-portals` 분리, `10-echo-traps.md` 추가, `/html-report` 스크립트화, `work authorization`·`employment_type` 추가, 가드 강화)을 확인.
+- `overview.md`(14행 feature map + 공유 계약 C1~C3 + 변경 표), `q1`~`q6` 질문 문서, `next.md`, `repo-metadata.txt`, `index.md`, `CATALOG.md`를 갱신.
+
+## [2026-12-02] update | ai-job-search 스펙 권장 범위 정리
+- 한국 구직 워크플로 참고 목적에 맞춰 `overview.md` 1절(분석 목적·스펙 권장 범위)·2절(행 2·3·7·8 경계), `next.md`, `index.md`를 승인 대기 상태로 갱신.
+
+## [2026-12-02] capability | ai-job-search 스펙 12개 (C1~C3, 행 1·2·3·4·6·7·8·9·11)
+- 범위 승인(행 9 추가). `capabilities/`에 공유 계약 3개와 기능 스펙 9개를 작성하고 모두 `ready`. 행 7·8은 LaTeX/PDF 조판 제외, 행 2는 포털 CLI 계약·중복 제거 중심.
+- 검토는 메인 점검만: 인용한 줄 약 25곳을 다시 열고 `make_key`·`overall_score`·`band`를 직접 실행해 사례를 확인. 이 과정에서 04 줄 번호 설명과 `C++` 키 사례를 고침. 독립 검토·재구현·`/apply` 등 명령 실행은 하지 않음.
+- `overview.md` feature map 상태·링크, `index.md` 갱신. 행 5·10·12·13·14는 미작성.
+

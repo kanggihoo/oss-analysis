@@ -1,7 +1,7 @@
 ---
-sha: "e16acee3abdaae57f8026789338a3c6eebf4608b"
+sha: "98dbac6ef71d7c7353cd854695d2b393c4179a3e"
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-02
 sources:
   - .claude/commands/interview.md
   - .claude/skills/job-application-assistant/07-interview-prep.md
@@ -24,7 +24,7 @@ sources:
 ### 2-1. 전제: 한 건의 실제 지원서만 대상 (`interview.md` Step 0~1)
 
 - 일반 연습("아무 면접 연습")은 **범위 밖**이다. 추적 중인 지원서(`job_search_tracker.csv`의 행) 하나를 골라 그것에 맞춘다.
-- 불러오는 자료: 지원한 **공고 원문**(`job_posting.md`), **제출한 CV·커버레터**(면접관이 읽은 것), `outcome.md`(지금까지 단계와 받은 피드백). 앞 단계에서 받은 피드백이 다음 단계 준비의 **가장 가치 있는 입력**이다.
+- 불러오는 자료: 지원한 **공고 원문**(`job_posting.md`, 읽을 때 `posting_guard.py` 적용 및 빈 본문 시 fallback), **제출한 CV·커버레터**(`cv_draft.*`·`cover_letter.*` — 등록된 템플릿의 원본 확장자 유지), `outcome.md`(지금까지 단계와 받은 피드백). 앞 단계에서 받은 피드백이 다음 단계 준비의 **가장 가치 있는 입력**이다. (`98dbac6`에서 신뢰 경계 규칙 및 비-LaTeX 확장자 지원 반영)
 - 그다음 사용자에게 묻는다: 면접 단계(전화 스크리닝 / 기술 / 케이스 / 최종), 날짜, 방식, 면접관 이름·직함.
 
 ### 2-2. 회사 조사 (Step 2)

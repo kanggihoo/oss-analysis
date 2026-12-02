@@ -7,7 +7,7 @@
 |---|---|---|---|---|---|
 | agent-browser | — | 세션별 백그라운드 데몬과 접근성 트리(@eN ref)로 브라우저를 제어하는 Rust CLI·MCP 서버 | `browser-automation`, `cdp`, `accessibility-tree`, `daemon`, `mcp-server`, `rust-cli` | [overview](reports/agent-browser/overview.md) | — |
 | Agent-Reach | — | 에이전트가 SNS·영상·커뮤니티·웹 플랫폼을 검색·열람하고 JSON으로 받는 통합 Python CLI | `web-access`, `social-scraping`, `channel-routing`, `browser-session`, `transcription`, `json-cli` | [overview](reports/Agent-Reach/overview.md) | — |
-| ai-job-search | — | 채용 공고 검색부터 적합도 평가, CV·커버레터 작성, 서브에이전트 검토, 면접 준비까지 돕는 구직 워크스페이스 | `job-search`, `resume-tailoring`, `cover-letter`, `subagent-review`, `claude-workflow` | [overview](reports/ai-job-search/overview.md) | — |
+| ai-job-search | — | 채용 공고 검색부터 적합도 평가, CV·커버레터 작성, 에코 트랩·서브에이전트 검토, 면접 준비까지 돕는 구직 워크스페이스 | `job-search`, `resume-tailoring`, `cover-letter`, `subagent-review`, `claude-workflow` | [overview](reports/ai-job-search/overview.md) | — |
 | auto-ontology | — | DB 메타데이터에서 용어·SQL 속성 온톨로지를 생성·검증하고 이를 근거로 text-to-SQL을 수행하는 도구 | `ontology`, `text-to-sql`, `database-metadata`, `semantic-layer`, `human-certification` | [overview](reports/auto-ontology/overview.md) | — |
 | book-to-skill | — | PDF·EPUB·DOCX 문서를 결정적 텍스트 추출기와 에이전트 생성기를 거쳐 에이전트 스킬 폴더로 변환하는 도구 | `pdf-extraction`, `document-to-skill`, `skill-authoring`, `structure-detection`, `text-cleanup` | [overview](reports/book-to-skill/overview.md) | 8개 |
 | cc-switch | — | Claude Code·Codex·Gemini CLI의 provider 전환과 MCP·Skills·Prompts 설정을 관리하는 Tauri 2 데스크톱 앱 | `provider-switching`, `mcp-config`, `cli-settings`, `tauri`, `desktop-app` | [overview](reports/cc-switch/overview.md) | — |

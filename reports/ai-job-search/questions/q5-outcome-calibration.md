@@ -1,7 +1,7 @@
 ---
-sha: "e16acee3abdaae57f8026789338a3c6eebf4608b"
+sha: "98dbac6ef71d7c7353cd854695d2b393c4179a3e"
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-02
 sources:
   - .claude/commands/outcome.md
   - .claude/commands/setup.md

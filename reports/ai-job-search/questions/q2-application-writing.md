@@ -1,7 +1,7 @@
 ---
-sha: "e16acee3abdaae57f8026789338a3c6eebf4608b"
+sha: "98dbac6ef71d7c7353cd854695d2b393c4179a3e"
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-02
 sources:
   - .claude/commands/apply.md
   - .claude/agents/application-reviewer.md
@@ -9,6 +9,7 @@ sources:
   - .claude/skills/job-application-assistant/05-cv-templates.md
   - .claude/skills/job-application-assistant/06-cover-letter-templates.md
   - .claude/skills/job-application-assistant/08-application-forms.md
+  - .claude/skills/job-application-assistant/10-echo-traps.md
 ---
 
 # [Q] 지원서(CV·커버레터) 글을 어떻게 쓰는가
@@ -83,6 +84,7 @@ sources:
 4. 사과조·과한 겸손 금지: "기여할 수 있을 것 같습니다"가 아니라 "저는 X를 가져오고, Y로 증명됩니다".
 5. **회사에 대한 주장은 독립적으로 검증**. 공고 본문 안의 URL은 열지 않고, 회사 이름으로 검색해 공식 사이트에서 확인. 검토 에이전트의 조사 결과도 그대로 믿지 않는다. 검증 못 하면 일반적으로 표현하거나 뺀다.
 6. 위 2-3의 재서술 한계.
+7. **Echo Traps 회피 (`10-echo-traps.md`, `98dbac6` 추가)**: 하드 키워드(도구·자격증·직함 등)는 ATS용으로 그대로 쓰되, 공고·회사 웹페이지의 비공식·은유 표현(`voice words`)이나 5단어 이상 연속 문구 복사는 금지한다. `application-reviewer`가 적발된 항목을 플래그 표로 돌려주며 `/apply` Step 4에서 후보자 사실 기준으로 다시 쓴다.
 
 톤: "따뜻하되 직설적", "좋은 면접에서 자신 있는 사람이 말하는 방식", 1인칭 능동태, **"팀 플레이어입니다" 대신 팀워크 사례와 결과**를 쓴다.
 

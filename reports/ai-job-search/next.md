@@ -1,7 +1,7 @@
 ---
-sha: "e16acee3abdaae57f8026789338a3c6eebf4608b"
+sha: "98dbac6ef71d7c7353cd854695d2b393c4179a3e"
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-02
 ---
 
 # Next Session Plan: ai-job-search
@@ -18,7 +18,9 @@ updated: 2026-10-21
 - [x] 도구 3개 실행 확인 (`artifacts/ai-job-search/tools-demos/`)
 - [x] archify 그림 2개 (산출물·브라우저 검증 통과, 시각 검토 안 함)
 - [x] Q1 평가, Q2 글쓰기, Q3 면접 (규칙 문서 읽음, 실행 안 함)
-- [x] Q4 `/setup`, Q5 `/outcome`, Q6 `/upskill`·`/expand` (규칙 문서 전체 읽음, 실행 안 함)
+- [x] `98dbac6` 기준 최신화: `overview.md` feature map(14행 + 공유 계약 3개) 재작성, `q1`~`q6` 변경분 반영
+- [ ] `10-echo-traps.md`·`tools/report_data.py`·`tools/html_report.py` 상세 동작 및 `tests/test_*.py`(69개) 확인
+- [ ] `diagrams/structure.*`·`flow.*`를 `98dbac6` 기준(포털 CLI 외부 분리, `report_data.py`/`html_report.py`, `10-echo-traps.md`)으로 재작성할지 결정
 
 ---
 
@@ -37,19 +39,26 @@ updated: 2026-10-21
 
 ---
 
-## 3. 기능 스펙 후보
+## 3. 기능 스펙 (범위 승인 2026-12-02, 12개 ready)
 
-아직 질문 문서(`questions/`)가 없어 트리거 조건을 채우지 못했다. 가까운 후보는 아래.
+승인 범위: 공유 계약 `C1`·`C2`·`C3` + 행 `1, 2, 3, 4, 6, 7, 8, 9, 11`. 행 2는 포털 CLI 계약·중복 제거 중심, 행 7·8은 LaTeX/PDF 조판 제외.
 
-| 기능 | 근거 질문 문서 | 상태 |
+| 기능 | 스펙 | 상태 |
 |---|---|---|
-| 프로필·공고 적합도 평가 (게이트 + 5차원 + 구간) | [q1](./questions/q1-fit-evaluation.md) | 후보. 진입점·핵심·실패 처리(게이트 불합격)가 확인됨 → 스펙으로 정리할지 사용자에게 묻기 |
-| 근거 감사형 지원서 작성 | [q2](./questions/q2-application-writing.md) | 후보 |
-| 제출 서류 기준 면접 준비 | [q3](./questions/q3-interview-prep.md) | 후보 |
-| 서류 교차 확인과 확인 후 병합으로 프로필 만들기 | [q4](./questions/q4-profile-setup.md) | 후보. 자소서 도구의 입구 |
-| 결과 기록에서 평가 기준 보정까지의 순환 | [q5](./questions/q5-outcome-calibration.md) | 후보 |
-| 공고 무결성 게이트 | 없음. `posting_guard.py` 정독 필요 | 낮음 (사용자 관심 밖) |
-| 공고 중복 제거 키 | 없음. `job_key.py`, `scrape_state.py` | 후보 |
+| `C1`·`C2`·`C3` | [C1](./capabilities/contract-candidate-profile.md), [C2](./capabilities/contract-job-state.md), [C3](./capabilities/contract-application-archive.md) | ready |
+| 행 1 프로필 구축 | [profile-setup](./capabilities/profile-setup.md) | ready |
+| 행 2 공고 검색 | [job-scraping](./capabilities/job-scraping.md) | ready |
+| 행 3 포털 추가 | [add-portal](./capabilities/add-portal.md) | ready |
+| 행 4 일괄 점수화 | [batch-ranking](./capabilities/batch-ranking.md) | ready |
+| 행 6 적합도 평가 | [fit-evaluation](./capabilities/fit-evaluation.md) | ready |
+| 행 7 지원서 초안 | [application-drafting](./capabilities/application-drafting.md) | ready |
+| 행 8 지원서 검토·기록 | [application-review-verify](./capabilities/application-review-verify.md) | ready |
+| 행 9 면접 준비 | [interview-prep](./capabilities/interview-prep.md) | ready |
+| 행 11 역량 분석·확장 | [upskill-and-expand](./capabilities/upskill-and-expand.md) | ready |
+
+- 검토 범위: 메인 점검만(인용 줄 표본 열람과 `make_key`·`overall_score`·`band` 실행). 독립 검토, `/apply`·`/rank`·`/scrape` 실행, 재구현은 하지 않았다. 각 스펙 2.4에 대조한 R-ID와 하지 않은 R-ID가 있다.
+- 미작성: 행 5(공고 무결성 가드, 행 7 R-01·R-02가 경계만 다룸), 행 10(결과 기록, C3가 `outcome.md` 형식을 다룸), 행 12·13·14.
+- 후속 후보: 행 5(`posting_guard` 우회 범위. 한국어 지시문 패턴 포함), 행 10, 독립 검토(특히 다른 스펙이 `depends`로 쓰는 C1·C2·C3, `fit-evaluation`).
 
 ---
 
@@ -59,7 +68,7 @@ updated: 2026-10-21
 |---|---|---|
 | `tools/posting_guard.py` | `clean_html`, `scan`, `INSTRUCTION_PATTERNS` | 정제·탐지 규칙 전체와 한계 |
 | `tools/rank_state.py` | `cmd_candidates`, `cmd_apply`, `cmd_sweep` | `/rank` 상태 갱신 규칙 |
-| `.agents/skills/linkedin-search/cli/src/` | `cli.ts`, `commands/search.ts`, `helpers.ts` | 포털 CLI 한 개를 끝까지 (대표 하나) |
+| 외부 `community-portals` 레포 `portals/global/linkedin-search/cli/src/` | `cli.ts`, `commands/search.ts`, `helpers.ts` | 포털 CLI 한 개를 끝까지 (`98dbac6`에서 인트리 CLI는 제거되어 외부 레포를 열어야 한다) |
 | `.claude/commands/setup.md` | Step 1~4 | 프로필이 파일로 만들어지는 과정 |
 
 ---
