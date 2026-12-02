@@ -33,10 +33,14 @@ herdr-plugin/
 | collie | https://github.com/AltanS/collie | 웹 대시보드(답장·Ask 카드·STT·히스토리), 멀티플렉서 어댑터, 푸시 |
 | herdr-dagr | https://github.com/aemrebarut/herdr-dagr | 에이전트 군집을 DAG로 보여 주는 herdr pane |
 | herdr-board | https://github.com/nelsonPires5/herdr-board | 칸반 카드를 herdr pane의 AI 코딩 에이전트로 실행(계획·실행·리뷰·사람 승인 단계) |
+| repodash | https://github.com/ezjones/repodash | 여러 repo의 git·issue·agent 상태 dashboard (TUI, web, desktop mod) |
+| visor | https://github.com/oronbz/visor | PR·Jira·calendar 등 widget을 조립하는 terminal dashboard |
+| zoetrope | https://github.com/furkankly/zoetrope | agent session을 flow graph로 보는 viewer |
 
 기준 SHA는 `repos.lock.tsv`, 각 overview의 frontmatter `sha`와 같다.
 
 ## 비교 문서
 
+- [dashboard 화면 구성 방식](reports/dashboard-composition.md): repodash·visor·zoetrope가 herdr에 화면을 띄우는 방식(2026-12-01). 세 레포의 feature map은 각 `reports/<repo>/overview.md`.
 - [모바일 원격 제어 비교와 추천](reports/mobile-remote-comparison.md): herdr-mobile-relay, ovis, collie의 연결 방식·설치·모바일 UX 비교와 추천(2026-10-24).
 - [ovis 설치와 폰 접속 가이드(macOS·Windows)](reports/ovis/install-and-mobile-access.md): 플러그인 설치, 텔레메트리 끄기, Tailscale로 폰 접속(2026-10-25).

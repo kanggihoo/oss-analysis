@@ -1,13 +1,13 @@
 # Catalog
 
 > 자동 생성 파일(수동 편집 금지). 갱신: `python3 scripts/build_catalog.py`
-> 등록 레포: 64개
+> 등록 레포: 68개
 
 | 레포 | 주제 | 한 줄 요약 | 태그 | 입구 | 스펙 |
 |---|---|---|---|---|---|
 | agent-browser | — | 세션별 백그라운드 데몬과 접근성 트리(@eN ref)로 브라우저를 제어하는 Rust CLI·MCP 서버 | `browser-automation`, `cdp`, `accessibility-tree`, `daemon`, `mcp-server`, `rust-cli` | [overview](reports/agent-browser/overview.md) | — |
 | Agent-Reach | — | 에이전트가 SNS·영상·커뮤니티·웹 플랫폼을 검색·열람하고 JSON으로 받는 통합 Python CLI | `web-access`, `social-scraping`, `channel-routing`, `browser-session`, `transcription`, `json-cli` | [overview](reports/Agent-Reach/overview.md) | — |
-| ai-job-search | — | 채용 공고 검색부터 적합도 평가, CV·커버레터 작성, 에코 트랩·서브에이전트 검토, 면접 준비까지 돕는 구직 워크스페이스 | `job-search`, `resume-tailoring`, `cover-letter`, `subagent-review`, `claude-workflow` | [overview](reports/ai-job-search/overview.md) | — |
+| ai-job-search | — | 채용 공고 검색부터 적합도 평가, CV·커버레터 작성, 에코 트랩·서브에이전트 검토, 면접 준비까지 돕는 구직 워크스페이스 | `job-search`, `resume-tailoring`, `cover-letter`, `subagent-review`, `claude-workflow` | [overview](reports/ai-job-search/overview.md) | 12개 |
 | auto-ontology | — | DB 메타데이터에서 용어·SQL 속성 온톨로지를 생성·검증하고 이를 근거로 text-to-SQL을 수행하는 도구 | `ontology`, `text-to-sql`, `database-metadata`, `semantic-layer`, `human-certification` | [overview](reports/auto-ontology/overview.md) | — |
 | book-to-skill | — | PDF·EPUB·DOCX 문서를 결정적 텍스트 추출기와 에이전트 생성기를 거쳐 에이전트 스킬 폴더로 변환하는 도구 | `pdf-extraction`, `document-to-skill`, `skill-authoring`, `structure-detection`, `text-cleanup` | [overview](reports/book-to-skill/overview.md) | 8개 |
 | cc-switch | — | Claude Code·Codex·Gemini CLI의 provider 전환과 MCP·Skills·Prompts 설정을 관리하는 Tauri 2 데스크톱 앱 | `provider-switching`, `mcp-config`, `cli-settings`, `tauri`, `desktop-app` | [overview](reports/cc-switch/overview.md) | — |
@@ -52,6 +52,9 @@
 | herdr-nvim | `herdr-plugin/` | herdr 작업공간에서 에이전트가 수정한 파일 탐색과 코드 리뷰 댓글 전송을 연결하는 Rust+Neovim 사이드바 플러그인 | `herdr-plugin`, `neovim`, `file-picker`, `code-comments`, `rust-lua` | [overview](herdr-plugin/reports/herdr-nvim/overview.md) | — |
 | herdr-projects | `herdr-plugin/` | herdr 작업공간에서 Coordinator 대화와 태스크 보드·워커 에이전트를 묶어 관리하는 프로젝트 오케스트레이션 플러그인 | `herdr-plugin`, `project-orchestration`, `coordinator-agent`, `task-board` | [overview](herdr-plugin/reports/herdr-projects/overview.md) | — |
 | ovis | `herdr-plugin/` | herdr 작업공간용 에이전트 상태 관측·제어 플러그인 | `herdr-plugin`, `observability`, `terminal-multiplexer` | [overview](herdr-plugin/reports/ovis/overview.md) | — |
+| repodash | `herdr-plugin/` | 로컬 여러 git repo의 상태, GitHub issue, 코딩 에이전트 상태를 카드로 보여 주는 dashboard (TUI, web, Herdr desktop app mod, herdr plugin) | `herdr-plugin`, `repo-dashboard`, `git-status`, `terminal-ui`, `agent-monitoring`, `web-dashboard` | [overview](herdr-plugin/reports/repodash/overview.md) | — |
+| visor | `herdr-plugin/` | PR·Jira·일정 등 widget을 조립해 한 화면에 그리는 terminal dashboard이며 herdr plugin으로 overlay pane에 열고 닫는다 | `herdr-plugin`, `terminal-dashboard`, `widget-layout`, `bubble-tea`, `json-rpc-plugin` | [overview](herdr-plugin/reports/visor/overview.md) | — |
+| zoetrope | `herdr-plugin/` | Claude Code와 Codex 세션 transcript를 터미널이나 브라우저에서 live flow graph로 보여 주는 뷰어이며 herdr plugin으로 focus한 agent pane의 세션을 바로 연다 | `herdr-plugin`, `session-viewer`, `flow-graph`, `tui-dashboard`, `transcript-replay`, `claude-code`, `codex-sessions`, `wasm` | [overview](herdr-plugin/reports/zoetrope/overview.md) | — |
 | dspy | `prompt-eval/` | Signature·Module 선언과 Adapter·Optimizer로 LLM 파이프라인의 프롬프트와 가중치를 프로그래밍·최적화하는 프레임워크 | `prompt-programming`, `prompt-optimization`, `signature-module`, `few-shot-compiler`, `python-framework` | [overview](prompt-eval/reports/dspy/overview.md) | — |
 | prompt-optimizer | `prompt-eval/` | 템플릿 렌더링·이력 체인·반복 재작성·LLM 평가와 캘리브레이션으로 프롬프트를 개선하는 TypeScript·Vue 도구 | `prompt-optimization`, `llm-evaluation`, `iterative-rewrite`, `template-engine`, `vue-ui` | [overview](prompt-eval/reports/prompt-optimizer/overview.md) | 6개 |
 | promptfoo | `prompt-eval/` | prompts×providers×assert 조합으로 LLM 앱·에이전트를 평가하고 레드팀 테스트·스킬 호출을 검증하는 CLI·라이브러리 | `prompt-eval`, `llm-testing`, `red-teaming`, `assertions`, `provider-matrix`, `agent-eval` | [overview](prompt-eval/reports/promptfoo/overview.md) | 15개 |
@@ -67,5 +70,6 @@
 | claude-video | `video/` | 영상 URL·로컬 파일에서 자막·프레임·Whisper 전사를 추출하거나 Gemini로 분석해 에이전트용 증거로 바꾸는 /watch 스킬 | `video-analysis`, `frame-extraction`, `whisper-transcription`, `yt-dlp`, `gemini-video`, `agent-skill` | [overview](video/reports/claude-video/overview.md) | — |
 | hyperframes | `video/` | HTML·CSS·seek 가능한 애니메이션을 프레임 단위로 캡처·인코딩해 결정적 MP4 영상을 렌더링하는 에이전트용 프레임워크 | `video-rendering`, `html-to-mp4`, `deterministic-render`, `ffmpeg`, `audio-mixing`, `agent-skill` | [overview](video/reports/hyperframes/overview.md) | 8개 |
 | rea-video | `video/` | 영상의 샷별 제작 기법(실사·AI·3D·코드 렌더)·편집 레이어·사운드를 분해하고 AI 영상 모델용 재제작 계획을 세우는 도구 | `video-reverse-engineering`, `shot-classification`, `remake-plan`, `video-generation`, `audio-analysis` | [overview](video/reports/rea-video/overview.md) | — |
+| video-shotcraft | `video/` | 프론트엔드 프로젝트·웹페이지를 Remotion으로 시네마틱 제품 홍보 영상으로 만드는 agent skill. 샷 레시피 카드 124장, demo 구현, Ink Press 템플릿, Freesound SFX, 편집 워크벤치를 묶음 | `video-generation`, `remotion`, `agent-skill`, `motion-design`, `product-promo`, `shot-library`, `sound-design` | [overview](video/reports/video-shotcraft/overview.md) | — |
 | archify | `visualization/` | 에이전트가 작성한 다이어그램 JSON·explainer 초안을 검증하고 브라우저 측정까지 거쳐 단일 HTML로 렌더링하는 CLI·스킬 | `architecture-diagram`, `html-explainer`, `json-schema`, `layout-verification`, `svg-export`, `agent-skill` | [overview](visualization/reports/archify/overview.md) | 16개 |
 | stack-diagram | `visualization/` | 기술 스택 설명을 받아 공식 로고와 그룹 박스·직교 화살표가 포함된 단일 HTML/PNG/React 아키텍처 다이어그램을 생성하는 도구 | `tech-stack-diagram`, `icon-fetch`, `svg-layout`, `html-inline`, `architecture-diagram` | [overview](visualization/reports/stack-diagram/overview.md) | 7개 |
