@@ -1545,3 +1545,22 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 
 ## [2026-12-02] update | rea-video (video/) Q7 영상 이해 방식
 - `pipeline.py` `decompose` 본문, `survey.py`·`features.py` docstring, `vlm.py` `SHOT_PROMPT`·`shot_hints`를 읽고 `questions/q7-how-it-understands.md` 작성, overview 4절 링크. 실행 없음.
+
+## [2026-12-03] update | claude-trading-skills (trading/) 기준 SHA 갱신·feature map 재작성
+-  → (커밋 311개) checkout, repo-metadata 신규·repos.lock.tsv 갱신. skills-index 집계, workflow 4개, exposure-coach(새 FTD cap overlay), provenance·fmp_client·price_bars 생성 구조를 읽고 overview를 템플릿 형식(feature map 17행·공유 계약 3, 변경 표, 그림 해설 글)으로 재작성, next.md 작성, index 갱신. archify는 사용자 요청으로 제외. 스펙 범위 승인 대기. 실행 없음.
+
+## [2026-12-03] update | claude-trading-skills (trading/) Q1 지표와 사용 방식
+- exposure-coach 입력 추출 함수, 시장 레짐 skill 6개의 scorer 가중치와 calculator docstring, ftd 상수를 읽고 코드 구성 줄 수를 집계해  작성, overview 4절 링크. 실행 없음.
+
+## [2026-12-03] spec | claude-trading-skills (trading/) 점수 산정 스펙 12개 draft
+- 사용자 승인 범위(A 시장 게이트 1~6, B 종목 점수 7~12, 내용은 점수 기준·데이터·과정)로 feature map 23행 재편, 서브에이전트 6개가 capabilities/01~12 작성(모두 draft). 원본 대조 점검·통합 검토·보정 제안 반영은 next.md 2절에 남김. 실행 없음.
+
+## [2026-12-03] review | claude-trading-skills (trading/) 스펙 12개 ready
+- 읽기 전용 검토 서브에이전트 6개(고위험 R-ID·C-ID 줄·수락 사례 손계산) → 수정 서브에이전트 6개 반영. 구현 영향 결함 03(신고가 재개 검사 시점)·07(피벗 대체 경로)·04(T-07·T-08 불성립) 수정, 05 U-01은 메인이 생산자 JSON 조립 코드로 해소. feature map 보정(3·5·7·10·12행, S1 보충, S4 후보), Q1 점수표 정정(2.7절), overview 8절 통합 검토, index·next 갱신. 재구현 미수행.
+
+
+## [2026-12-04] update | rea-video (video/) Q7 보강
+- 컷 찾기 상세(`shots.py`)와 VLM 자리에 구독 CLI agent 넣기(agent 파일 왕복 경로, `ask_json` 교체 지점).
+
+## [2026-12-04] update | codeburn·tokscale (artifacts/) 기준 SHA 갱신
+- clone pull (codeburn `9a40cc6`→`88054de` 150 commits, tokscale `aebe4ea`→`255ef33` 899 commits). repo-metadata·index SHA만 갱신, reports 내용 갱신은 사용자 요청으로 보류. 새 HEAD 재확인 결과는 프로필 repo `usage-card/SPEC.md`에 반영.

@@ -1,5 +1,7 @@
 repo=https://github.com/junhoyeo/tokscale
-commit=aebe4ea8b9a80d84cb2ff0e3b3472db9ac34051d
+commit=255ef3364331ac6e18278f41de56f33f9b70f1ea
 branch=main
 remote=https://github.com/junhoyeo/tokscale
-captured_at=2026-06-10T09:30:20Z
+captured_at=2026-12-04
+commit_date=2026-12-03T08:31:46+09:00
+previous_baseline=aebe4ea8b9a80d84cb2ff0e3b3472db9ac34051d (899 commits 전)
