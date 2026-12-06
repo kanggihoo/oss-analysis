@@ -1,0 +1,11 @@
+url=https://github.com/tradermonty/claude-trading-skills
+branch=main
+commit=9d83e780186940c9e2fff093c8eb5aa9a76ad2c2
+commit_date=2026-12-02T05:22:27-08:00
+fetched=2026-12-03
+worktree=clean
+checkout=detached HEAD
+previous_commit=917a9a6fa0784164728021ff93d862fc34367b56
+previous_commit_date=2026-11-21T16:12:03-08:00
+commits_since_previous=311
+diff_since_previous=535 files changed, 36139 insertions(+), 3317 deletions(-)
