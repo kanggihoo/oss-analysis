@@ -33,6 +33,7 @@ reverse-engineering/
 |---|---|---|---|---|
 | rea | https://github.com/morluto/rea | MIT (`LICENSE`) | `2e59f08` | feature map 20행 완료 |
 | craft-anything | https://github.com/storytold/craft-anything.git | MIT OR Apache-2.0 (`LICENSE-MIT`, `LICENSE-APACHE`) | `8374ad7` | 기능 스펙 11개 `ready` |
+| ai-website-cloner-template | https://github.com/JCodesMore/ai-website-cloner-template | MIT (`LICENSE`) | `14085f8` | 기능 스펙 5개 `ready`(조사·증거 정리·비교·수리만, 사용자 범위), archify 생략, 실행 미검증 |
 
 ## 비교 문서
 

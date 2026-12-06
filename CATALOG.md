@@ -1,7 +1,7 @@
 # Catalog
 
 > 자동 생성 파일(수동 편집 금지). 갱신: `python3 scripts/build_catalog.py`
-> 등록 레포: 68개
+> 등록 레포: 69개
 
 | 레포 | 주제 | 한 줄 요약 | 태그 | 입구 | 스펙 |
 |---|---|---|---|---|---|
@@ -61,6 +61,7 @@
 | gpt-researcher | `research/` | 질문 계획·다중 리트리버/스크래퍼 조사·컨텍스트 선별을 거쳐 인용 달린 심층 보고서를 작성하는 deep research 에이전트 | `deep-research`, `multi-retriever`, `web-scraper`, `report-generation`, `citation`, `mcp-client` | [overview](research/reports/gpt-researcher/overview.md) | 9개 |
 | hyperresearch | `research/` | 16단계 파이프라인과 폭/깊이 서브에이전트·로컬 볼트·검증 배터리로 출처 이력이 붙은 연구 보고서를 생성하는 하니스 | `deep-research`, `verification-battery`, `claims-store`, `scholar-search`, `subagent-pipeline`, `vault-store` | [overview](research/reports/hyperresearch/overview.md) | 15개 |
 | last30days-skill | `research/` | 최근 30일의 Reddit·X·웹 등 커뮤니티 반응을 Python 엔진으로 수집·점수화해 보고서로 종합하는 AI 에이전트 스킬 | `social-research`, `reddit-collection`, `x-collection`, `trend-discovery`, `agent-skill`, `watchlist` | [overview](research/reports/last30days-skill/overview.md) | 6개 |
+| ai-website-cloner-template | `reverse-engineering/` | URL을 주면 코딩 agent가 그 웹사이트를 Next.js 16·shadcn/ui·Tailwind v4 코드로 다시 만들게 하는 템플릿. 실행 코드는 없고 agent가 읽는 /clone-website 스킬(SKILL.md + 참고 문서 2개)이 핵심이다 | `reverse-engineering`, `website-clone`, `agent-skill`, `nextjs`, `prompt-workflow`, `template` | [overview](reverse-engineering/reports/ai-website-cloner-template/overview.md) | 5개 |
 | craft-anything | `reverse-engineering/` | 웹·앱·게임을 조사해 Evidence와 미해결 질문을 쌓고 코딩 에이전트로 재구현·비교·개선하는 순수 Rust 리빌드 엔진 | `reverse-engineering`, `rebuild-loop`, `evidence-ledger`, `clean-room`, `mcp-server`, `rust-engine` | [overview](reverse-engineering/reports/craft-anything/overview.md) | 11개 |
 | rea | `reverse-engineering/` | Ghidra·IDA·JADX·Binwalk 등 외부 엔진과 자체 파서로 바이너리·앱을 분석해 Evidence로 반환하는 리버스 엔지니어링 CLI·MCP 서버 | `reverse-engineering`, `binary-analysis`, `ghidra`, `mobile-re`, `evidence-record`, `mcp-server` | [overview](reverse-engineering/reports/rea/overview.md) | — |
 | codex-security | `security/` | 저장소 취약점 탐색·조사·수정을 Codex 스킬·CLI·SDK·GitHub Action으로 통합 제공하는 보안 분석 도구 | `code-security`, `vulnerability-scanning`, `codex-skill`, `sarif`, `remediation` | [overview](security/reports/codex-security/overview.md) | 8개 |

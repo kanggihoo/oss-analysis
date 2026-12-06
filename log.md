@@ -1564,3 +1564,9 @@ enum 값 의미 사전(3절)을 추가했다. 새로 확인한 사실: architect
 
 ## [2026-12-04] update | codeburn·tokscale (artifacts/) 기준 SHA 갱신
 - clone pull (codeburn `9a40cc6`→`88054de` 150 commits, tokscale `aebe4ea`→`255ef33` 899 commits). repo-metadata·index SHA만 갱신, reports 내용 갱신은 사용자 요청으로 보류. 새 HEAD 재확인 결과는 프로필 repo `usage-card/SPEC.md`에 반영.
+
+## [2026-12-06] ingest | ai-website-cloner-template (reverse-engineering/) 초기 분석 · feature map
+- `https://github.com/JCodesMore/ai-website-cloner-template` clone(`14085f8`, v0.6.2, MIT). feature map 8행(핵심 7 / 부속 1)과 공유 계약 2개를 `reverse-engineering/reports/ai-website-cloner-template/overview.md`에 쓰고 `next.md`를 만들었다. 실행 코드 없이 `/clone-website` 스킬(SKILL.md 61줄 + 참고 문서 2개)이 핵심이라는 점, AGENTS.md와 코드의 차이 3건(scripts/ 비어 있음, Vercel 설정 없음, pixel-perfect 표현)을 기록. 목적 미정, 스펙 범위 승인 대기(권장안 F1~F6). archify 구조도는 사용자 요청으로 생략. 스킬 실행·빌드는 하지 않음.
+
+## [2026-12-06] spec | ai-website-cloner-template (reverse-engineering/) 조사·비교수리 스펙 5개 ready
+- 사용자가 "어떤 식으로 조사하고 비교해 다시 고치는지만 본다"고 정해 feature map을 5행으로 재편(경로 매핑·첫 빌드·입구·출력 틀·Docker/CI는 범위 밖)하고 `capabilities/01~05`를 썼다: 폭·레이아웃·자산, 변화 요인·상태 증거, Framer·모션, 증거 정리·인계, 비교·수리·완료 판정. 스펙은 "스킬이 agent에게 시키는 내용"이며 R-ID 51개를 줄 단위로 대조했다(메인 점검, C-ID 줄 번호 1건 수정). 독립 검토·실행·재구현은 하지 않았다.
