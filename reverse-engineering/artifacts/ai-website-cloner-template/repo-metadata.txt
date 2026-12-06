@@ -1,0 +1,11 @@
+repo_dir=repos/ai-website-cloner-template
+name=ai-website-cloner-template
+date=2026-12-06
+commit=14085f8ba2a15b5e7f509c78dfc4017dbbfced6d
+commit_date=2026-11-25T21:30:52-06:00
+origin=https://github.com/JCodesMore/ai-website-cloner-template.git
+branch=master
+version=0.6.2 (package.json, CHANGELOG)
+license=MIT (LICENSE, Copyright (c) 2025 JCodesMore)
+tracked_files=49
+worktree=clean
